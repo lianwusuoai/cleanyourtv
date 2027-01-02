@@ -1,0 +1,134 @@
+# X96Q (Allwinner H313), TV box, Android 10 (SDK 29), 1 GB RAM, 720p, 32-bit
+# firmware X96Q_20251113-1021, fingerprint
+# google/walley/eros-p1:10/QP1A.191105.004/eng.yxt-rd.20251113.102001:userdebug/test-keys
+#
+# Apply:   TV_HOST=<tv ip> tools/disable.sh examples/x96q-h313/debloat.txt
+# Undo:    TV_HOST=<tv ip> tools/restore.sh examples/x96q-h313/debloat.txt com.droidlogic.xlauncher
+# Check after a firmware update:
+#          TV_HOST=<tv ip> tools/venv/bin/python -I tools/check.py examples/x96q-h313/debloat.txt
+# Everything is DISABLED, not uninstalled. Comment out any line you want to keep.
+#
+# The ROM reports ro.product.manufacturer=Google and device eros-p1 (the Allwinner "walley"
+# reference board), but the box is an X96Q: /system/app/LauncherH313/LauncherH313.apk is the stock
+# launcher and its package is com.droidlogic.xlauncher ("Smartbox"), named at the end of this list.
+# There is no tuner and no HDMI input, so there is no Live TV package and no input service to keep.
+# Stock launcher: com.droidlogic.xlauncher (launcher/build-and-install.sh disables it as well, once
+# the replacement has Home; tools/disable.sh skips it until then).
+#
+# Network is Wi-Fi only (wlan0). This unit reports ro.adb.secure=0, so network ADB on port 5555
+# gives any device on the LAN a shell with no "Allow" prompt: switch USB debugging and Network/ADB
+# debugging off in Developer options when the session is done, reboot, then
+# `TV_HOST=<tv ip> tools/venv/bin/python -I tools/adb-closed.py <tv ip>` has to report the port closed.
+#
+# The box ships com.easycontrol.mdm as DEVICE OWNER, a remote-management (kiosk) agent that can push
+# apps and re-enable packages. It cannot be disabled at all on this firmware: `pm disable-user`
+# answers "Security exception: Cannot disable a protected package", and `dpm remove-active-admin`
+# answers "Attempt to remove non-test admin", so only a factory reset or root removes it. It is
+# commented out below, and it stayed enabled through a reboot without re-enabling anything else.
+#
+# Status: applied 2026-01-02, then rebooted once with the list in place: all 45 packages below were
+# still disabled, Wi-Fi came back on its own, and Home still resolved to the launcher installed from
+# this repo (com.gathin.tvhome). `check.py` afterwards reported the one package the firmware refuses
+# (com.easycontrol.mdm) and nothing else.
+#
+# Kept: Play Store and Play Services, the on-screen keyboard (com.android.inputmethod.latin),
+# Bluetooth and the remote, the network and input Settings, the file manager
+# (com.softwinner.TvdFileManager), and the display-density helper com.android.syslock
+# (/system/app/Mdensity), which owns a boot receiver and the density settings.
+#
+# This set has these off; uncomment the ones you do not use. Each is a streaming app, a browser, a
+# casting feature or a service an owner chooses for themselves, so the shared list leaves them on:
+#   com.google.android.youtube.tv, com.disney.disneyplus, org.xbmc.kodi, com.android.chrome,
+#   com.seraphic.openinet.amedia, com.metaxtv.amedia, com.yyt.zapptv, com.vv.browser,
+#   com.softwinner.TvdVideo (USB video player), com.softwinner.miracastReceiver (Miracast),
+#   com.google.android.googlequicksearchbox (voice search and the Assistant).
+# The firmware updaters and the provisioning app are commented out for the same reason: keeping them
+# enabled is preferred. Re-enable com.softwinner.provision before a factory reset.
+
+# The vendor's own store, cleaner and helper (com.yxt.* = the eng.yxt-rd build vendor)
+com.yxt.appstore                        # vendor app store, priv-app
+com.yxt.memoryclean                     # "memory cleaner" with KILL_BACKGROUND_PROCESSES
+com.yxt.accessibility                   # vendor accessibility helper; the store auto-installs through it
+com.androidkm.store                     # KM Store, the "KD Play" third-party app store
+
+# A remote-support agent: INTERNET, RECORD_AUDIO, CAMERA, SYSTEM_ALERT_WINDOW and an accessibility
+# input service, installed as /system/priv-app/RemoteControl
+com.android.remotecare.generic
+
+# Allwinner factory, burn-in and log tooling. Never start one of these to look at it: opening a
+# factory menu can flip a factory-mode flag the shell cannot undo.
+com.yxt.factorytest                     # factory test
+com.softwinner.dragonbox                # factory test
+com.softwinner.agingdragonbox           # VSDragonAging, the factory burn-in runner
+com.softwinner.awlogsettings            # log-capture settings
+
+# Google telemetry and setup leftovers
+com.google.android.feedback             # crash and usage feedback
+com.google.android.partnersetup         # partner-app attribution
+com.google.android.onetimeinitializer   # one-time setup helper
+com.google.android.backuptransport      # Google cloud backup transport
+com.google.android.configupdater        # Google config updater
+com.google.android.apps.restore         # restore from a phone
+
+# AOSP extras a box does not need
+com.android.printspooler                # printing
+com.android.bips                        # default print service
+com.android.printservice.recommendation # printing
+com.android.dreams.basic                # stock "colors" screensaver
+com.android.egg                         # Easter egg
+com.android.camera2                     # Camera, no camera on this box
+com.android.music                       # Music player
+com.android.musicfx                     # Music effects
+com.android.gallery3d                   # legacy photo viewer
+com.android.backupconfirm               # backup confirmation dialogs
+com.android.sharedstoragebackup         # shared storage backup
+com.android.wallpaperbackup             # wallpaper backup agent
+com.android.wallpapercropper            # wallpaper cropper
+com.android.traceur                     # system tracing
+com.android.managedprovisioning         # enterprise work-profile provisioning
+com.android.localtransport              # local backup transport
+com.android.cts.ctsshim                 # Android test shim
+com.android.cts.priv.ctsshim            # Android test shim
+com.android.dynsystem                   # Dynamic System Updates
+com.android.htmlviewer                  # internal HTML viewer
+com.android.companiondevicemanager      # companion-app pairing dialogs
+com.android.bluetoothmidiservice        # Bluetooth MIDI
+com.android.simappdialog                # SIM toolkit
+com.android.se                          # Secure Element (eSIM/NFC payments): no such radio
+com.android.onetimeinitializer          # one-time setup helper
+
+# Content providers nothing on a box uses (the other com.android.providers.* stay: they are core)
+com.android.providers.calendar          # calendar provider
+com.android.providers.contacts          # Contacts storage provider
+com.android.providers.userdictionary    # user dictionary
+com.android.providers.blockednumber     # blocked numbers
+
+# Stock launcher, disabled once the replacement from this repo owns Home
+com.droidlogic.xlauncher                # stock launcher; build-and-install.sh disables it too
+
+# ---------------------------------------------------------------------------
+# This set has these off; uncomment the ones you do not use.
+#
+# com.google.android.youtube.tv
+# com.disney.disneyplus
+# org.xbmc.kodi
+# com.android.chrome
+# com.seraphic.openinet.amedia
+# com.metaxtv.amedia
+# com.yyt.zapptv
+# com.vv.browser
+# com.softwinner.TvdVideo                  # stock USB video player
+# com.softwinner.miracastReceiver          # Miracast screen casting
+# com.google.android.googlequicksearchbox  # the Google app behind voice search and the Assistant
+#
+# Firmware updaters, off on this unit; keeping them enabled is preferred
+# com.softwinner.update
+# com.abupdate.fota_demo_iot
+# com.softwinner.settingsassist            # the Settings OTA activity that goes with them
+#
+# Provisioning app; re-enable before a factory reset
+# com.softwinner.provision
+#
+# Refused by this firmware, so it cannot be in the list: com.easycontrol.mdm is the Device Owner and
+# Android refuses to disable a protected package ("Cannot disable a protected package").
+# com.easycontrol.mdm
