@@ -1,7 +1,8 @@
 # TCL 65T7K (China), Android 11 (SDK 30), software V8-T653T11-LF1V751, build 2026100921.
 # Applied by the owner of that set (issue #5440) with the Windows twin tools\disable.ps1 from
-# bd19f08, in four small batches of the 13 packages below. All 13 were enabled before the
-# first batch; checked after two reboots, the disabled list still matched these 13 exactly.
+# bd19f08, in four small batches. All 13 packages were enabled before the first batch, and he
+# disabled 13: the 9 lines this list sends and the four optional preloads commented out below.
+# Checked after two reboots, the disabled list still matched those 13 exactly.
 # Stock Home (com.tcl.cyberui/.MainActivity) and TCL Settings (com.tcl.settings/.ui.MainActivity)
 # opened, and HDMI 1 opened in com.tcl.tv with no source connected, so HDMI playback was not
 # tested. Network traffic and cold-start ad suppression were not measured.
@@ -29,8 +30,9 @@
 # component com.tcl.settings/.ui.MainActivity), the package installer, input services, the
 # voice assistant, casting and the firmware updater.
 #
-# The education, karaoke, WeChat and video-call apps below are optional choices of that owner;
-# disabling the push client (com.tcl.c2dm.client) may affect notifications.
+# Off on the tested set by the owner's choice: the four optional preloads below (education,
+# karaoke, TV WeChat, video call) are commented out so other owners decide for themselves.
+# Disabling the push client (com.tcl.c2dm.client) may affect notifications.
 
 # TCL analytics, logging and reporting
 com.tcl.profilemanager                  # audience / profile reporting
@@ -46,7 +48,8 @@ com.tcl.bootadservice                   # downloads the boot advertisement
 
 # Preloads and first-boot installs
 android.autoinstalls.config.tcl.device  # first-boot auto-install of preloaded apps
-com.tcl.ffeducation                     # education preload
-com.tcl.ffkaraoke                       # karaoke preload
-com.tcl.weixin                          # TV WeChat
-com.tcl.videocall                       # video call
+# Off on the tested set by the owner's choice; uncomment what you don't use
+# com.tcl.ffeducation                     # education preload
+# com.tcl.ffkaraoke                       # karaoke preload
+# com.tcl.weixin                          # TV WeChat
+# com.tcl.videocall                       # video call
