@@ -189,4 +189,25 @@ public class HomeKeyServiceTest {
         assertFalse(HomeKeyService.stockHomeAlias(JUUI, "com.ju.main.launcher.LauncherActivity", JUUI, JUUI_HOME, false));
         assertFalse(HomeKeyService.stockHomeAlias(JUUI, "com.ju.homepage.launcher.LauncherActivity", JUUI, Collections.<String>emptySet(), false));
     }
+
+    @Test
+    public void stockHomeDelayKeepsTheBuiltInWaitUnlessTheKeyAsksForLonger() {
+        assertEquals(HomeKeyService.STOCK_HOME_DELAY_MS, HomeKeyService.stockHomeDelay(0));
+        assertEquals(HomeKeyService.STOCK_HOME_DELAY_MS, HomeKeyService.stockHomeDelay(100));
+        assertEquals(400L, HomeKeyService.stockHomeDelay(400));
+        assertEquals(2000L, HomeKeyService.stockHomeDelay(5000));
+    }
+
+    @Test
+    public void aStockLauncherScreenCancelsTheRedirectOnlyWithTheDelaySet() {
+        String launcherx = "com.google.android.apps.tv.launcherx";
+        // the profile chooser, opened over launcherx's home (#2779)
+        assertTrue(HomeKeyService.cancelsForStockScreen(true, false, launcherx, launcherx));
+        assertFalse(HomeKeyService.cancelsForStockScreen(false, false, launcherx, launcherx));
+        // the stock home itself never cancels its own redirect
+        assertFalse(HomeKeyService.cancelsForStockScreen(true, true, launcherx, launcherx));
+        // another package is handled by the existing rule, not this one
+        assertFalse(HomeKeyService.cancelsForStockScreen(true, false, "com.android.tv.settings", launcherx));
+        assertFalse(HomeKeyService.cancelsForStockScreen(true, false, launcherx, ""));
+    }
 }

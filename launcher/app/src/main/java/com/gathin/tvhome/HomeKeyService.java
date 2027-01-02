@@ -82,6 +82,10 @@ public class HomeKeyService extends AccessibilityService {
     private String stockHomePackage = "";
     /** Until this uptime a stock home window is one opened on purpose (voice search results), not a revived home. */
     private long stockDeepLinkUntil;
+    /** How long a redirect waits before sending the stock home back (stock_home_redirect_delay_ms, at least STOCK_HOME_DELAY_MS). */
+    private long stockHomeDelayMs = STOCK_HOME_DELAY_MS;
+    /** stock_home_redirect_delay_ms is set: a screen the stock launcher opens over its home cancels the wait (#2779). */
+    private boolean stockScreenCancels;
     /** power_on_home: the Live TV package to send back to Home, empty when off; armed until this uptime or a key. */
     private String powerOnLiveTv = "";
     private long powerOnUntil;
@@ -217,6 +221,9 @@ public class HomeKeyService extends AccessibilityService {
         boolean watchFront = !frontAppKeys.isEmpty() || !frontAppScancodes.isEmpty();
         stockHome.clear();
         stockHomePackage = config.stockHomeRedirect;
+        stockHomeDelayMs = stockHomeDelay(config.stockHomeRedirectDelayMs);
+        stockScreenCancels = config.stockHomeRedirectDelayMs > 0;
+        handler.removeCallbacks(stockHomeBack);
         if (!config.stockHomeRedirect.isEmpty()) {
             // Coocaa OS declares its home under HOME.CC / HOME.CC_MAIN and never under CATEGORY_HOME, so a
             // CATEGORY_HOME-only lookup comes back empty and the whole redirect silently does nothing (#1351).
@@ -379,7 +386,8 @@ public class HomeKeyService extends AccessibilityService {
         if (stockHome.isEmpty() || pkg == null || cls == null) return;
         long now = SystemClock.elapsedRealtime();
         String window = pkg.toString();
-        if (stockHome.contains(cls.toString()) || isStockHomeAlias(pkg, cls)) {
+        boolean stockHomeWindow = stockHome.contains(cls.toString()) || isStockHomeAlias(pkg, cls);
+        if (stockHomeWindow) {
             // Google TV shows voice search results in launcherx's HomeActivity, reached through the Assistant and
             // launcherx's own LauncherDeepLink; sending that back here lost the results. Such a window stays.
             boolean onPurpose = deepLinked(now, stockDeepLinkUntil);
@@ -394,7 +402,7 @@ public class HomeKeyService extends AccessibilityService {
                 // Not at once: the Assistant can bring the stock home up a few ms before the app it was asked to
                 // open (YouTube), and Home started then would cover that app. Another app's screen in between
                 // cancels it.
-                handler.postDelayed(stockHomeBack, STOCK_HOME_DELAY_MS);
+                handler.postDelayed(stockHomeBack, stockHomeDelayMs);
             }
         } else if (opensStockHome(window, cls.toString(), stockHomePackage)
                 && (ASSISTANT_PACKAGE.equals(window) || isActivity(pkg, cls))) {
@@ -408,9 +416,25 @@ public class HomeKeyService extends AccessibilityService {
             // window event for its last pane about 100 ms after the stock home is already up.
             if (!stockHomePackage.equals(window) && isActivity(pkg, cls)) handler.removeCallbacks(stockHomeBack);
         }
+        // stock_home_redirect_delay_ms (#2779, from #2954): Google TV's profile button opens launcherx's home and then
+        // its profile chooser about 70 ms later, and the redirect buried the chooser. With the delay set, any other
+        // window of the stock launcher while the redirect waits is a screen opened over its home on purpose.
+        if (cancelsForStockScreen(stockScreenCancels, stockHomeWindow, window, stockHomePackage)) {
+            handler.removeCallbacks(stockHomeBack);
+        }
     }
 
-    /** stock_home_redirect after STOCK_HOME_DELAY_MS, unless another app's screen came up meanwhile. */
+    /** The wait before a redirect: stock_home_redirect_delay_ms when set, never shorter than STOCK_HOME_DELAY_MS. */
+    static long stockHomeDelay(int configuredMs) {
+        return Math.max(STOCK_HOME_DELAY_MS, Math.min(2000, configuredMs));
+    }
+
+    /** With stock_home_redirect_delay_ms set, a window of the stock launcher that is not its home cancels the redirect. */
+    static boolean cancelsForStockScreen(boolean enabled, boolean stockHomeWindow, String window, String stockHomePackage) {
+        return enabled && !stockHomeWindow && !stockHomePackage.isEmpty() && stockHomePackage.equals(window);
+    }
+
+    /** stock_home_redirect after stockHomeDelayMs, unless another app's screen came up meanwhile. */
     private final Runnable stockHomeBack = this::redirectFromStockHome;
     static final long STOCK_HOME_DELAY_MS = 150L;
     /** The Google TV Assistant (voice search), which hands its results to the stock launcher. */
