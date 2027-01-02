@@ -164,6 +164,9 @@ Launcher
   `dumpsys wifi | grep -o 'cname=[^ ]*'`: a Wi-Fi network saved during first setup belongs to it, and
   Android deletes that network the moment it is disabled, which takes the TV off Wi-Fi and ADB. If it
   does, ask me to forget the network and re-join it in Settings first.
+- Never re-enable setupwraith, and never reboot, while the stock launcher is disabled: with launcherx
+  off, setupwraith takes Home at boot and its recovery screen can leave the TV needing a factory reset
+  (`docs/TROUBLESHOOTING.md`). Re-enable the stock launcher first, confirm Home, then change setupwraith.
 - Before disabling `com.google.android.apps.tv.launcherx`, run `pm list users` and `pm path
   com.smartdevice.global.service`. If that service is installed and there is more than one user, stop:
   with launcherx disabled it crashes on the remote's app buttons until RescueParty resets settings
@@ -200,6 +203,10 @@ Launcher
 - Ask how many dock slots I want (4, 5, 6 or 7), which apps, and their order; keep four if I have no
   preference. The reference launcher already supports this: use `columns` and `dock_apps` in
   `launcher/app/src/main/res/values/config.xml` or a theme's `config.json`, without adding a new layout.
+- Once the launcher is confirmed as Home, ask me one optional question: keep the default look, or pick
+  a theme from `themes/README.md` (pictures at https://cleanyour.tv/addons). If I pick one, push it with
+  `TV_HOST=<tv ip> tools/theme.sh themes/<name>`; "keep the default" ends it, and `--reset` undoes a
+  theme.
 - Design, Apple TV 4K style: pitch black background; a dock row at the bottom of the screen inside a
   slightly lighter rounded band holding the apps I pick; the rest of the apps in a grid with the same
   number of columns below that scrolls up when I press Down; one translucent "glass" highlight

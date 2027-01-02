@@ -2,7 +2,7 @@
   "wallpaper": true,
   "wallpaper_rotation_minutes": 15,
   "wallpaper_order": "shuffle",
-  "wallpaper_captions": true,
+  "wallpaper_captions": false,
   "wallpaper_dim": 30,
   "ambient_glow": false,
   "dock_glass": true,

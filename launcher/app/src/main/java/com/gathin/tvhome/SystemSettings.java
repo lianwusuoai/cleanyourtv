@@ -8,10 +8,9 @@ import android.content.pm.ResolveInfo;
 import android.net.Uri;
 import android.provider.Settings;
 
-/** The standard settings intent, or the Xiaomi China vendor settings entry on boxes that ship it
- *  alongside AOSP settings, or, when nothing usable answers the standard action, the first vendor
- *  entry from settings_fallback_components (Xiaomi China, TCL / FFALCON, Fire OS), else the AOSP TV
- *  settings app's main screen where it is installed. */
+/** The standard settings intent, or, when nothing usable answers it, the first vendor settings entry
+ *  from settings_fallback_components whose activity is installed (Xiaomi China, TCL / FFALCON, Fire OS), else the
+ *  AOSP TV settings app's main screen where it is installed. */
 final class SystemSettings {
     private SystemSettings() {}
 
@@ -19,14 +18,6 @@ final class SystemSettings {
         PackageManager pm = context.getPackageManager();
         Intent standard = new Intent(action);
         ResolveInfo resolved = pm.resolveActivity(standard, PackageManager.MATCH_DEFAULT_ONLY);
-        // China-market Xiaomi boxes such as the Box 5 Max (MiTV_AZFU0, Android 14) ship their own
-        // TV system settings alongside com.android.tv.settings, and ACTION_SETTINGS resolves to the
-        // AOSP one, which lacks the vendor's Network / Picture / Sound / Account pages. Only this
-        // Xiaomi China entry overrides AOSP; other vendor entries stay fallback-only so Sony BRAVIA
-        // VU3 and TCL / FFALCON sets keep their standard Settings action.
-        if (Settings.ACTION_SETTINGS.equals(action) && resolved != null
-                && isAospSettings(resolved.activityInfo.packageName)
-                && launchable(pm, XIAOMI_SETTINGS)) return new Intent().setComponent(XIAOMI_SETTINGS);
         // Fire OS resolves the standard actions to a CTS compliance stub that opens nothing;
         // treat it as missing so the vendor fallback runs.
         if (resolved != null && !resolved.activityInfo.name.contains("CTSDummy")) return standard;
@@ -43,13 +34,6 @@ final class SystemSettings {
             return standard;
         }
     }
-
-    private static boolean isAospSettings(String pkg) {
-        return "com.android.tv.settings".equals(pkg) || "com.android.settings".equals(pkg);
-    }
-
-    private static final ComponentName XIAOMI_SETTINGS =
-            new ComponentName("com.xiaomi.mitv.settings", "com.xiaomi.mitv.settings.entry.MainActivity");
 
     private static final ComponentName AOSP_TV_SETTINGS =
             new ComponentName("com.android.tv.settings", "com.android.tv.settings.MainSettings");

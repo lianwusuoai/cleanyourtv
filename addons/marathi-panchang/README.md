@@ -27,10 +27,6 @@ python3 holidays/make.py
 
 Then build. Without a `picks.json` the suggested choices are used.
 
-If an AI assistant is doing this for you, it reads [`AGENTS.md`](AGENTS.md), which tells it to offer you
-this page before it changes anything. [`CLAUDE.md`](CLAUDE.md) and [`GEMINI.md`](GEMINI.md) point to the
-same guide.
-
 ## Build
 
 JDK 17 and Android SDK 34, in this folder:

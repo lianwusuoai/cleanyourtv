@@ -343,7 +343,7 @@ Greece. The icon in the info bar stays dead. OK on a channel opens the channel l
 ### Test limits
 
 - One set, one firmware. October was one session and one reboot; December was one more session, with no reboot in it.
-- HDMI inputs, channel scanning, AirPlay, the Prime Video and other app buttons and the microphone button were
+- HDMI inputs, the tuner, channel scanning, AirPlay, the Prime Video and other app buttons and the microphone button were
   not tested after the list. Live TV and YouTube were opened, not watched for long.
 - Standby/wake, a cold boot from mains, and a firmware update are untested.
 - The volume repeat was measured with both helpers bound only. No bisect, and no `key_filter` false run. With

@@ -58,8 +58,8 @@ com.android.federatedcompute.services
 # Skyworth content rows and regional broadcast extras
 com.smartdevice.recommendation               # promo rows, bundles Sensors Data analytics
 com.smartdevice.leanbacklauncher.customizer  # partner config that injects sponsored rows into the home screen
-tv.mopa.ginga                                # Brazilian Ginga interactive TV, not used in India
-org.obs.mhegservice                          # UK MHEG interactive TV, not used in India
+# tv.mopa.ginga                              # Brazilian Ginga interactive TV middleware: left enabled, as in the other lists
+# org.obs.mhegservice                        # UK MHEG interactive TV middleware: left enabled, as in the other lists
 
 # Not needed on a TV
 com.Smartdevice.emanual                      # on-screen manual
@@ -82,5 +82,5 @@ com.google.android.play.games                # Google Play Games
 
 # Stock Google TV home and setup wizard
 # Disable only after installing and verifying the new launcher, after the `pm list users` and Wi-Fi owner checks above.
-com.google.android.tungsten.setupwraith      # setup wizard; re-enable it before a factory reset
+com.google.android.tungsten.setupwraith      # setup wizard; disabling it also stops casting from a phone; re-enable it before a factory reset
 com.google.android.apps.tv.launcherx         # stock Google TV launcher
