@@ -1,0 +1,6 @@
+{
+  "tv": "X96Q (Allwinner H313), streaming box",
+  "os": "Android 10",
+  "brand": "X96",
+  "notes": "Vendor store, memory cleaner and accessibility helper, KM Store, RemoteCare remote-support agent, Allwinner factory/burn-in tests, log tooling, Google feedback and setup leftovers, AOSP print/media/screensaver extras and the calendar/contacts providers off; 45 packages; `com.easycontrol.mdm` refused (Device Owner, protected); stock `com.droidlogic.xlauncher` disabled; YouTube, Disney+, Kodi, Chrome, Amedia, Zapp TV, Miracast, voice search, the USB player, both updaters and provisioning off on this unit and left commented out; reboot-checked; ro.adb.secure=0"
+}

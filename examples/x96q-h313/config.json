@@ -1,0 +1,10 @@
+{
+  "columns": 7,
+  "dock_apps": ["com.netflix.mediaclient"],
+  "hidden_apps": [
+    "com.easycontrol.mdm",
+    "com.android.tv",
+    "com.softwinner.update",
+    "com.abupdate.fota_demo_iot"
+  ]
+}
