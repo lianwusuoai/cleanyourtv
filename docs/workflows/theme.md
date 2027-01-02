@@ -21,12 +21,12 @@
    `wallpaper_rotation_minutes`, and a licence ("CC BY, not MIT") against its `CREDITS.md`, which the
    folder then has to ship.
 5. Bump the count in the Themes feature row of every front page that states it: today `README.md` ("`N ship
-   in themes/`"), `README.de.md`, `README.nl.md`, `README.uk.md`, `README.hu.md`, `README.tr.md`,
-   `README.pt-BR.md`, `README.he.md`, `README.uz.md`, `README.fr.md`, `README.es.md` and `README.el.md`
+   in themes/`"), `docs/i18n/README.de.md`, `docs/i18n/README.nl.md`, `docs/i18n/README.uk.md`, `docs/i18n/README.hu.md`, `docs/i18n/README.tr.md`,
+   `docs/i18n/README.pt-BR.md`, `docs/i18n/README.he.md`, `docs/i18n/README.uz.md`, `docs/i18n/README.fr.md`, `docs/i18n/README.es.md` and `docs/i18n/README.el.md`
    (the last seven in digits), each in its own words; the twelve are
    today's pages rather than the rule.
    `tests/test_readme_theme_count.py` counts the folders that carry a `config.json` and fails on a page
-   whose number is not that count, naming the page and the folders (`README.nl.md says 10 themes and
+   whose number is not that count, naming the page and the folders (`docs/i18n/README.nl.md says 10 themes and
    themes/ holds 11: aurora, ...`). A language whose number words the test does not carry yet is a page it
    cannot read, so a new translation that states the count needs those words in its table - or writes the
    count in digits, which needs no table line. The link is read with or without the code spans around the

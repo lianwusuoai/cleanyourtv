@@ -58,6 +58,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def front_page(root, name):
+    """A front page by its file name: README.md at the root, its translations in docs/i18n/."""
+    return Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
 PRESS = ROOT / "docs" / "PRESS.md"
 README = ROOT / "README.md"
 FEATURED = ROOT / "tools" / "readme_featured.py"
@@ -80,7 +85,7 @@ VIDEO_LINK = re.compile(r"\((https?://[^)\s]*(?:youtube\.com|bilibili\.com)/[^)\
 # The card image the numbers are drawn on, wherever a README shows it: STORY_PAGES below, and any
 # translation that copies the picture later. The words around the numbers are translated; the numbers
 # are not.
-CARD_ALT = re.compile(r'src="docs/card(?:-halloween)?\.jpg"[^>]*?alt="([^"]*)"')
+CARD_ALT = re.compile(r'src="(?:docs/|\.\./)card(?:-halloween)?\.jpg"[^>]*?alt="([^"]*)"')
 # The front pages that show the card and repeat its numbers in the story section today.
 STORY_PAGES = ("README.md", "README.de.md", "README.nl.md", "README.uk.md", "README.tr.md")
 # Front pages that carry the story paragraph without the card: README.pt-BR.md, README.he.md and
@@ -97,7 +102,7 @@ STORY_WITHOUT_CARD = ("README.he.md", "README.pt-BR.md", "README.uz.md")
 # Every translation writes its own words around the numbers but keeps them in that order, so they are read
 # as tokens out of the clause after the paragraph's last colon - no word table that a new language, or a
 # rewording, quietly falls out of.
-PRESS_LINK = re.compile(r"\[docs/PRESS\.md\]\(docs/PRESS\.md\)")
+PRESS_LINK = re.compile(r"\[docs/PRESS\.md\]\((?:docs/|\.\./)PRESS\.md\)")
 NUMBER = re.compile(r"\d[\d.,]*")
 # The same paragraph's other sentence, "The lists now cover <n> TV models from <m> brands": the totals
 # examples/*/tv.json adds up to, which the card states too. A sentence ends where a period, "!" or "?" is
@@ -109,7 +114,7 @@ SENTENCE = re.compile(r"(?<=[.!?])\s+")
 def card_alt_texts():
     """{file name: alt text} for every README whose card image carries an alt text."""
     out = {}
-    for path in sorted(ROOT.glob("README*.md")):
+    for path in sorted([*ROOT.glob("README*.md"), *ROOT.glob("docs/i18n/README*.md")], key=lambda p: p.name):
         match = CARD_ALT.search(path.read_text(encoding="utf-8"))
         if match:
             out[path.name] = match.group(1)
@@ -144,7 +149,7 @@ def story_pages(root=ROOT):
     carries the paragraph and no card, was read by nothing at all.
     """
     out = []
-    for path in sorted(Path(root).glob("README*.md")):
+    for path in sorted([*Path(root).glob("README*.md"), *Path(root).glob("docs/i18n/README*.md")], key=lambda p: p.name):
         for paragraph in paragraphs(path.read_text(encoding="utf-8")):
             if PRESS_LINK.search(paragraph) and "YouTube" in paragraph:
                 out.append(path.name)
@@ -510,7 +515,8 @@ class StoryPagesTest(unittest.TestCase):
 
     @staticmethod
     def write(root, name, body):
-        (Path(root) / name).write_text("# CleanYourTV\n\n"
+        front_page(root, name).parent.mkdir(parents=True, exist_ok=True)
+        front_page(root, name).write_text("# CleanYourTV\n\n"
                                        "Two weeks on, it was the #1 trending repository on GitHub.\n\n"
                                        f"{body}", encoding="utf-8")
 
@@ -549,7 +555,7 @@ class FrontPageCoverageTest(unittest.TestCase):
         self.assertLessEqual(set(STORY_PAGES), set(self.pages),
                              f"{', '.join(STORY_PAGES)} no longer all show the docs/card image with an alt text")
         for name in sorted(self.pages):
-            read = coverage_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = coverage_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertIsNotNone(
                     read, f"{name} has no story paragraph that names docs/PRESS.md and YouTube, so the "
@@ -570,7 +576,7 @@ class FrontPageCoverageTest(unittest.TestCase):
             f"{', '.join(STORY_WITHOUT_CARD)} no longer carry the story paragraph, so the coverage "
             f"numbers they repeated are gone (pages with the paragraph and no card: {pages})")
         for name in pages:
-            read = coverage_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = coverage_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertIsNotNone(
                     read, f"{name} has no story paragraph that names docs/PRESS.md and YouTube, "
@@ -586,14 +592,14 @@ class FrontPageCoverageTest(unittest.TestCase):
         # numbers today, and the English one is the page this file's own example is quoted from.
         self.assertGreaterEqual(len(self.pages), len(STORY_PAGES), f"only {len(self.pages)} front pages show the card")
         for name in STORY_PAGES:
-            read = coverage_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = coverage_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertEqual(3, len(read or ()), f"{name}'s coverage sentence reads as {read}")
         without = [name for name in story_pages() if name not in self.pages]
         self.assertGreaterEqual(len(without), 2,
                                 f"only {len(without)} front pages carry the story without the card ({without})")
         for name in without:
-            read = coverage_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = coverage_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertEqual(3, len(read or ()), f"{name}'s coverage sentence reads as {read}")
 
@@ -614,7 +620,7 @@ class FrontPageTotalsTest(unittest.TestCase):
                              f"{', '.join(STORY_PAGES)} no longer all show the docs/card image with an alt text")
         for name in sorted(self.pages):
             card = card_totals(self.pages[name])
-            read = catalogue_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = catalogue_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertEqual(2, len(card),
                                  f"{name}'s card alt text states {self.pages[name]!r} instead of the two totals")
@@ -638,7 +644,7 @@ class FrontPageTotalsTest(unittest.TestCase):
             f"{', '.join(STORY_WITHOUT_CARD)} no longer carry the story paragraph, so the totals "
             f"they repeated are gone (pages with the paragraph and no card: {pages})")
         for name in pages:
-            read = catalogue_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = catalogue_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertEqual(2, len(read or ()), f"{name}'s story sentence reads as {read}")
                 self.assertEqual(
@@ -651,14 +657,14 @@ class FrontPageTotalsTest(unittest.TestCase):
         # numbers today, and README.md is the page this file's own example is quoted from.
         self.assertGreaterEqual(len(self.pages), len(STORY_PAGES), f"only {len(self.pages)} front pages show the card")
         for name in STORY_PAGES:
-            read = catalogue_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = catalogue_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertEqual(2, len(read or ()), f"{name}'s story sentence reads as {read}")
         without = [name for name in story_pages() if name not in self.pages]
         self.assertGreaterEqual(len(without), 2,
                                 f"only {len(without)} front pages carry the story without the card ({without})")
         for name in without:
-            read = catalogue_numbers((ROOT / name).read_text(encoding="utf-8"))
+            read = catalogue_numbers(front_page(ROOT, name).read_text(encoding="utf-8"))
             with self.subTest(readme=name):
                 self.assertEqual(2, len(read or ()), f"{name}'s story sentence reads as {read}")
 

@@ -38,7 +38,7 @@ network and takes the TV off Wi-Fi, ADB and the phone remote with it. That is th
 `com.google.android.tungsten.setupwraith` on such a set.
 
 The way through for an owner whose network in use belongs to something else is the one in
-[troubleshooting](../../docs/TROUBLESHOOTING.md): read the owner with
+[troubleshooting](../TROUBLESHOOTING.md): read the owner with
 `dumpsys wifi | grep -o 'cname=[^ ]*'`, and when it is not the wizard, forget the network and join it
 again before the handover. Nothing here checked that on this unit: the ownership above is the app's
 reading, not a `dumpsys` from the set.

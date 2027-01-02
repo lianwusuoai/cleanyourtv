@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/README-English-cfffcf?style=flat&labelColor=15181e" alt="English"></a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/README-English-cfffcf?style=flat&labelColor=15181e" alt="English"></a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a>
   <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-cfffcf?style=flat&labelColor=15181e" alt="简体中文"></a>
   <a href="README.zh-TW.md"><img src="https://img.shields.io/badge/README-%E6%AD%A3%E9%AB%94%E4%B8%AD%E6%96%87-cfffcf?style=flat&labelColor=15181e" alt="正體中文"></a>
   <a href="README.vi.md"><img src="https://img.shields.io/badge/README-Ti%E1%BA%BFng%20Vi%E1%BB%87t-cfffcf?style=flat&labelColor=15181e" alt="Tiếng Việt"></a>
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/PRESS.md"><img src="docs/card.jpg" alt="568 tv-modellen · 156 merken · 36 talen · launcher van 609 KB. Genoemd in Bloomberg, TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris en nog 606 media: 622 artikelen uit 59 landen. Voorheen: het standaard Google TV-startscherm met een gesponsorde advertentie. Daarna: de Clean Your TV-launcher. #1 trending repository van de week, 19–25 oktober 2026, via trendshift.io." width="800"></a>
+  <a href="../PRESS.md"><img src="../card.jpg" alt="568 tv-modellen · 156 merken · 36 talen · launcher van 609 KB. Genoemd in Bloomberg, TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris en nog 606 media: 622 artikelen uit 59 landen. Voorheen: het standaard Google TV-startscherm met een gesponsorde advertentie. Daarna: de Clean Your TV-launcher. #1 trending repository van de week, 19–25 oktober 2026, via trendshift.io." width="800"></a>
 </p>
 
 **De virale tweet:** [x.com/gathint/status/2111379569030939102](https://x.com/gathint/status/2111379569030939102)
@@ -41,7 +41,7 @@
 Op 17 oktober 2026 plaatste ik voor-en-na-beelden van de tv van mijn ouders, die ik via wifi met Claude Code had opgeschoond.
 Het bericht kreeg 8,6 miljoen weergaven. Mensen gingen hetzelfde doen met hun eigen tv's en hun reacties vormden de basis voor de lijsten hier: meer dan 170 tv-modellen, aangeleverd door ruim 200 bijdragers in de eerste vier dagen. Tot en met de 19e heette deze repository tv-vibehack; oude links werken nog.
 
-Twee weken later was het de #1 trending repository op GitHub in de week van 19 tot 25 oktober, met ruim 46.000 sterren en 5.700 forks, en 1,4 miljoen weergaven en 260.000 clones in 14 dagen. Op 18 december waren het 65.000 sterren en 8.700 forks. De lijsten tellen nu 568 tv-modellen van 156 merken. De berichtgeving: 622 artikelen uit 59 landen en 944 video's op YouTube en Bilibili, allemaal in [docs/PRESS.md](docs/PRESS.md) (stand 26 december 2026).
+Twee weken later was het de #1 trending repository op GitHub in de week van 19 tot 25 oktober, met ruim 46.000 sterren en 5.700 forks, en 1,4 miljoen weergaven en 260.000 clones in 14 dagen. Op 18 december waren het 65.000 sterren en 8.700 forks. De lijsten tellen nu 568 tv-modellen van 156 merken. De berichtgeving: 622 artikelen uit 59 landen en 944 video's op YouTube en Bilibili, allemaal in [docs/PRESS.md](../PRESS.md) (stand 26 december 2026).
 
 **Thema's, schakelaars en uitbreidingen:** [cleanyour.tv/addons](https://cleanyour.tv/addons)
 
@@ -77,7 +77,7 @@ Je kunt onder meer Claude Code gebruiken (via [0G Private Computer](https://pc.0
 | Waar | Wat je moet doen |
 |---|---|
 | **1. Op de tv** | Instellingen → Apparaatvoorkeuren → Over → druk zeven keer op OK bij **Build** → ga terug → Ontwikkelaarsopties → schakel **USB-foutopsporing** in. Schakel ook Netwerk- of ADB-foutopsporing in als die optie beschikbaar is. Laat de tv aanstaan. |
-| **2. Op je computer** | Kloon de repository en open die map in je assistent (`git clone https://github.com/Gathin23/cleanyourtv`). Plak daarna de inhoud van [`PROMPT.md`](PROMPT.md) en vul je tv-model in. |
+| **2. Op je computer** | Kloon de repository en open die map in je assistent (`git clone https://github.com/Gathin23/cleanyourtv`). Plak daarna de inhoud van [`PROMPT.md`](../../PROMPT.md) en vul je tv-model in. |
 | **3. Volg de stappen** | Accepteer op de tv de melding 'USB-foutopsporing toestaan?' en beantwoord daarna de checklist: welke apps je gebruikt, de grootte en volgorde van het dock, en of je de spraakassistent, Chromecast en updates wilt behouden. |
 
 Het klonen is belangrijk: de assistent gebruikt de scripts `tools/disable.sh` en `launcher/build-and-install.sh` uit deze repository in plaats van zelf scripts te schrijven. De back-up, de bescherming van het startscherm en het hersteloverzicht worden daar beheerd.
@@ -103,13 +103,13 @@ En een tv die je niet langer tegenwerkt: geen gesponsorde rijen, geen opdringeri
 
 | | |
 |---|---|
-| ![De bovenbalk toont de geselecteerde app boven een sfeervolle gloed in de kleur van de app](docs/focus-2-up-netflix.png) | ![Het menu Ingangen: HDMI-poorten met aangesloten apparaten, AV en Live-tv](docs/inputs-menu.jpg) |
+| ![De bovenbalk toont de geselecteerde app boven een sfeervolle gloed in de kleur van de app](../focus-2-up-netflix.png) | ![Het menu Ingangen: HDMI-poorten met aangesloten apparaten, AV en Live-tv](../inputs-menu.jpg) |
 | *Bovenbalk en sfeervolle gloed* | *Ingangen: HDMI met verbindingsstatus, AV en Live-tv* |
-| ![Het raster met een glazen markering op een tegel en de naam eronder](docs/focus-1-fancode.png) | ![De klokschermbeveiliging: een subtiele klok die over de gloed beweegt](docs/clock-screensaver.png) |
+| ![Het raster met een glazen markering op een tegel en de naam eronder](../focus-1-fancode.png) | ![De klokschermbeveiliging: een subtiele klok die over de gloed beweegt](../clock-screensaver.png) |
 | *Het raster, één glazen markering en de naam van de tegel* | *Klokschermbeveiliging beweegt om inbranden te voorkomen* |
-| ![Het aurora-thema: een achtergrond en gekleurde knoppen, toegepast zonder opnieuw te bouwen](themes/aurora/screenshot.jpg) | ![Zes kolommen en een dock met zes apps uit config.json van een thema](themes/six-columns/screenshot.jpg) |
+| ![Het aurora-thema: een achtergrond en gekleurde knoppen, toegepast zonder opnieuw te bouwen](../../themes/aurora/screenshot.jpg) | ![Zes kolommen en een dock met zes apps uit config.json van een thema](../../themes/six-columns/screenshot.jpg) |
 | *Aurora-thema toegepast met `tools/theme.sh`* | *Zes kolommen en een dock met zes apps, dezelfde launcher* |
-| ![Een tegel verplaatsen: houd OK ingedrukt, kies Verplaatsen en verplaats de tegel terwijl de andere tegels dimmen](docs/tile-move.jpg) | ![De appbibliotheek: geïnstalleerde apps; met één druk voeg je een app weer toe aan het startscherm](docs/app-library.jpg) |
+| ![Een tegel verplaatsen: houd OK ingedrukt, kies Verplaatsen en verplaats de tegel terwijl de andere tegels dimmen](../tile-move.jpg) | ![De appbibliotheek: geïnstalleerde apps; met één druk voeg je een app weer toe aan het startscherm](../app-library.jpg) |
 | *Houd OK ingedrukt op een tegel en kies Verplaatsen; verplaats met de pijltjes en druk op Terug om de tegel neer te zetten* | *Appbibliotheek: met één druk zet je een verwijderde app terug op het startscherm* |
 
 <a id="supported-tvs"></a>
@@ -120,11 +120,11 @@ Alles waarop **Android TV** of **Google TV** draait.
 | Platform | Wat werkt |
 |---|---|
 | **Android TV, Google TV** | Zowel het opschonen als de launcher. |
-| **Fire TV** | Het opschonen: Fire OS staat niet toe dat een launcher van derden het startscherm overneemt. Op een Fire TV Stick 4K (AFTKM, Fire OS 8) draait de launcher toch boven op het startscherm van Amazon, met `stock_home_redirect`: zie [de lijst](examples/amazon-fire-tv-stick-4k-2023/debloat.txt). Op de Fire TV Box uit 2015 (Fire OS 5) werkt zelfs dat niet; elke `pm`-opdracht wordt geweigerd. |
+| **Fire TV** | Het opschonen: Fire OS staat niet toe dat een launcher van derden het startscherm overneemt. Op een Fire TV Stick 4K (AFTKM, Fire OS 8) draait de launcher toch boven op het startscherm van Amazon, met `stock_home_redirect`: zie [de lijst](../../examples/amazon-fire-tv-stick-4k-2023/debloat.txt). Op de Fire TV Box uit 2015 (Fire OS 5) werkt zelfs dat niet; elke `pm`-opdracht wordt geweigerd. |
 | **Enkele TCL-tv's voor de Chinese markt** | Deze weigeren elke launcher te installeren; dat staat bovenaan hun lijsten vermeld. |
-| **Samsung (Tizen), LG (webOS)** | Dit zijn andere systemen. Zie [SHOWCASE.md](SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) voor vier webOS-ports en [docs/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) voor wat een Samsung-tv uit 2021 via wifi teruggeeft (geen ADB, dus ook geen `pm disable-user`) als je een Tizen-port overweegt. |
+| **Samsung (Tizen), LG (webOS)** | Dit zijn andere systemen. Zie [SHOWCASE.md](../../SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) voor vier webOS-ports en [docs/devices/samsung-tizen.md](../devices/samsung-tizen.md) voor wat een Samsung-tv uit 2021 via wifi teruggeeft (geen ADB, dus ook geen `pm disable-user`) als je een Tizen-port overweegt. |
 
-Tested lists from contributors, one folder per model in [`examples/`](examples/):
+Tested lists from contributors, one folder per model in [`examples/`](../../examples/):
 
 <!-- tv-brands:start: generated by tools/gen_tables.py from examples/*/tv.json; edit those, not this -->
 
@@ -736,13 +736,13 @@ Alwtniet, Anker Nebula, Aurzen, BYINTEK, Chihi, Dangbei, Epson, Gadnic, HOTACK, 
 
 </details>
 
-Staat jouw tv er niet bij? De prompt spoort de overbodige software zelf op. Voeg daarna jouw lijst toe, zodat de volgende gebruiker met hetzelfde model die stap kan overslaan: [CONTRIBUTING.md](CONTRIBUTING.md).
+Staat jouw tv er niet bij? De prompt spoort de overbodige software zelf op. Voeg daarna jouw lijst toe, zodat de volgende gebruiker met hetzelfde model die stap kan overslaan: [CONTRIBUTING.md](../../CONTRIBUTING.md).
 
 <a id="doing-it-by-hand"></a>
 ## Zelf handmatig uitvoeren
 
 Alles wat de assistent doet, kun je ook zelf uitvoeren. De hulpmiddelen hebben alleen Python 3 nodig.
-`tools/tv.py` communiceert via netwerk-ADB op poort 5555. Blijft die poort gesloten en biedt de tv draadloze foutopsporing met een koppelingscode (zoals Chromecast met Google TV en Google TV Streamer), koppel dan eenmalig met de standaardversie van `adb` en voer eerst `adb tcpip 5555` uit, zoals beschreven in [Problemen oplossen](docs/TROUBLESHOOTING.md#connecting).
+`tools/tv.py` communiceert via netwerk-ADB op poort 5555. Blijft die poort gesloten en biedt de tv draadloze foutopsporing met een koppelingscode (zoals Chromecast met Google TV en Google TV Streamer), koppel dan eenmalig met de standaardversie van `adb` en voer eerst `adb tcpip 5555` uit, zoals beschreven in [Problemen oplossen](../TROUBLESHOOTING.md#connecting).
 
 ```bash
 python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt
@@ -759,22 +759,22 @@ tools/theme.sh themes/aurora                                 # push a theme; --r
 
 | Hulpmiddel | Functie |
 |---|---|
-| [`tools/tv.py`](tools/tv.py) | ADB-client in pure Python: shell, batch, push, pull, opnieuw opstarten en schermafbeeldingen maken; desgewenst worden eerst toetsen van de afstandsbediening ingedrukt. Werkt ook waar het standaardprogramma `adb` wordt geblokkeerd. |
-| [`tools/b64push.py`](tools/b64push.py) | Uploadt grote bestanden, zoals APK's, in base64-blokken en controleert de controlesom. |
-| [`tools/relay.py`](tools/relay.py) | Stuurt een lokale poort door naar de ADB-poort van de tv, voor assistenten waarvan de sandbox je netwerk niet kan bereiken. Luistert alleen op deze computer. [Handleiding](tools/relay.md). |
-| [`tools/disable.sh`](tools/disable.sh), [`restore.sh`](tools/restore.sh) | Past een opschoonlijst toe of maakt die ongedaan op basis van de vastgelegde toestand van vóór de wijziging. |
-| [`tools/recovery.py`](tools/recovery.py) | Schrijft het herstelbestand dat `disable.sh` nodig heeft om wijzigingen ongedaan te maken en toont de herstelopdrachten. |
-| [`tools/check.py`](tools/check.py) | Vergelijkt de tv met de toegepaste lijst om te zien wat een firmware-update heeft teruggedraaid; `--fix` herstelt de lijst. |
-| [`tools/adb-closed.py`](tools/adb-closed.py) | Controleert of de netwerk-ADB-poort van de tv gesloten is zodra foutopsporing uitstaat: eindigt met 0 als de tv de verbinding weigert, 1 als de poort nog open is en 2 als er niets antwoordde of de controle zelf niet kon worden uitgevoerd. `nc` is niet nodig. |
-| [`tools/privacy.py`](tools/privacy.py) | Controleert de tv op mogelijke spraak-, ACR- en telemetriecomponenten en toont het bewijs per component. Met `--write` zet je de resultaten om in een lijst die `disable.sh` en `restore.sh` kunnen verwerken. |
-| [`tools/theme.sh`](tools/theme.sh), [`theme_restart.py`](tools/theme_restart.py) | Stuurt een map uit [`themes/`](themes/) naar de launcher en start het startscherm opnieuw. |
-| [`tools/manage.py`](tools/manage.py) | Toont alle uitbreidingen, thema's en schakelaars met een schermafbeelding, laat zien wat op de tv staat en installeert, werkt bij of verwijdert items via het eigen script van de maker. |
-| [`tools/bench.py`](tools/bench.py) | Meet de launcher die op HOME reageert: toetsvertraging, verplaatsing van de focus, haperende frames, koude start, terugkeer naar het startscherm en het CPU- en PSS-gebruik in rust. Wijzigt niets op de tv en schrijft de ruwe metingen per toets naar JSON; extra installatie is niet nodig. |
-| [`tools/trace.py`](tools/trace.py), [`trace_report.py`](tools/trace_report.py) | Legt Perfetto-traces van de launcher vast (terugkeer naar het startscherm, koude start en D-pad) en rapporteert waar de tijd per uitvoering naartoe gaat, inclusief vergelijking vóór en na een wijziging. Optioneel; vereist [`requirements-perf.txt`](tools/requirements-perf.txt). [Handleiding](tools/trace.md). |
-| [`tools/flamechart.py`](tools/flamechart.py) | Maakt voor een pull request een flame chart vóór en na de wijziging op basis van die traces: één baan per thread op een gedeelde tijdschaal, met het werk waarop de wijziging zich richt in magenta en met de totale duur. Optioneel, net als de trace-hulpmiddelen. [Handleiding](tools/flamechart.md). |
-| [`tools/screendiff.py`](tools/screendiff.py) | Vergelijkt schermafbeeldingen van vóór en na pixel voor pixel, laat de klok en alles wat je maskeert buiten beschouwing en slaat beide afbeeldingen op met de wifi-naam vervaagd. Optioneel, net als de trace-hulpmiddelen. [Handleiding](tools/screendiff.md). |
-| [`tools/race_calendar.py`](tools/race_calendar.py) | Schrijft de F1-kalender van dit seizoen in een thema voor de raceweekendmodus, via de gratis Jolpica-API. |
-| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Bouwt een verkleinde release (ongeveer 609 KB), installeert deze, schakelt het startscherm om en draait de wijziging terug als de nieuwe launcher niet het startscherm wordt. |
+| [`tools/tv.py`](../../tools/tv.py) | ADB-client in pure Python: shell, batch, push, pull, opnieuw opstarten en schermafbeeldingen maken; desgewenst worden eerst toetsen van de afstandsbediening ingedrukt. Werkt ook waar het standaardprogramma `adb` wordt geblokkeerd. |
+| [`tools/b64push.py`](../../tools/b64push.py) | Uploadt grote bestanden, zoals APK's, in base64-blokken en controleert de controlesom. |
+| [`tools/relay.py`](../../tools/relay.py) | Stuurt een lokale poort door naar de ADB-poort van de tv, voor assistenten waarvan de sandbox je netwerk niet kan bereiken. Luistert alleen op deze computer. [Handleiding](../../tools/relay.md). |
+| [`tools/disable.sh`](../../tools/disable.sh), [`restore.sh`](../../tools/restore.sh) | Past een opschoonlijst toe of maakt die ongedaan op basis van de vastgelegde toestand van vóór de wijziging. |
+| [`tools/recovery.py`](../../tools/recovery.py) | Schrijft het herstelbestand dat `disable.sh` nodig heeft om wijzigingen ongedaan te maken en toont de herstelopdrachten. |
+| [`tools/check.py`](../../tools/check.py) | Vergelijkt de tv met de toegepaste lijst om te zien wat een firmware-update heeft teruggedraaid; `--fix` herstelt de lijst. |
+| [`tools/adb-closed.py`](../../tools/adb-closed.py) | Controleert of de netwerk-ADB-poort van de tv gesloten is zodra foutopsporing uitstaat: eindigt met 0 als de tv de verbinding weigert, 1 als de poort nog open is en 2 als er niets antwoordde of de controle zelf niet kon worden uitgevoerd. `nc` is niet nodig. |
+| [`tools/privacy.py`](../../tools/privacy.py) | Controleert de tv op mogelijke spraak-, ACR- en telemetriecomponenten en toont het bewijs per component. Met `--write` zet je de resultaten om in een lijst die `disable.sh` en `restore.sh` kunnen verwerken. |
+| [`tools/theme.sh`](../../tools/theme.sh), [`theme_restart.py`](../../tools/theme_restart.py) | Stuurt een map uit [`themes/`](../../themes/) naar de launcher en start het startscherm opnieuw. |
+| [`tools/manage.py`](../../tools/manage.py) | Toont alle uitbreidingen, thema's en schakelaars met een schermafbeelding, laat zien wat op de tv staat en installeert, werkt bij of verwijdert items via het eigen script van de maker. |
+| [`tools/bench.py`](../../tools/bench.py) | Meet de launcher die op HOME reageert: toetsvertraging, verplaatsing van de focus, haperende frames, koude start, terugkeer naar het startscherm en het CPU- en PSS-gebruik in rust. Wijzigt niets op de tv en schrijft de ruwe metingen per toets naar JSON; extra installatie is niet nodig. |
+| [`tools/trace.py`](../../tools/trace.py), [`trace_report.py`](../../tools/trace_report.py) | Legt Perfetto-traces van de launcher vast (terugkeer naar het startscherm, koude start en D-pad) en rapporteert waar de tijd per uitvoering naartoe gaat, inclusief vergelijking vóór en na een wijziging. Optioneel; vereist [`requirements-perf.txt`](../../tools/requirements-perf.txt). [Handleiding](../../tools/trace.md). |
+| [`tools/flamechart.py`](../../tools/flamechart.py) | Maakt voor een pull request een flame chart vóór en na de wijziging op basis van die traces: één baan per thread op een gedeelde tijdschaal, met het werk waarop de wijziging zich richt in magenta en met de totale duur. Optioneel, net als de trace-hulpmiddelen. [Handleiding](../../tools/flamechart.md). |
+| [`tools/screendiff.py`](../../tools/screendiff.py) | Vergelijkt schermafbeeldingen van vóór en na pixel voor pixel, laat de klok en alles wat je maskeert buiten beschouwing en slaat beide afbeeldingen op met de wifi-naam vervaagd. Optioneel, net als de trace-hulpmiddelen. [Handleiding](../../tools/screendiff.md). |
+| [`tools/race_calendar.py`](../../tools/race_calendar.py) | Schrijft de F1-kalender van dit seizoen in een thema voor de raceweekendmodus, via de gratis Jolpica-API. |
+| [`launcher/build-and-install.sh`](../../launcher/build-and-install.sh) | Bouwt een verkleinde release (ongeveer 609 KB), installeert deze, schakelt het startscherm om en draait de wijziging terug als de nieuwe launcher niet het startscherm wordt. |
 
 De scripts zorgen er altijd voor dat de tv een startscherm-app behoudt: ze schakelen alleen een herkende standaardlauncher uit en slaan die app in een lijst over totdat een andere launcher op HOME reageert. Zie hieronder voor meer informatie.
 
@@ -813,7 +813,7 @@ Paden naar opschoonlijsten die je aan `disable.sh` en `restore.sh` meegeeft, zij
 Op de vraag 'Welke van deze pakketten luistert mee?' bestaat geen eerlijk antwoord in één regel. Een scan van machtigingen maakt het beeld vaak nog onduidelijker: op veel tv's draaien de meeste pakketten als `android.uid.system`, waardoor vijftig pakketten `RECORD_AUDIO: granted=true` kunnen tonen zonder ook maar iets op te nemen. Bij andere tv's zit de microfoon in de afstandsbediening in plaats van in het scherm. En een pakket zonder audiomachtiging kan nog steeds alles op het scherm herkennen: ACR-clients zoals `tv.inscape.tvclient.tvclient.inscapeacr` herkennen inhoud aan de hand van het beeld en hebben alleen `INTERNET` nodig.
 
 `tools/privacy.py` rapporteert wat de tv daadwerkelijk aangeeft, in plaats van te gokken:
-`TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py` toont kandidaten voor spraak, ACR en telemetrie in maximaal vier groepen - de drie soorten waarvoor het script een taak kan benoemen, en een vierde voor pakketten die alleen op naam overeenkomen - telkens met het bijbehorende bewijs. Een kandidaat kan worden genoemd door de eigen `voice_interaction_service` van de firmware, een bekende component uit [`examples/`](examples/) of alleen door een overeenkomende naam. Het rapport vermeldt ook of het pakket `RECORD_AUDIO` declareert, dezelfde systeem-UID deelt en of de teruggegeven AppOps-geschiedenis microfoontoegang bevat. Een ingestelde modus of een geweigerde poging bewijst op zichzelf geen toegang.
+`TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py` toont kandidaten voor spraak, ACR en telemetrie in maximaal vier groepen - de drie soorten waarvoor het script een taak kan benoemen, en een vierde voor pakketten die alleen op naam overeenkomen - telkens met het bijbehorende bewijs. Een kandidaat kan worden genoemd door de eigen `voice_interaction_service` van de firmware, een bekende component uit [`examples/`](../../examples/) of alleen door een overeenkomende naam. Het rapport vermeldt ook of het pakket `RECORD_AUDIO` declareert, dezelfde systeem-UID deelt en of de teruggegeven AppOps-geschiedenis microfoontoegang bevat. Een ingestelde modus of een geweigerde poging bewijst op zichzelf geen toegang.
 
 Met `--write privacy.txt` zet je de geïdentificeerde kandidaten om in een gewone opschoonlijst. Je gebruikt vervolgens de bekende opdrachten (`tools/disable.sh` en `tools/restore.sh`) om die toe te passen of ongedaan te maken. Pakketten die alleen op naam overeenkomen, worden weggelaten tenzij je `--include-low` opgeeft. Controleer die pakketten eerst met `dumpsys package <name>`.
 
@@ -824,18 +824,18 @@ De controle kan niet bewijzen wat de bedoeling is. `appops` laat zien dat een be
 
 Een klein, native startscherm voor Android TV: **ongeveer 609 KB**, geschreven in gewone Java en ontworpen voor tv's met 1 GB RAM. Geen vervagingseffecten, geen video, geen netwerktoestemming en geen achtergrondservices.
 
-De **tv** moet Android 8.0 (API 26) of nieuwer gebruiken. `minSdk` stelt de minimale versie in tijdens het bouwen in [`launcher/app/build.gradle`](launcher/app/build.gradle). Het installatiescript vraagt vóór het bouwen de waarde van `ro.build.version.sdk` op, zodat een oudere tv beide versienummers te zien krijgt in plaats van pas bij `pm install` te mislukken. Zie [Problemen oplossen](docs/TROUBLESHOOTING.md) voor wat op zo'n tv nog mogelijk is.
+De **tv** moet Android 8.0 (API 26) of nieuwer gebruiken. `minSdk` stelt de minimale versie in tijdens het bouwen in [`launcher/app/build.gradle`](../../launcher/app/build.gradle). Het installatiescript vraagt vóór het bouwen de waarde van `ro.build.version.sdk` op, zodat een oudere tv beide versienummers te zien krijgt in plaats van pas bij `pm install` te mislukken. Zie [Problemen oplossen](../TROUBLESHOOTING.md) voor wat op zo'n tv nog mogelijk is.
 
 | Onderdeel | Werking |
 |---|---|
-| **Configuratie** | Volgorde van het dock, verborgen apps, Live-tv-app, 4 tot 7 tegels per rij en minder beweging. Alles staat in [`config.xml`](launcher/app/src/main/res/values/config.xml). |
+| **Configuratie** | Volgorde van het dock, verborgen apps, Live-tv-app, 4 tot 7 tegels per rij en minder beweging. Alles staat in [`config.xml`](../../launcher/app/src/main/res/values/config.xml). |
 | **Instellingen op de tv** | Houd OK ingedrukt op Instellingen om de launcherinstellingen te openen. Met de optionele instelling `launcher_settings_button` opent een gewone klik ze direct; de tv-instellingen blijven beschikbaar via de instellingenpagina en de tegel van die app. |
-| **Thema's** | Achtergrond, wallpaper en indeling komen uit een via wifi verzonden `config.json`; opnieuw bouwen is niet nodig. In [`themes/`](themes/) staan zevenendertig thema's, inclusief het ingebouwde `default/`. |
+| **Thema's** | Achtergrond, wallpaper en indeling komen uit een via wifi verzonden `config.json`; opnieuw bouwen is niet nodig. In [`themes/`](../../themes/) staan zevenendertig thema's, inclusief het ingebouwde `default/`. |
 | **36 talen** | Volgt de taal van de tv, met een volledig gespiegeld rechts-naar-links ontwerp voor Hebreeuws. |
-| **Appbibliotheek** | Optioneel: bekijk alle geïnstalleerde apps en voeg snelkoppelingen op het startscherm toe of verwijder ze. Zie [de handleiding voor de appbibliotheek](docs/app-library.md). |
+| **Appbibliotheek** | Optioneel: bekijk alle geïnstalleerde apps en voeg snelkoppelingen op het startscherm toe of verwijder ze. Zie [de handleiding voor de appbibliotheek](../app-library.md). |
 | **Tegelmenu** | Standaard aan (`tile_menu`): houd OK ingedrukt op een tegel voor Verplaatsen en App-info, en met de appbibliotheek aan ook Verwijderen van startscherm. Staat dit uit, dan opent lang indrukken de app-info. |
-| **Modulekaarten** | Elke tv-app kan een eigen tegel aanbieden; je keurt elke app één keer goed. Zie [`docs/modules.md`](docs/modules.md). |
-| **Uitbreidingen** | Optionele apps die als modulekaart worden toegevoegd. Ze staan in [`addons/`](addons/) en worden nooit in de launcher ingebouwd. |
+| **Modulekaarten** | Elke tv-app kan een eigen tegel aanbieden; je keurt elke app één keer goed. Zie [`docs/modules.md`](../modules.md). |
+| **Uitbreidingen** | Optionele apps die als modulekaart worden toegevoegd. Ze staan in [`addons/`](../../addons/) en worden nooit in de launcher ingebouwd. |
 | **Klokschermbeveiliging** | Een langzaam bewegende klok over de gloed, zodat het beeld niet inbrandt. |
 | **Knoppen op de afstandsbediening** | Houdt de knoppen voor Invoer, YouTube en Instellingen werkend nadat de standaardlauncher is uitgeschakeld. |
 
@@ -849,7 +849,7 @@ Hiervoor heb je JDK 17 en Android SDK-platform 34 nodig. Op macOS: `brew install
 <details>
 <summary><b>Configureren</b></summary>
 
-[`config.xml`](launcher/app/src/main/res/values/config.xml) bepaalt de volgorde van het dock, verborgen apps, het pakket voor Live-tv, het aantal kolommen (vanaf vijf kolommen worden de tegels kleiner), rijen onder het dock, een optionele VPN-app voor de netwerkindicator en `reduced_motion` voor tv's waarvan de GPU de animaties niet kan bijhouden. Thema's stellen dezelfde sleutels in en voegen een achtergrondkleur en wallpaper toe.
+[`config.xml`](../../launcher/app/src/main/res/values/config.xml) bepaalt de volgorde van het dock, verborgen apps, het pakket voor Live-tv, het aantal kolommen (vanaf vijf kolommen worden de tegels kleiner), rijen onder het dock, een optionele VPN-app voor de netwerkindicator en `reduced_motion` voor tv's waarvan de GPU de animaties niet kan bijhouden. Thema's stellen dezelfde sleutels in en voegen een achtergrondkleur en wallpaper toe.
 
 </details>
 
@@ -880,7 +880,7 @@ Bij Hebreeuws wordt de indeling gespiegeld: menuknoppen staan links, datum en kl
 <details>
 <summary><b>Modulekaarten</b></summary>
 
-Elke tv-app kan een eigen tegel declareren (label, bijschrift en gloed). De launcher vraagt per app één keer toestemming, verbergt de tegel standaard en onthoudt je keuze voor de ondertekeningssleutel en kaartnaam van die app. Houd OK ingedrukt op Instellingen en kies Modulekaarten om je keuze te wijzigen. Zelf een modulekaart maken: [`docs/modules.md`](docs/modules.md); de specificatie: [`docs/specs/card.md`](docs/specs/card.md).
+Elke tv-app kan een eigen tegel declareren (label, bijschrift en gloed). De launcher vraagt per app één keer toestemming, verbergt de tegel standaard en onthoudt je keuze voor de ondertekeningssleutel en kaartnaam van die app. Houd OK ingedrukt op Instellingen en kies Modulekaarten om je keuze te wijzigen. Zelf een modulekaart maken: [`docs/modules.md`](../modules.md); de specificatie: [`docs/specs/card.md`](../specs/card.md).
 
 </details>
 
@@ -903,7 +903,7 @@ tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.Clock
 - Met het voorvoegsel `hold:` in een `app_keys`-item krijgt die knop een tweede app: een gewone druk opent de app zonder voorvoegsel; een halve seconde ingedrukt houden opent de tweede app (via keycode of `hold:scan:...`). Een item kan een activity (`package/.Activity`) aanwijzen, bijvoorbeeld de snelle balk van een uitbreiding, in plaats van het launcher-item van de app.
 - In plaats van een app kan een `app_keys`-item een actie noemen: `back`, `home`, `recents`, `mute`, `sleep`, `screensaver`, `settings` of `wifi`. Zo kan een ongebruikte kleurknop het geluid dempen of, als je hem ingedrukt houdt, de tv in stand-by zetten.
 - `HOME_KEY_SERVICE=1` herstelt ook streamingsticks waarvan de Home-knop `ALL_APPS` verstuurt en opent Instellingen met de **tandwielknop** op de afstandsbediening, zelfs als Android die knop niet koppelt (scancodes of keycodes in `config.xml`).
-- Met `settings_key_panel` opent de tandwielknop een [klein paneel met snelle instellingen](docs/quick-settings-panel.jpg) boven het startscherm of een willekeurige app, met Tv-instellingen, Beeldscherm, Netwerk, Apps en Launcherinstellingen.
+- Met `settings_key_panel` opent de tandwielknop een [klein paneel met snelle instellingen](../quick-settings-panel.jpg) boven het startscherm of een willekeurige app, met Tv-instellingen, Beeldscherm, Netwerk, Apps en Launcherinstellingen.
 
 </details>
 
@@ -988,11 +988,11 @@ Op Windows is de overeenkomstige opdracht `tools\venv\Scripts\python.exe -I tool
 <a id="when-something-goes-wrong"></a>
 ## Als er iets misgaat
 
-Een volledig overzicht van bekende problemen staat in [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). Dit zijn de drie belangrijkste:
+Een volledig overzicht van bekende problemen staat in [docs/TROUBLESHOOTING.md](../TROUBLESHOOTING.md). Dit zijn de drie belangrijkste:
 
 - 🍎 **macOS blokkeert `adb connect`** ('No route to host') door de privacy-instelling voor het lokale netwerk. `tools/tv.py` omzeilt het binaire programma.
 - ⚠️ **Schakel de standaardlauncher pas uit nadat de nieuwe launcher is geïnstalleerd en actief is**; anders kan het startscherm op een fabrieks-testapp terechtkomen. Het installatiescript zorgt voor de juiste volgorde.
-- 🔁 **Op Google TV kan de installatiewizard** (`com.google.android.tungsten.setupwraith`) het startscherm overnemen en een herstartlus veroorzaken nadat de standaardlauncher is uitgeschakeld. Schakel deze wizard ook uit en neem hem op in `debloat.txt`, zodat herstellen hem weer inschakelt. Controleer eerst `dumpsys wifi | grep -o 'cname=[^ ]*'`: als het wifi-netwerk tijdens de installatie is opgeslagen, hoort het bij setupwraith en wordt het netwerk verwijderd als je die uitschakelt. Maak eerst opnieuw verbinding met het netwerk via Instellingen; `tools/disable.sh` slaat setupwraith over totdat je dat hebt gedaan. Op Google's eigen Chromecast en de Google TV Streamer gaat ook casten vanaf een telefoon verloren; zie [Problemen oplossen](docs/TROUBLESHOOTING.md). Zit je al vast? Voer `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'` uit.
+- 🔁 **Op Google TV kan de installatiewizard** (`com.google.android.tungsten.setupwraith`) het startscherm overnemen en een herstartlus veroorzaken nadat de standaardlauncher is uitgeschakeld. Schakel deze wizard ook uit en neem hem op in `debloat.txt`, zodat herstellen hem weer inschakelt. Controleer eerst `dumpsys wifi | grep -o 'cname=[^ ]*'`: als het wifi-netwerk tijdens de installatie is opgeslagen, hoort het bij setupwraith en wordt het netwerk verwijderd als je die uitschakelt. Maak eerst opnieuw verbinding met het netwerk via Instellingen; `tools/disable.sh` slaat setupwraith over totdat je dat hebt gedaan. Op Google's eigen Chromecast en de Google TV Streamer gaat ook casten vanaf een telefoon verloren; zie [Problemen oplossen](../TROUBLESHOOTING.md). Zit je al vast? Voer `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'` uit.
 
 <a id="questions-people-ask"></a>
 ## Veelgestelde vragen
@@ -1018,7 +1018,7 @@ Deze apps zijn onafhankelijke projecten, niet verbonden aan of goedgekeurd door 
 
 Er wordt niets geflasht, geroot of verwijderd; pakketten worden uitgeschakeld in het gebruikersprofiel. Het risico is dat je iets uitschakelt waarvan de tv afhankelijk is. Pas lijsten daarom in kleine stappen toe en houd het herstelscript bij de hand. Via Instellingen → Apps op de tv kun je pakketten ook zonder deze hulpmiddelen opnieuw inschakelen.
 
-Als de tv niet meer ver genoeg opstart om dit te doen of ADB te gebruiken, is een fabrieksreset via het herstelmenu meestal de oplossing ([#1578](https://github.com/Gathin23/cleanyourtv/issues/1578)). Alles wat deze hulpmiddelen wijzigen, staat in gebruikersgegevens die bij de reset worden gewist. Alle uitgeschakelde apps worden dus teruggezet en de nieuwe launcher verdwijnt, samen met je eigen apps en accounts. Als de tv na de reset nog steeds in een herstartlus zit, wijst dat eerder op een hardwareprobleem dan op het opschonen ([#1592](https://github.com/Gathin23/cleanyourtv/issues/1592)). In [Problemen oplossen](docs/TROUBLESHOOTING.md#working-on-the-tv) staan de gevallen die tot nu toe zijn gezien.
+Als de tv niet meer ver genoeg opstart om dit te doen of ADB te gebruiken, is een fabrieksreset via het herstelmenu meestal de oplossing ([#1578](https://github.com/Gathin23/cleanyourtv/issues/1578)). Alles wat deze hulpmiddelen wijzigen, staat in gebruikersgegevens die bij de reset worden gewist. Alle uitgeschakelde apps worden dus teruggezet en de nieuwe launcher verdwijnt, samen met je eigen apps en accounts. Als de tv na de reset nog steeds in een herstartlus zit, wijst dat eerder op een hardwareprobleem dan op het opschonen ([#1592](https://github.com/Gathin23/cleanyourtv/issues/1592)). In [Problemen oplossen](../TROUBLESHOOTING.md#working-on-the-tv) staan de gevallen die tot nu toe zijn gezien.
 
 </details>
 
@@ -1041,7 +1041,7 @@ De launcher toont alleen wat er is geïnstalleerd en start apps met intents die 
 <summary><b>Kan ik dit doen voor iemand in een ander huis?</b></summary>
 
 Ja, via een privéverbinding met [Tailscale](https://tailscale.com) in plaats van hetzelfde wifi-netwerk. Dat kan met Tailscale op hun tv, gedeeld met jou, of via een computer of Apple TV bij hen thuis die de verbinding doorstuurt. Open hiervoor nooit de ADB-poort op hun router. Stapsgewijze uitleg staat in
-[docs/REMOTE.md](docs/REMOTE.md).
+[docs/REMOTE.md](../REMOTE.md).
 
 </details>
 
@@ -1070,7 +1070,7 @@ tools/tv.py 'settings put global private_dns_mode hostname'
 YouTube-advertenties worden niet verwijderd, omdat ze van dezelfde servers komen als de video's. Als de tv 'Geen internet' meldt, is de resolver uitgevallen of onbereikbaar. Schakel terug om alles te herstellen:
 `tools/tv.py 'settings put global private_dns_mode opportunistic'`. Voor die opdracht moet foutopsporing weer ingeschakeld zijn, omdat de Instellingen-app van Android TV geen pagina voor Private DNS heeft (niet in AOSP en ook niet in Google TV 14 op een Chromecast met Google TV 4K). ADB maakt rechtstreeks verbinding met het adres van de tv en kan dus nog verbinding maken terwijl de resolver niet werkt.
 Een resolver die wel reageert, kan alsnog één app verstoren. Als één app niet werkt terwijl de rest wel afspeelt, raadpleeg dan
-[één app weigert af te spelen](docs/TROUBLESHOOTING.md#one-app-refuses-to-play-while-the-rest-of-the-tv-is-online)
+[één app weigert af te spelen](../TROUBLESHOOTING.md#one-app-refuses-to-play-while-the-rest-of-the-tv-is-online)
 voordat je de app zelf gaat onderzoeken.
 
 </details>
@@ -1082,7 +1082,7 @@ Een paar. Hiervoor is geen ADB nodig, je kunt ze met de afstandsbediening terugz
 
 - **Instellingen → Privacy → Advertenties**: verwijder de advertentie-ID of schakel 'Afmelden voor advertentiepersonalisatie' in. Op Android TV staat dit onder Over → Juridische informatie → Advertenties (op sommige tv's onder Apparaatvoorkeuren).
 - **Instellingen → Privacy → Locatie**: schakel dit uit. De netwerkindicator van de launcher kan dan 'Wifi' tonen in plaats van de netwerknaam.
-- **Instellingen → Privacy → Gebruik en diagnostiek**: schakel dit vóór het opschonen uit. Op een Chromecast met Google TV 4K wordt deze pagina geleverd door setupwraith, die in de meeste Google TV-lijsten wordt uitgeschakeld om van launcher te wisselen. Op een [Hisense 50A6H4](examples/hisense-smarttv-4k-ffm-android11/debloat.txt) opende de pagina na het opschonen niets meer.
+- **Instellingen → Privacy → Gebruik en diagnostiek**: schakel dit vóór het opschonen uit. Op een Chromecast met Google TV 4K wordt deze pagina geleverd door setupwraith, die in de meeste Google TV-lijsten wordt uitgeschakeld om van launcher te wisselen. Op een [Hisense 50A6H4](../../examples/hisense-smarttv-4k-ffm-android11/debloat.txt) opende de pagina na het opschonen niets meer.
 - **Instellingen → Netwerk en internet → Scannen altijd beschikbaar**: schakel dit uit. Hierdoor kunnen de locatieservice van Google en andere apps ook naar wifi-netwerken zoeken als wifi uitstaat. Dit is vooral relevant voor een tv die via ethernet is verbonden.
 - **Instellingen → Accounts en inloggen → je profiel → Modus Alleen apps**, waarbij launcherx ingeschakeld blijft (`stock_home_redirect` of `debloat-keep-cast.txt` voor de Chromecast). Het eigen startscherm van Google TV toont dan geen gepersonaliseerde aanbevelingen meer en casten blijft werken, maar Zoeken en de Assistent worden uitgeschakeld. De instelling zit in launcherx en verdwijnt dus als een lijst launcherx uitschakelt.
 
@@ -1109,13 +1109,13 @@ Bouw de APK met het script van één regel; dat duurt ongeveer een minuut en je 
 <a id="contributing"></a>
 ## Bijdragen
 
-De nuttigste bijdrage is de opschoonlijst voor jouw tv, zodat de volgende gebruiker met dat model het wiel niet opnieuw hoeft uit te vinden. In [CONTRIBUTING.md](CONTRIBUTING.md) staan het vereiste formaat en de tests. Werk je met een codeeragent? [AGENTS.md](AGENTS.md) bevat dezelfde regels.
+De nuttigste bijdrage is de opschoonlijst voor jouw tv, zodat de volgende gebruiker met dat model het wiel niet opnieuw hoeft uit te vinden. In [CONTRIBUTING.md](../../CONTRIBUTING.md) staan het vereiste formaat en de tests. Werk je met een codeeragent? [AGENTS.md](../../AGENTS.md) bevat dezelfde regels.
 
 | Hoe je kunt helpen | Wat dit inhoudt |
 |---|---|
 | **De opschoonlijst voor jouw tv** | De nuttigste bijdrage: de volgende gebruiker met dat model hoeft de software niet opnieuw te inventariseren. |
 | **Launcher en prompt** | Verbeteringen aan de launcher en duidelijkere promptteksten zijn ook welkom. |
-| **Iets gebouwd op dit project?** | Voeg een launcher, port of thema toe aan [SHOWCASE.md](SHOWCASE.md). Daar staan al 327 projecten, ingedeeld in startschermen, forks, uitbreidingen, hulpmiddelen en andere platforms, met een index per tv-merk. |
+| **Iets gebouwd op dit project?** | Voeg een launcher, port of thema toe aan [SHOWCASE.md](../../SHOWCASE.md). Daar staan al 327 projecten, ingedeeld in startschermen, forks, uitbreidingen, hulpmiddelen en andere platforms, met een index per tv-merk. |
 
 De volgende mensen hebben bijgedragen aan deze repository:
 
@@ -1135,7 +1135,7 @@ De volgende mensen hebben bijgedragen aan deze repository:
 |---|---|
 | **Vragen over je tv** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
 | **Pers en vragen** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Beveiligingsproblemen** | Meld deze vertrouwelijk via het tabblad [Security](https://github.com/Gathin23/cleanyourtv/security); zie [`SECURITY.md`](SECURITY.md). |
+| **Beveiligingsproblemen** | Meld deze vertrouwelijk via het tabblad [Security](https://github.com/Gathin23/cleanyourtv/security); zie [`SECURITY.md`](../../SECURITY.md). |
 
 <a id="legal"></a>
 ## Juridische informatie
@@ -1148,4 +1148,4 @@ De volgende mensen hebben bijgedragen aan deze repository:
 <a id="licence"></a>
 ## Licentie
 
-MIT; zie [`LICENSE`](LICENSE). Het lettertype Outfit valt onder de SIL Open Font License; zie `launcher/FONT-LICENSE-OFL.txt`.
+MIT; zie [`LICENSE`](../../LICENSE). Het lettertype Outfit valt onder de SIL Open Font License; zie `launcher/FONT-LICENSE-OFL.txt`.

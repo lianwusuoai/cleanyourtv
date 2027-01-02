@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="docs/banner.png" alt="CleanYourTV: বিজ্ঞাপন ছাড়া আপনার টিভি" width="800"></a>
+  <a href="https://cleanyour.tv"><img src="../banner.png" alt="CleanYourTV: বিজ্ঞাপন ছাড়া আপনার টিভি" width="800"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · বাংলা · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
+  <a href="../../README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · বাংলা · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
 </p>
 
 <p align="center">
   <a href="https://cleanyour.tv">প্রকল্পের ওয়েবসাইট</a> ·
-  <a href="PROMPT.md">অ্যাসিস্ট্যান্টের প্রম্পট</a> ·
-  <a href="examples/README.md">টিভির তালিকা</a> ·
-  <a href="SHOWCASE.md">কমিউনিটির প্রকল্প</a>
+  <a href="../../PROMPT.md">অ্যাসিস্ট্যান্টের প্রম্পট</a> ·
+  <a href="../../examples/README.md">টিভির তালিকা</a> ·
+  <a href="../../SHOWCASE.md">কমিউনিটির প্রকল্প</a>
 </p>
 
 # CleanYourTV: বাংলা নির্দেশিকা
@@ -21,8 +21,8 @@
 না, আর এক লাইনের কমান্ডে সব আগের মতো ফিরিয়ে আনা যায়।
 
 এই পাতাটি মূল বিষয়গুলো সংক্ষেপে বলে। প্রতিটি মডেল, অঞ্চল আর ফার্মওয়্যারের নিজস্ব অ্যাপ ও সীমাবদ্ধতা আছে, তাই
-আগে নিজের টিভির সাথে মিলিয়ে নিন। কিছু বদলালে [ইংরেজি README](README.md)-ই মূল সংস্করণ; প্রতিটি মডেলের নোট আছে
-[টিভির তালিকায়](examples/README.md)।
+আগে নিজের টিভির সাথে মিলিয়ে নিন। কিছু বদলালে [ইংরেজি README](../../README.md)-ই মূল সংস্করণ; প্রতিটি মডেলের নোট আছে
+[টিভির তালিকায়](../../examples/README.md)।
 
 **Samsung, LG, Roku, Vizio বা Hisense VIDAA টিভি?** সেখানে CleanYourTV চলে না, তবে রিমোট দিয়েই ট্র্যাকিং বন্ধ করা
 যায়: [cleanyour.tv/not-android](https://cleanyour.tv/not-android)
@@ -41,7 +41,7 @@ Android TV-তে ফোনের মতোই ডিবাগ ব্রিজ (
 | **বন্ধ করা** | নির্মাতার টেলিমেট্রি, বিজ্ঞাপন সার্ভিস, কনটেন্টের সারি আর অপ্রয়োজনীয় অ্যাপ, `pm disable-user` দিয়ে। কিছুই আনইনস্টল হয় না, তাই রিস্টোর স্ক্রিপ্ট প্রতিটি ধাপ ফিরিয়ে দিতে পারে। |
 | **ইনস্টল** | একটি ছোট নেটিভ লঞ্চার, যা ডিফল্ট হোম স্ক্রিন হয়। |
 
-প্রতিটি ব্র্যান্ডে আলাদা অপ্রয়োজনীয় অ্যাপ থাকে, তাই [প্রম্পট](PROMPT.md) আপনার কোডিং অ্যাসিস্ট্যান্টকে দিয়ে আসল
+প্রতিটি ব্র্যান্ডে আলাদা অপ্রয়োজনীয় অ্যাপ থাকে, তাই [প্রম্পট](../../PROMPT.md) আপনার কোডিং অ্যাসিস্ট্যান্টকে দিয়ে আসল
 টিভিতে সেগুলো খুঁজে বের করায়, আর আপনি ব্যবহার করতে পারেন এমন কিছুতে হাত দেওয়ার আগে আপনাকে জিজ্ঞেস করে।
 
 ## দ্রুত শুরু
@@ -63,7 +63,7 @@ Android SDK platform 34 ও build-tools 34 লাগবে (অ্যাসি�
 | কোথায় | কী করবেন |
 |---|---|
 | **1. টিভিতে** | Settings → Device Preferences → About → **Build**-এ সাতবার OK চাপুন → পেছনে যান → Developer options → **USB debugging** চালু করুন। Network বা ADB debugging সুইচ থাকলে সেটাও চালু করুন। কিছু Sony সেটে পথটি Settings → System → About → **Android TV OS build**, আর Developer options-এ শুধু **ADB debugging** থাকে: সেটা চালু করুন। টিভি চালু রাখুন। |
-| **2. কম্পিউটারে** | রিপোটি ক্লোন করে সেই ফোল্ডার অ্যাসিস্ট্যান্টে খুলুন (`git clone https://github.com/Gathin23/cleanyourtv`), তারপর [`PROMPT.md`](PROMPT.md) পেস্ট করে আপনার টিভির মডেল লিখুন। |
+| **2. কম্পিউটারে** | রিপোটি ক্লোন করে সেই ফোল্ডার অ্যাসিস্ট্যান্টে খুলুন (`git clone https://github.com/Gathin23/cleanyourtv`), তারপর [`PROMPT.md`](../../PROMPT.md) পেস্ট করে আপনার টিভির মডেল লিখুন। |
 | **3. সাথে থাকুন** | টিভিতে "Allow USB debugging?" মেনে নিন, তারপর চেকলিস্টের উত্তর দিন: কোন অ্যাপ ব্যবহার করেন, ডকে কয়টি অ্যাপ আর কোন ক্রমে, ভয়েস অ্যাসিস্ট্যান্ট, Chromecast আর আপডেট রাখবেন কি না। |
 
 ক্লোন করা জরুরি: অ্যাসিস্ট্যান্ট নিজে নতুন কিছু না লিখে এই রিপোর `tools/disable.sh` আর
@@ -89,7 +89,7 @@ Apple TV-র মতো দেখতে একটি হোম স্ক্রি
 আর একটি টিভি যা আর আপনার বিরুদ্ধে কাজ করে না: স্পনসর করা সারি নেই, "Discover"-এর তাগাদা নেই, পেছনে অ্যানালিটিক্স
 পাঠানো নেই, না চাওয়া অ্যাপ নেই।
 
-![ফোকাস করা অ্যাপের নাম আর তার রঙের আভাস](docs/focus-2-up-netflix.png)
+![ফোকাস করা অ্যাপের নাম আর তার রঙের আভাস](../focus-2-up-netflix.png)
 
 ## কোন টিভিতে চলে
 
@@ -103,11 +103,11 @@ Apple TV-র মতো দেখতে একটি হোম স্ক্রি
 | **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | চলে না (ADB নেই)। বদলে ট্র্যাকিং বন্ধ করুন: [cleanyour.tv/not-android](https://cleanyour.tv/not-android)। |
 
 **আপনার টিভি খুঁজুন:** [cleanyour.tv/tvs](https://cleanyour.tv/tvs)-এ সার্চ করুন, বা
-[examples/README.md](examples/README.md)-এর পুরো তালিকা দেখুন। শুধু ব্র্যান্ড দেখে মিলে যাবে ধরে নেবেন না:
+[examples/README.md](../../examples/README.md)-এর পুরো তালিকা দেখুন। শুধু ব্র্যান্ড দেখে মিলে যাবে ধরে নেবেন না:
 মডেল, অঞ্চল আর ফার্মওয়্যার মিলিয়ে নিন, অন্য মডেলের তালিকা নিজের টিভিতে চালাবেন না।
 
 আপনার টিভি তালিকায় নেই? প্রম্পট নিজেই অপ্রয়োজনীয় অ্যাপ খুঁজে নেয়। পরে আপনার তালিকা যোগ করলে আপনার মডেলের পরের
-জনকে এই ধাপটা আর করতে হবে না: [CONTRIBUTING.md](CONTRIBUTING.md)।
+জনকে এই ধাপটা আর করতে হবে না: [CONTRIBUTING.md](../../CONTRIBUTING.md)।
 
 ## নিজে হাতে করা
 
@@ -117,8 +117,8 @@ Apple TV-র মতো দেখতে একটি হোম স্ক্রি
 `tools/tv.py` পোর্ট 5555-এ নেটওয়ার্ক ADB ব্যবহার করে। যদি সেই পোর্ট বন্ধ থাকে আর টিভি পেয়ারিং কোডসহ Wireless
 debugging দেয় (Chromecast with Google TV আর Google TV Streamer যেমন দেয়), তাহলে একবার সাধারণ `adb` দিয়ে পেয়ার
 করুন, তারপর হয় `adb tcpip 5555` চালান, যা সাধারণত টিভি রিবুট হওয়া পর্যন্তই থাকে, নয়তো পোর্ট বন্ধ রেখে
-[tools/native-adb.md](tools/native-adb.md)-এর পথ ধরুন। পেয়ারিংয়ের ধাপ আছে
-[Troubleshooting](docs/TROUBLESHOOTING.md#connecting)-এ।
+[tools/native-adb.md](../../tools/native-adb.md)-এর পথ ধরুন। পেয়ারিংয়ের ধাপ আছে
+[Troubleshooting](../TROUBLESHOOTING.md#connecting)-এ।
 
 ```bash
 python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt
@@ -152,7 +152,7 @@ powershell -ExecutionPolicy Bypass -File tools\restore.ps1 -TvHost 192.168.1.50 
 
 </details>
 
-সব টুলের তালিকা আর বিবরণ আছে [ইংরেজি README-র Tools টেবিলে](README.md#doing-it-by-hand)।
+সব টুলের তালিকা আর বিবরণ আছে [ইংরেজি README-র Tools টেবিলে](../../README.md#doing-it-by-hand)।
 
 ## লঞ্চার
 
@@ -161,17 +161,17 @@ Android TV-র জন্য একটি ছোট নেটিভ হোম স
 
 | কী | কীভাবে |
 |---|---|
-| **কনফিগার** | ডকের ক্রম, লুকানো অ্যাপ, Live TV অ্যাপ, প্রতি সারিতে 4 থেকে 7 টাইল, কম অ্যানিমেশন। সব [`config.xml`](launcher/app/src/main/res/values/config.xml)-এ। |
+| **কনফিগার** | ডকের ক্রম, লুকানো অ্যাপ, Live TV অ্যাপ, প্রতি সারিতে 4 থেকে 7 টাইল, কম অ্যানিমেশন। সব [`config.xml`](../../launcher/app/src/main/res/values/config.xml)-এ। |
 | **টিভিতে সেটিংস** | লঞ্চারের সেটিংসের জন্য Settings-এ OK চেপে ধরে রাখুন। |
-| **থিম** | Wi-Fi দিয়ে পাঠানো `config.json` থেকে ব্যাকগ্রাউন্ড, ওয়ালপেপার আর লেআউট, রিবিল্ড ছাড়া। [`themes/`](themes/) দেখুন। |
+| **থিম** | Wi-Fi দিয়ে পাঠানো `config.json` থেকে ব্যাকগ্রাউন্ড, ওয়ালপেপার আর লেআউট, রিবিল্ড ছাড়া। [`themes/`](../../themes/) দেখুন। |
 | **ভাষা** | টিভির ভাষা অনুসরণ করে, বাংলাসহ। Android 13 থেকে শুধু লঞ্চারের ভাষা আলাদা করে দেওয়া যায়: `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales bn'`। |
 | **টাইল মেনু** | টাইলে OK চেপে ধরলে ডকে যোগ, সরানো (Move) আর অ্যাপের তথ্য। |
-| **মডিউল কার্ড** | যেকোনো টিভি অ্যাপ নিজের টাইল দিতে পারে; প্রতিটি একবার আপনি অনুমোদন করেন। [`docs/modules.md`](docs/modules.md) দেখুন। |
+| **মডিউল কার্ড** | যেকোনো টিভি অ্যাপ নিজের টাইল দিতে পারে; প্রতিটি একবার আপনি অনুমোদন করেন। [`docs/modules.md`](../modules.md) দেখুন। |
 | **Clock স্ক্রিনসেভার** | আভার ওপর ভেসে বেড়ানো ঘড়ি, যাতে স্ক্রিনে দাগ না বসে। |
 | **রিমোটের বোতাম** | স্টক লঞ্চার চলে যাওয়ার পরও Input, YouTube আর গিয়ার বোতাম কাজ করে। |
 
 থিম, সুইচ আর অ্যাড-অন একসাথে, স্ক্রিনশটসহ: [cleanyour.tv/addons](https://cleanyour.tv/addons)। আরও বিস্তারিত:
-[docs/launcher.md](docs/launcher.md)।
+[docs/launcher.md](../launcher.md)।
 
 **অ্যাপ সাজানো:** Settings-এ (ওপরে ডানে) OK চেপে ধরে **Reorder apps** বেছে নিন। OK দিয়ে অ্যাপ তুলুন, তীরচিহ্ন দিয়ে
 সরান, Back দিয়ে বসান, আবার Back দিয়ে শেষ করুন।
@@ -192,7 +192,7 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 | **লঞ্চার থেকে যায়** | সরাতে চাইলে টিভির Settings → Apps থেকে সরান। |
 | **কম্পিউটার নেই?** | টিভির নিজের Settings → Apps পাতা থেকেও প্যাকেজ আবার চালু করা যায়। |
 
-আরও: [docs/restore.md](docs/restore.md)।
+আরও: [docs/restore.md](../restore.md)।
 
 ## ফার্মওয়্যার আপডেটের পরে
 
@@ -204,11 +204,11 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/debloat.txt
 ```
 
-আরও: [docs/firmware-updates.md](docs/firmware-updates.md)।
+আরও: [docs/firmware-updates.md](../firmware-updates.md)।
 
 ## কিছু ভুল হলে
 
-পুরো তালিকা (ইংরেজিতে) আছে [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)-এ। সবচেয়ে জরুরি তিনটি:
+পুরো তালিকা (ইংরেজিতে) আছে [docs/TROUBLESHOOTING.md](../TROUBLESHOOTING.md)-এ। সবচেয়ে জরুরি তিনটি:
 
 - **macOS পোর্ট খোলা থাকলেও "No route to host" দেখায়**: System Settings → Privacy & Security → Local Network-এ
   Terminal, iTerm2 বা VS Code-কে অনুমতি দিন, তারপর অ্যাপটি বন্ধ করে আবার খুলুন।
@@ -238,7 +238,7 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 বন্ধ করে ফেলা, তাই তালিকা ছোট ছোট ধাপে প্রয়োগ করা হয় আর রিস্টোর স্ক্রিপ্ট তৈরি থাকে। টিভির নিজের Settings → Apps
 পাতা থেকেও প্যাকেজ আবার চালু করা যায়।
 
-আরও: [docs/faq.md](docs/faq.md#is-this-safe-can-it-brick-the-tv)
+আরও: [docs/faq.md](../faq.md#is-this-safe-can-it-brick-the-tv)
 
 </details>
 
@@ -262,7 +262,7 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
    `python3 tools/adb-closed.py <tv ip>`-কে অবশ্যই বলতে হবে যে পোর্ট বন্ধ (closed)।
 
 ডিবাগিং ছাড়াও লঞ্চার কাজ করে। আরও, Wireless debugging-এর আলাদা পোর্ট যাচাইসহ:
-[docs/faq.md](docs/faq.md#isnt-adb-access-a-security-hole)
+[docs/faq.md](../faq.md#isnt-adb-access-a-security-hole)
 
 </details>
 
@@ -270,7 +270,7 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 <summary><b>অন্য বাড়ির কারো টিভিতে কি করা যায়?</b></summary>
 
 হ্যাঁ, একই Wi-Fi-র বদলে একটি প্রাইভেট [Tailscale](https://tailscale.com) সংযোগ দিয়ে। কখনোই তাদের রাউটারে ADB পোর্ট
-খুলে দেবেন না। ধাপে ধাপে: [docs/REMOTE.md](docs/REMOTE.md)।
+খুলে দেবেন না। ধাপে ধাপে: [docs/REMOTE.md](../REMOTE.md)।
 
 </details>
 
@@ -285,9 +285,9 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 ## অবদান রাখুন
 
 সবচেয়ে কাজের অবদান হলো আপনার টিভির debloat তালিকা, যাতে একই মডেলের পরের জনকে আবার খুঁজতে না হয়। ফরম্যাট আর
-পরীক্ষার নিয়ম আছে [CONTRIBUTING.md](CONTRIBUTING.md)-এ; কোডিং এজেন্ট দিয়ে অবদান রাখলে
-[AGENTS.md](AGENTS.md) দেখুন। লঞ্চারের উন্নতি, থিম, ডকুমেন্টেশন আর অনুবাদও স্বাগত। প্রতিটি PR-এ একটি বিষয়, আর কোন
-টিভিতে পরীক্ষা করেছেন তা লিখুন। নিজের রিপোতে বানানো প্রকল্প [SHOWCASE.md](SHOWCASE.md)-এ যোগ করুন।
+পরীক্ষার নিয়ম আছে [CONTRIBUTING.md](../../CONTRIBUTING.md)-এ; কোডিং এজেন্ট দিয়ে অবদান রাখলে
+[AGENTS.md](../../AGENTS.md) দেখুন। লঞ্চারের উন্নতি, থিম, ডকুমেন্টেশন আর অনুবাদও স্বাগত। প্রতিটি PR-এ একটি বিষয়, আর কোন
+টিভিতে পরীক্ষা করেছেন তা লিখুন। নিজের রিপোতে বানানো প্রকল্প [SHOWCASE.md](../../SHOWCASE.md)-এ যোগ করুন।
 
 ইংরেজি README বদলালে এই পাতাটিও হালনাগাদ করলে খুব ভালো হয়।
 
@@ -296,16 +296,16 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 | কীসের জন্য | কোথায় |
 |---|---|
 | **আপনার টিভি নিয়ে প্রশ্ন** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
-| **প্রেস ও অন্যান্য** | [ইংরেজি README-র যোগাযোগ অংশ](README.md#contact) |
-| **নিরাপত্তা সমস্যা** | গোপনে জানান [Security ট্যাব](https://github.com/Gathin23/cleanyourtv/security) দিয়ে, দেখুন [`SECURITY.md`](SECURITY.md) |
+| **প্রেস ও অন্যান্য** | [ইংরেজি README-র যোগাযোগ অংশ](../../README.md#contact) |
+| **নিরাপত্তা সমস্যা** | গোপনে জানান [Security ট্যাব](https://github.com/Gathin23/cleanyourtv/security) দিয়ে, দেখুন [`SECURITY.md`](../../SECURITY.md) |
 
 ## আইনি তথ্য
 
 CleanYourTV একটি স্বাধীন ওপেন-সোর্স প্রকল্প, কোনো টিভি নির্মাতা বা প্ল্যাটফর্মের সাথে যুক্ত নয়। এটি শুধু টিভির নিজের
 দেওয়া সেটিংস ব্যবহার করে (Developer options, ADB debugging আর Android-এর `pm disable-user`), রুট করে না, ফার্মওয়্যার
 ফ্ল্যাশ করে না, কোনো লক, DRM বা কপি সুরক্ষা এড়ায় না। আপনার নিজের টিভিতে, নিজের দায়িত্বে চালান। পুরো লেখা:
-[ইংরেজি README-র Legal অংশ](README.md#legal)।
+[ইংরেজি README-র Legal অংশ](../../README.md#legal)।
 
 ## লাইসেন্স
 
-[MIT লাইসেন্স](LICENSE)। Outfit ফন্ট [SIL Open Font License](launcher/FONT-LICENSE-OFL.txt)-এর অধীনে।
+[MIT লাইসেন্স](../../LICENSE)। Outfit ফন্ট [SIL Open Font License](../../launcher/FONT-LICENSE-OFL.txt)-এর অধীনে।

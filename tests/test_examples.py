@@ -13,6 +13,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def front_page(root, name):
+    """A front page by its file name: README.md at the root, its translations in docs/i18n/."""
+    return Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
 sys.path.insert(0, str(ROOT / "tools"))
 import gen_tables  # noqa: E402  (needs tools/ on the path first)
 
@@ -127,9 +132,9 @@ class ExampleListsTest(unittest.TestCase):
         example_rows = table_rows(EXAMPLES / "README.md", "| Folder |")
         example_tvs = sorted(r.split("|")[2].strip() for r in example_rows)
         for name in ("README.md", "README.nl.md"):
-            if "\n| TV | OS |\n" not in (ROOT / name).read_text(encoding="utf-8"):
+            if "\n| TV | OS |\n" not in front_page(ROOT, name).read_text(encoding="utf-8"):
                 continue
-            readme_rows = table_rows(ROOT / name, "| TV | OS |")
+            readme_rows = table_rows(front_page(ROOT, name), "| TV | OS |")
             with self.subTest(readme=name):
                 self.assertEqual(len(readme_rows), len(example_rows),
                                  f"{name} TV table and examples/README.md have a different number of rows")

@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="docs/banner.png" alt="CleanYourTV. Dein Fernseher, ohne Werbung. Entferne die vorinstallierte Software von jedem Android TV oder Google TV über WLAN und ersetze den werbelastigen Startbildschirm durch einen aufgeräumten Launcher, der wie ein Apple TV aussieht. Kein Root, kein Kabel, nichts wird deinstalliert, und die Wiederherstellung ist eine Zeile." width="800"></a>
+  <a href="https://cleanyour.tv"><img src="../banner.png" alt="CleanYourTV. Dein Fernseher, ohne Werbung. Entferne die vorinstallierte Software von jedem Android TV oder Google TV über WLAN und ersetze den werbelastigen Startbildschirm durch einen aufgeräumten Launcher, der wie ein Apple TV aussieht. Kein Root, kein Kabel, nichts wird deinstalliert, und die Wiederherstellung ist eine Zeile." width="800"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · Deutsch · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
+  <a href="../../README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · Deutsch · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/PRESS.md"><img src="docs/card.jpg" alt="568 TV-Modelle · 156 Marken · 36 Sprachen · Launcher mit 609 KB. Erwähnt in Bloomberg, TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris und 606 weitere: 622 Artikel aus 59 Ländern. Vorher: der Google-TV-Startbildschirm mit einer bezahlten Anzeige. Nachher: der Clean-Your-TV-Launcher. Platz 1 der Trend-Repositories der Woche, 19.–25. Oktober 2026, über trendshift.io." width="800"></a>
+  <a href="../PRESS.md"><img src="../card.jpg" alt="568 TV-Modelle · 156 Marken · 36 Sprachen · Launcher mit 609 KB. Erwähnt in Bloomberg, TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris und 606 weitere: 622 Artikel aus 59 Ländern. Vorher: der Google-TV-Startbildschirm mit einer bezahlten Anzeige. Nachher: der Clean-Your-TV-Launcher. Platz 1 der Trend-Repositories der Woche, 19.–25. Oktober 2026, über trendshift.io." width="800"></a>
 </p>
 
 ## Einstieg
@@ -70,7 +70,7 @@ Jedes davon geht: Claude Code (auf [0G Private Computer](https://pc.0g.ai/?utm_s
 | Wo | Was zu tun ist |
 |---|---|
 | **1. Am Fernseher** | Einstellungen → Gerätepräferenzen → Info → siebenmal OK auf **Build** → zurück → Entwickleroptionen → **USB-Debugging** ein. Wenn ein Schalter für Netzwerk- oder ADB-Debugging da ist, den auch einschalten. Den Fernseher eingeschaltet lassen. |
-| **2. Am Computer** | Klone das Repo und öffne den Ordner im Assistenten (`git clone https://github.com/Gathin23/cleanyourtv`), danach [`PROMPT.md`](PROMPT.md) einfügen und das TV-Modell eintragen. |
+| **2. Am Computer** | Klone das Repo und öffne den Ordner im Assistenten (`git clone https://github.com/Gathin23/cleanyourtv`), danach [`PROMPT.md`](../../PROMPT.md) einfügen und das TV-Modell eintragen. |
 | **3. Mitgehen** | „USB-Debugging zulassen?“ am Fernseher bestätigen, dann die Checkliste beantworten: welche Apps du nutzt, die Dock-Größe und die App-Reihenfolge, ob Sprachassistent, Chromecast und Updates bleiben sollen. |
 
 Klonen zählt: der Assistent verwendet `tools/disable.sh` und `launcher/build-and-install.sh` aus diesem Repo,
@@ -98,13 +98,13 @@ die nach Hause telefoniert, keine Apps, um die du nie gebeten hast.
 
 | | |
 |---|---|
-| ![Das Top-Regal nennt die fokussierte App über einem Leuchten in ihrer Farbe](docs/focus-2-up-netflix.png) | ![Das Eingänge-Menü: HDMI-Anschlüsse mit dem, was angeschlossen ist, AV und Live-TV](docs/inputs-menu.jpg) |
+| ![Das Top-Regal nennt die fokussierte App über einem Leuchten in ihrer Farbe](../focus-2-up-netflix.png) | ![Das Eingänge-Menü: HDMI-Anschlüsse mit dem, was angeschlossen ist, AV und Live-TV](../inputs-menu.jpg) |
 | *Top-Regal und Umgebungsleuchten* | *Eingänge: HDMI mit Verbindungsstatus, AV, Live-TV* |
-| ![Das Raster mit der Glas-Markierung auf einer Kachel und ihrem Namen darunter](docs/focus-1-fancode.png) | ![Der Uhr-Bildschirmschoner: eine dünne Uhr, die über dem Leuchten wandert](docs/clock-screensaver.png) |
+| ![Das Raster mit der Glas-Markierung auf einer Kachel und ihrem Namen darunter](../focus-1-fancode.png) | ![Der Uhr-Bildschirmschoner: eine dünne Uhr, die über dem Leuchten wandert](../clock-screensaver.png) |
 | *Das Raster, eine Glas-Markierung, der Name der Kachel* | *Uhr-Bildschirmschoner, wandert, damit nichts einbrennt* |
-| ![Das Aurora-Theme: ein Hintergrund und getönte Pillen, ohne neuen Build aufgespielt](themes/aurora/screenshot.jpg) | ![Sechs Spalten und ein Dock mit sechs Apps aus der config.json eines Themes](themes/six-columns/screenshot.jpg) |
+| ![Das Aurora-Theme: ein Hintergrund und getönte Pillen, ohne neuen Build aufgespielt](../../themes/aurora/screenshot.jpg) | ![Sechs Spalten und ein Dock mit sechs Apps aus der config.json eines Themes](../../themes/six-columns/screenshot.jpg) |
 | *Aurora-Theme, aufgespielt mit `tools/theme.sh`* | *Sechs Spalten und ein Dock mit sechs Apps, derselbe Launcher* |
-| ![Eine Kachel verschieben: OK gehalten, Verschieben gewählt, die Kachel ist angehoben und die anderen abgedunkelt](docs/tile-move.jpg) | ![Die App-Bibliothek: installierte Apps, ein Druck legt eine App wieder auf Home](docs/app-library.jpg) |
+| ![Eine Kachel verschieben: OK gehalten, Verschieben gewählt, die Kachel ist angehoben und die anderen abgedunkelt](../tile-move.jpg) | ![Die App-Bibliothek: installierte Apps, ein Druck legt eine App wieder auf Home](../app-library.jpg) |
 | *OK auf einer Kachel halten, Verschieben: Pfeile tragen sie, Zurück legt sie ab* | *App-Bibliothek: ein Druck legt eine entfernte App wieder auf Home* |
 
 ## Unterstützte Fernseher
@@ -114,11 +114,11 @@ Alles, worauf **Android TV** oder **Google TV** läuft.
 | Plattform | Was funktioniert |
 |---|---|
 | **Android TV, Google TV** | Das Aufräumen und der Launcher. |
-| **Fire TV** | Die Aufräum-Hälfte, weil Fire OS Home keinem Launcher von Dritten überlässt. Auf einem Fire TV Stick 4K (AFTKM, Fire OS 8) läuft der Launcher trotzdem über Amazons Home, mit `stock_home_redirect`: siehe [seine Liste](examples/amazon-fire-tv-stick-4k-2023/debloat.txt). Auf der Fire TV Box von 2015 (Fire OS 5) scheitert auch diese Hälfte: jeder `pm`-Weg wird abgelehnt. |
+| **Fire TV** | Die Aufräum-Hälfte, weil Fire OS Home keinem Launcher von Dritten überlässt. Auf einem Fire TV Stick 4K (AFTKM, Fire OS 8) läuft der Launcher trotzdem über Amazons Home, mit `stock_home_redirect`: siehe [seine Liste](../../examples/amazon-fire-tv-stick-4k-2023/debloat.txt). Auf der Fire TV Box von 2015 (Fire OS 5) scheitert auch diese Hälfte: jeder `pm`-Weg wird abgelehnt. |
 | **Einige TCL-Geräte für den chinesischen Markt** | Sie verweigern jede Launcher-Installation; ihre Listen sagen das in der Kopfzeile. |
-| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Nicht unterstützt (kein ADB). Schalte stattdessen das Tracking aus: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Vier webOS-Portierungen stehen in [SHOWCASE.md](SHOWCASE.md#other-platforms-fire-tv-and-lg-webos), und [docs/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) beschreibt, was ein Samsung von 2021 über WLAN antwortet (kein ADB, also kein `pm disable-user`), wenn du eine Tizen-Portierung abwägst. |
+| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Nicht unterstützt (kein ADB). Schalte stattdessen das Tracking aus: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Vier webOS-Portierungen stehen in [SHOWCASE.md](../../SHOWCASE.md#other-platforms-fire-tv-and-lg-webos), und [docs/devices/samsung-tizen.md](../devices/samsung-tizen.md) beschreibt, was ein Samsung von 2021 über WLAN antwortet (kein ADB, also kein `pm disable-user`), wenn du eine Tizen-Portierung abwägst. |
 
-Getestete Listen von Mitwirkenden, ein Ordner pro Modell in [`examples/`](examples/). Die Marken mit den
+Getestete Listen von Mitwirkenden, ein Ordner pro Modell in [`examples/`](../../examples/). Die Marken mit den
 meisten Listen, jede mit ihren Modellen auf der Website verlinkt:
 
 <!-- tv-brands:start: generated by tools/gen_tables.py from examples/*/tv.json; edit those, not this -->
@@ -152,10 +152,10 @@ Alwtniet, Anker Nebula, Aurzen, BYINTEK, Chihi, Dangbei, Epson, Gadnic, HOTACK, 
 <!-- tv-brands:end -->
 
 **Deinen Fernseher finden:** suche auf [cleanyour.tv/tvs](https://cleanyour.tv/tvs) oder in der ganzen Tabelle in
-[examples/README.md](examples/README.md).
+[examples/README.md](../../examples/README.md).
 
 Dein Fernseher fehlt? Der Prompt findet den Ballast selbst. Häng deine Liste danach an, dann überspringt die nächste
-Person mit deinem Modell diesen Schritt: [CONTRIBUTING.md](CONTRIBUTING.md).
+Person mit deinem Modell diesen Schritt: [CONTRIBUTING.md](../../CONTRIBUTING.md).
 
 ## Von Hand
 
@@ -163,7 +163,7 @@ Alles, was der Assistent tut, kannst du selbst ausführen. Die Werkzeuge brauche
 `tools/tv.py` spricht Netzwerk-ADB auf Port 5555. Bleibt dieser Port zu und der Fernseher bietet
 Wireless debugging mit einem Pairing-Code an (Chromecast mit Google TV und der Google TV Streamer
 tun das), paare ihn einmal mit dem mitgelieferten `adb` und führe zuerst `adb tcpip 5555` aus, wie
-[Fehlerbehebung](docs/TROUBLESHOOTING.md#connecting) beschreibt.
+[Fehlerbehebung](../TROUBLESHOOTING.md#connecting) beschreibt.
 
 ```bash
 python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt
@@ -180,22 +180,22 @@ tools/theme.sh themes/aurora                                 # ein Theme aufspie
 
 | Werkzeug | Was es tut |
 |---|---|
-| [`tools/tv.py`](tools/tv.py) | ADB-Client in reinem Python: Shell, Stapel, Push, Pull, Neustart und Screenshots, auf Wunsch zuerst mit Tasten der Fernbedienung. Funktioniert dort, wo die mitgelieferte `adb`-Datei blockiert ist. Optionales [gekoppeltes Google-ADB-Backend](tools/native-adb.md) für verschlüsseltes Wireless debugging. |
-| [`tools/b64push.py`](tools/b64push.py) | Lädt große Dateien wie APKs in Base64-Stücken hoch und prüft die Prüfsumme. |
-| [`tools/relay.py`](tools/relay.py) | Leitet einen lokalen Port an den ADB-Port des Fernsehers weiter, für Assistenten, deren Sandbox dein Netz nicht erreicht. Lauscht nur auf diesem Computer. [Anleitung](tools/relay.md). |
-| [`tools/disable.sh`](tools/disable.sh), [`restore.sh`](tools/restore.sh) | Eine Debloat-Liste anwenden oder zurücknehmen, die Rücknahme aus dem Zustand vor der Änderung. |
-| [`tools/recovery.py`](tools/recovery.py) | Schreibt den Eintrag, den `disable.sh` zum Rückgängigmachen braucht, und gibt den Wiederherstellungs-Stapel aus. |
-| [`tools/check.py`](tools/check.py) | Vergleicht den Fernseher mit der angewendeten Liste, für das, was ein Firmware-Update zurückgeholt hat; `--fix` setzt es zurück. |
-| [`tools/adb-closed.py`](tools/adb-closed.py) | Prüft, dass der Netzwerk-ADB-Port des Fernsehers zu ist, sobald Debugging aus ist: Ende 0, wenn der Fernseher die Verbindung ablehnt, 1, solange er noch offen ist, 2, wenn nichts geantwortet hat oder die Prüfung selbst nicht laufen konnte. Kein `nc` nötig. |
-| [`tools/privacy.py`](tools/privacy.py) | Prüft den Fernseher auf Kandidaten für Sprache, ACR und Telemetrie und gibt die Belege für jeden aus; `--write` macht aus den Funden eine Liste, die `disable.sh` und `restore.sh` schon verstehen. |
-| [`tools/theme.sh`](tools/theme.sh), [`theme_restart.py`](tools/theme_restart.py) | Spielt einen Ordner aus [`themes/`](themes/) auf den Launcher und startet Home neu. |
-| [`tools/manage.py`](tools/manage.py) | Listet jedes Add-on, jedes Theme und jeden Schalter mit Screenshot, zeigt, was auf dem Fernseher liegt, und installiert, aktualisiert oder entfernt eines über das eigene Skript seiner Autorin oder seines Autors. |
-| [`tools/bench.py`](tools/bench.py) | Misst den Launcher, der auf HOME antwortet: Tastenlatenz, wie weit der Fokus gewandert ist, ruckelige Frames, Kaltstart, Rückkehr zu Home, und die CPU und PSS im Leerlauf. Ändert nichts am Fernseher und schreibt die rohen Zahlen je Taste nach JSON; keine Extra-Installation. |
-| [`tools/trace.py`](tools/trace.py), [`trace_report.py`](tools/trace_report.py) | Nimmt Perfetto-Traces des Launchers auf (Rückkehr zu Home, Kaltstart, D-Pad) und berichtet, wohin die Zeit geht, je Lauf und vorher gegen nachher. Optional: braucht [`requirements-perf.txt`](tools/requirements-perf.txt). [Anleitung](tools/trace.md). |
-| [`tools/flamechart.py`](tools/flamechart.py) | Zeichnet aus diesen Traces ein Vorher/Nachher-Flammendiagramm für einen Pull Request: eine Spur je Thread auf gemeinsamer Zeitachse, die Arbeit, die eine Änderung trifft, in Magenta mit ihrer Summe. Optional, wie die Trace-Werkzeuge. [Anleitung](tools/flamechart.md). |
-| [`tools/screendiff.py`](tools/screendiff.py) | Vergleicht ein Vorher- und ein Nachher-Bild Pixel für Pixel, lässt die Uhr oder das aus, was du maskierst, und schreibt das Paar mit unkenntlich gemachtem WLAN-Namen. Optional, wie die Trace-Werkzeuge. [Anleitung](tools/screendiff.md). |
-| [`tools/race_calendar.py`](tools/race_calendar.py) | Schreibt den F1-Kalender dieser Saison in ein Theme für den Rennwochenend-Modus, aus der freien Jolpica-API. |
-| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Baut ein geschrumpftes Release (etwa 609 KB), installiert es, schaltet Home um und rollt zurück, wenn Home nicht darauf landet. |
+| [`tools/tv.py`](../../tools/tv.py) | ADB-Client in reinem Python: Shell, Stapel, Push, Pull, Neustart und Screenshots, auf Wunsch zuerst mit Tasten der Fernbedienung. Funktioniert dort, wo die mitgelieferte `adb`-Datei blockiert ist. Optionales [gekoppeltes Google-ADB-Backend](../../tools/native-adb.md) für verschlüsseltes Wireless debugging. |
+| [`tools/b64push.py`](../../tools/b64push.py) | Lädt große Dateien wie APKs in Base64-Stücken hoch und prüft die Prüfsumme. |
+| [`tools/relay.py`](../../tools/relay.py) | Leitet einen lokalen Port an den ADB-Port des Fernsehers weiter, für Assistenten, deren Sandbox dein Netz nicht erreicht. Lauscht nur auf diesem Computer. [Anleitung](../../tools/relay.md). |
+| [`tools/disable.sh`](../../tools/disable.sh), [`restore.sh`](../../tools/restore.sh) | Eine Debloat-Liste anwenden oder zurücknehmen, die Rücknahme aus dem Zustand vor der Änderung. |
+| [`tools/recovery.py`](../../tools/recovery.py) | Schreibt den Eintrag, den `disable.sh` zum Rückgängigmachen braucht, und gibt den Wiederherstellungs-Stapel aus. |
+| [`tools/check.py`](../../tools/check.py) | Vergleicht den Fernseher mit der angewendeten Liste, für das, was ein Firmware-Update zurückgeholt hat; `--fix` setzt es zurück. |
+| [`tools/adb-closed.py`](../../tools/adb-closed.py) | Prüft, dass der Netzwerk-ADB-Port des Fernsehers zu ist, sobald Debugging aus ist: Ende 0, wenn der Fernseher die Verbindung ablehnt, 1, solange er noch offen ist, 2, wenn nichts geantwortet hat oder die Prüfung selbst nicht laufen konnte. Kein `nc` nötig. |
+| [`tools/privacy.py`](../../tools/privacy.py) | Prüft den Fernseher auf Kandidaten für Sprache, ACR und Telemetrie und gibt die Belege für jeden aus; `--write` macht aus den Funden eine Liste, die `disable.sh` und `restore.sh` schon verstehen. |
+| [`tools/theme.sh`](../../tools/theme.sh), [`theme_restart.py`](../../tools/theme_restart.py) | Spielt einen Ordner aus [`themes/`](../../themes/) auf den Launcher und startet Home neu. |
+| [`tools/manage.py`](../../tools/manage.py) | Listet jedes Add-on, jedes Theme und jeden Schalter mit Screenshot, zeigt, was auf dem Fernseher liegt, und installiert, aktualisiert oder entfernt eines über das eigene Skript seiner Autorin oder seines Autors. |
+| [`tools/bench.py`](../../tools/bench.py) | Misst den Launcher, der auf HOME antwortet: Tastenlatenz, wie weit der Fokus gewandert ist, ruckelige Frames, Kaltstart, Rückkehr zu Home, und die CPU und PSS im Leerlauf. Ändert nichts am Fernseher und schreibt die rohen Zahlen je Taste nach JSON; keine Extra-Installation. |
+| [`tools/trace.py`](../../tools/trace.py), [`trace_report.py`](../../tools/trace_report.py) | Nimmt Perfetto-Traces des Launchers auf (Rückkehr zu Home, Kaltstart, D-Pad) und berichtet, wohin die Zeit geht, je Lauf und vorher gegen nachher. Optional: braucht [`requirements-perf.txt`](../../tools/requirements-perf.txt). [Anleitung](../../tools/trace.md). |
+| [`tools/flamechart.py`](../../tools/flamechart.py) | Zeichnet aus diesen Traces ein Vorher/Nachher-Flammendiagramm für einen Pull Request: eine Spur je Thread auf gemeinsamer Zeitachse, die Arbeit, die eine Änderung trifft, in Magenta mit ihrer Summe. Optional, wie die Trace-Werkzeuge. [Anleitung](../../tools/flamechart.md). |
+| [`tools/screendiff.py`](../../tools/screendiff.py) | Vergleicht ein Vorher- und ein Nachher-Bild Pixel für Pixel, lässt die Uhr oder das aus, was du maskierst, und schreibt das Paar mit unkenntlich gemachtem WLAN-Namen. Optional, wie die Trace-Werkzeuge. [Anleitung](../../tools/screendiff.md). |
+| [`tools/race_calendar.py`](../../tools/race_calendar.py) | Schreibt den F1-Kalender dieser Saison in ein Theme für den Rennwochenend-Modus, aus der freien Jolpica-API. |
+| [`launcher/build-and-install.sh`](../../launcher/build-and-install.sh) | Baut ein geschrumpftes Release (etwa 609 KB), installiert es, schaltet Home um und rollt zurück, wenn Home nicht darauf landet. |
 
 Die Skripte lassen den Fernseher nie ohne Home-App: sie deaktivieren nur einen Hersteller-Launcher, den sie erkennen,
 und überspringen die Home-App in einer Liste, bis ein anderer Launcher auf HOME antwortet. Eigene Listen können außerhalb
@@ -243,34 +243,34 @@ Eintrag angewendet wird; `FORCE_HOME=1` (`$env:FORCE_HOME`) deaktiviert ihn trot
 
 „Welches dieser Pakete hört zu?“ hat keine ehrliche Antwort in einer Zeile: ein Rechte-Scan zeigt fünfzig
 Systempakete mit `RECORD_AUDIO`, die nichts aufnehmen, und ACR-Clients sehen den Bildschirm ganz ohne Audio-
-Recht. [`tools/privacy.py`](tools/privacy.py) berichtet, was der Fernseher tatsächlich sagt, mit den
+Recht. [`tools/privacy.py`](../../tools/privacy.py) berichtet, was der Fernseher tatsächlich sagt, mit den
 Belegen für jeden Kandidaten zu Sprache, ACR und Telemetrie:
 `TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py`, und `--write` macht daraus eine normale
-Debloat-Liste. Was die Prüfung nicht kann, ist Absicht beweisen: [docs/privacy.md](docs/privacy.md) erklärt warum.
+Debloat-Liste. Was die Prüfung nicht kann, ist Absicht beweisen: [docs/privacy.md](../privacy.md) erklärt warum.
 
 ## Der Launcher
 
 Ein kleiner nativer Startbildschirm für Android TV: **etwa 609 KB**, einfaches Java, gebaut für Fernseher mit 1 GB RAM.
 Kein Weichzeichnen, kein Video, keine Netzwerkberechtigung, keine Hintergrunddienste. Der **Fernseher** braucht Android 8.0 (API 26)
-oder neuer, das `minSdk` in [`launcher/app/build.gradle`](launcher/app/build.gradle); was auf einem älteren
-Gerät übrig bleibt, steht in der [Fehlerbehebung](docs/TROUBLESHOOTING.md).
+oder neuer, das `minSdk` in [`launcher/app/build.gradle`](../../launcher/app/build.gradle); was auf einem älteren
+Gerät übrig bleibt, steht in der [Fehlerbehebung](../TROUBLESHOOTING.md).
 
 | Was | Wie es funktioniert |
 |---|---|
-| **Einrichten** | Dock-Reihenfolge, versteckte Apps, Live-TV-App, 4 bis 7 Kacheln je Zeile, reduzierte Bewegung. Alles in [`config.xml`](launcher/app/src/main/res/values/config.xml) |
+| **Einrichten** | Dock-Reihenfolge, versteckte Apps, Live-TV-App, 4 bis 7 Kacheln je Zeile, reduzierte Bewegung. Alles in [`config.xml`](../../launcher/app/src/main/res/values/config.xml) |
 | **Einstellungen am Fernseher** | OK auf Einstellungen halten für die Launcher-Einstellungen. Ein optionales `launcher_settings_button` lässt einen normalen Klick sie direkt öffnen; die TV-Einstellungen bleiben auf der Einstellungsseite und ihrer App-Kachel. |
-| **Themes** | Hintergrund, Wallpaper und Layout aus einer `config.json`, über WLAN aufgespielt, ohne neuen Build. Siebenunddreißig liegen in [`themes/`](themes/), das eingebaute `default/` mitgerechnet |
+| **Themes** | Hintergrund, Wallpaper und Layout aus einer `config.json`, über WLAN aufgespielt, ohne neuen Build. Siebenunddreißig liegen in [`themes/`](../../themes/), das eingebaute `default/` mitgerechnet |
 | **36 Sprachen** | Folgt der Sprache des Fernsehers, mit vollständig gespiegeltem Layout von rechts nach links für Hebräisch |
-| **App-Bibliothek** | Optional: jede installierte App durchsehen und Home-Verknüpfungen hinzufügen oder entfernen. Siehe [die Anleitung zur App-Bibliothek](docs/app-library.md) |
+| **App-Bibliothek** | Optional: jede installierte App durchsehen und Home-Verknüpfungen hinzufügen oder entfernen. Siehe [die Anleitung zur App-Bibliothek](../app-library.md) |
 | **Kachelmenü** | Standardmäßig an (`tile_menu`): OK auf einer Kachel halten für Verschieben und App-Info, mit eingeschalteter App-Bibliothek auch Von Home entfernen. Aus: OK halten öffnet App-Info |
-| **Modul-Karten** | Jede TV-App kann eine eigene Kachel anbieten; du stimmst jeder einmal zu. Siehe [`docs/modules.md`](docs/modules.md) |
-| **Add-ons** | Optionale Apps, die sich als Modul-Karten einhängen, liegen in [`addons/`](addons/) und werden nie in den Launcher gebaut |
+| **Modul-Karten** | Jede TV-App kann eine eigene Kachel anbieten; du stimmst jeder einmal zu. Siehe [`docs/modules.md`](../modules.md) |
+| **Add-ons** | Optionale Apps, die sich als Modul-Karten einhängen, liegen in [`addons/`](../../addons/) und werden nie in den Launcher gebaut |
 | **Uhr-Bildschirmschoner** | Eine wandernde Uhr über dem Leuchten, damit nichts einbrennt |
 | **Tasten der Fernbedienung** | Hält die Tasten für Eingang, YouTube und das Zahnrad am Laufen, nachdem der Hersteller-Launcher weg ist |
 
 Themes, Schalter und Add-ons zusammen, mit Bildern: [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
-**Mehr:** [docs/launcher.md](docs/launcher.md) hat die Einstellungsseite des Launchers Zeile für Zeile, den Wechsel des
+**Mehr:** [docs/launcher.md](../launcher.md) hat die Einstellungsseite des Launchers Zeile für Zeile, den Wechsel des
 Standard-Home, die Sprachen, die Tasten der Fernbedienung, den Uhr-Bildschirmschoner, die Navigation und den eigenen Build.
 
 ## Fernseher wiederherstellen
@@ -289,7 +289,7 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 | **Der Launcher bleibt installiert** | Nimm ihn unter Einstellungen → Apps des Fernsehers weg, wenn er weg soll. |
 | **Kein Computer?** | Ist der Fernseher nicht erreichbar, kann seine eigene Seite Einstellungen → Apps Pakete auch wieder aktivieren. |
 
-**Mehr:** [docs/restore.md](docs/restore.md) beschreibt, was der Eintrag enthält, wann das Argument für den Hersteller-Launcher
+**Mehr:** [docs/restore.md](../restore.md) beschreibt, was der Eintrag enthält, wann das Argument für den Hersteller-Launcher
 zählt, und was ohne Eintrag passiert.
 
 ## Nach einem Firmware-Update
@@ -302,19 +302,19 @@ Hersteller-Launcher, und neue Vorinstallationen erscheinen, die keine Liste nenn
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/debloat.txt
 ```
 
-**Mehr:** [docs/firmware-updates.md](docs/firmware-updates.md) hat die Exit-Codes, eine wöchentliche Prüfung, was
+**Mehr:** [docs/firmware-updates.md](../firmware-updates.md) hat die Exit-Codes, eine wöchentliche Prüfung, was
 `--fix` ändert, Fernseher, die den Hersteller-Launcher als Home behalten, und Listen, die den Updater deaktivieren.
 
 ## Wenn etwas schiefgeht
 
-Die ganze Liste dessen, was uns gebissen hat, steht in [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md). Die
+Die ganze Liste dessen, was uns gebissen hat, steht in [docs/TROUBLESHOOTING.md](../TROUBLESHOOTING.md). Die
 drei, auf die es am meisten ankommt:
 
 - 🍎 **macOS blockiert `adb connect`** („No route to host“) unter der Privatsphäre des lokalen Netzes. `tools/tv.py` umgeht die Datei.
 - ⚠️ **Den Hersteller-Launcher erst deaktivieren, wenn der neue installiert ist und läuft**, sonst landet Home auf einer Werksprüf-App. Das Installations-Skript ordnet das für dich.
 - 🔁 **Auf Google TV kann der Einrichtungsassistent** (`com.google.android.tungsten.setupwraith`) Home übernehmen und das System in eine Absturzschleife schicken, nachdem der Hersteller-Launcher deaktiviert ist. Deaktiviere ihn auch, und nimm ihn in deine `debloat.txt` auf, damit die Wiederherstellung ihn zurückbringt.
   - Prüfe aber zuerst `dumpsys wifi | grep -o 'cname=[^ ]*'`: wurde das WLAN während der Einrichtung gespeichert, gehört es setupwraith, und das Deaktivieren löscht das Netz (tritt ihm zuerst in den Einstellungen wieder bei; `tools/disable.sh` überspringt setupwraith, bis du das tust).
-  - Auf Googles eigenem Chromecast und auf dem Google TV Streamer kostet das auch das Casten vom Telefon, siehe [Fehlerbehebung](docs/TROUBLESHOOTING.md).
+  - Auf Googles eigenem Chromecast und auf dem Google TV Streamer kostet das auch das Casten vom Telefon, siehe [Fehlerbehebung](../TROUBLESHOOTING.md).
   - Schon festgefahren? `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'`.
 
 ## Häufige Fragen
@@ -347,7 +347,7 @@ in kleinen Stapeln angewendet, mit einem Wiederherstellungs-Skript in Bereitscha
 Pakete auch ohne die Werkzeuge wieder aktivieren. Startet der Fernseher nicht mehr weit genug dafür, ist ein Werks-
 reset aus seinem Wiederherstellungsmenü meist der Weg zurück.
 
-Mehr: [docs/faq.md](docs/faq.md#is-this-safe-can-it-brick-the-tv)
+Mehr: [docs/faq.md](../faq.md#is-this-safe-can-it-brick-the-tv)
 
 </details>
 
@@ -375,7 +375,7 @@ Der Launcher listet nur, was installiert ist, und startet es mit Intents, die se
 Ja, über eine private [Tailscale](https://tailscale.com)-
 Verbindung statt über dasselbe WLAN: entweder Tailscale auf deren Fernseher, mit dir geteilt, oder ein Computer oder Apple
 TV bei ihnen, der dorthin leitet. Nie, indem der ADB-Port an ihrem Router geöffnet wird. Schritt für Schritt in
-[docs/REMOTE.md](docs/REMOTE.md).
+[docs/REMOTE.md](../REMOTE.md).
 
 </details>
 
@@ -392,7 +392,7 @@ Gerät im LAN eine Shell, also schließe es, wenn du fertig bist:
    `python3 tools/adb-closed.py <tv ip>` muss sagen, dass der Port geschlossen ist.
 
 Der Launcher arbeitet weiter ohne Debugging. Mehr, einschließlich der Prüfung des eigenen Ports von Wireless debugging:
-[docs/faq.md](docs/faq.md#isnt-adb-access-a-security-hole)
+[docs/faq.md](../faq.md#isnt-adb-access-a-security-hole)
 
 </details>
 
@@ -404,7 +404,7 @@ es auf einen werbeblockierenden Resolver wie [AdGuard DNS](https://adguard-dns.i
 Tracker-Domains jeder App nicht mehr auf, systemweit, und das übersteht Neustarts. Der Preis: dieser Resolver sieht
 dann jede DNS-Anfrage, die der Fernseher macht, und YouTube-Werbung nimmt er nicht weg.
 
-Mehr, mit den beiden Befehlen und dem Zurückschalten: [docs/faq.md](docs/faq.md#can-it-block-ads-inside-apps-too)
+Mehr, mit den beiden Befehlen und dem Zurückschalten: [docs/faq.md](../faq.md#can-it-block-ads-inside-apps-too)
 
 </details>
 
@@ -416,7 +416,7 @@ verfügbares Scannen, plus den Nur-Apps-Modus, wo der Hersteller-Launcher bleibt
 Aufräumen um; auf manchen Fernsehern geht diese Seite mit.
 
 Mehr, mit den Pfaden für Google TV, Android TV und Fire OS:
-[docs/faq.md](docs/faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
+[docs/faq.md](../faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
 
 </details>
 
@@ -446,19 +446,19 @@ ersten vier Tagen. Das Repo hieß bis zum 19. tv-vibehack; alte Links funktionie
 
 Zwei Wochen später war es das Repository auf Platz 1 der GitHub-Trends in der Woche vom 19. bis 25. Oktober, mit über 46.000 Sternen
 und 5.700 Forks sowie 1,4 Millionen Aufrufen und 260.000 Klonen in 14 Tagen. Am 18. Dezember waren es 65.000 Sterne und 8.700 Forks. Die Listen umfassen jetzt 568 TV-Modelle von 156 Marken.
-Die Berichterstattung: 622 Artikel aus 59 Ländern und 944 Videos auf YouTube und Bilibili, alle in [docs/PRESS.md](docs/PRESS.md) (Stand: 26. Dezember 2026).
+Die Berichterstattung: 622 Artikel aus 59 Ländern und 944 Videos auf YouTube und Bilibili, alle in [docs/PRESS.md](../PRESS.md) (Stand: 26. Dezember 2026).
 
 ## Mitmachen
 
 Der nützlichste Beitrag ist die Debloat-Liste deines Fernsehers, damit die nächste Person mit diesem Modell
-sie nicht neu entdecken muss. [CONTRIBUTING.md](CONTRIBUTING.md) hat das Format und die Prüfung, um die wir bitten.
-Du arbeitest über einen Coding-Agenten mit? [AGENTS.md](AGENTS.md) gibt ihm dieselben Regeln.
+sie nicht neu entdecken muss. [CONTRIBUTING.md](../../CONTRIBUTING.md) hat das Format und die Prüfung, um die wir bitten.
+Du arbeitest über einen Coding-Agenten mit? [AGENTS.md](../../AGENTS.md) gibt ihm dieselben Regeln.
 
 | Wie helfen | Was das heißt |
 |---|---|
 | **Die Debloat-Liste deines Fernsehers** | Die nützlichste: die nächste Person mit diesem Modell überspringt das Entdecken. |
 | **Launcher und Prompt** | Verbesserungen am Launcher und schärfere Prompt-Formulierungen sind auch willkommen. |
-| **Etwas darauf gebaut?** | Ein Launcher, eine Portierung, ein Theme: trag es in [SHOWCASE.md](SHOWCASE.md) ein, wo schon 327 Projekte leben, sortiert in Startbildschirme, Forks, Add-ons, Werkzeuge und andere Plattformen, mit einem Index nach TV-Marke. |
+| **Etwas darauf gebaut?** | Ein Launcher, eine Portierung, ein Theme: trag es in [SHOWCASE.md](../../SHOWCASE.md) ein, wo schon 327 Projekte leben, sortiert in Startbildschirme, Forks, Add-ons, Werkzeuge und andere Plattformen, mit einem Index nach TV-Marke. |
 
 Die Menschen, deren Arbeit in diesem Repo steckt:
 
@@ -477,7 +477,7 @@ Die Menschen, deren Arbeit in diesem Repo steckt:
 |---|---|
 | **Fragen zu deinem Fernseher** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
 | **Presse und Anfragen** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Sicherheitslücken** | Privat über den [Security-Tab](https://github.com/Gathin23/cleanyourtv/security) melden, siehe [`SECURITY.md`](SECURITY.md) |
+| **Sicherheitslücken** | Privat über den [Security-Tab](https://github.com/Gathin23/cleanyourtv/security) melden, siehe [`SECURITY.md`](../../SECURITY.md) |
 
 ## Rechtliches
 
@@ -494,5 +494,5 @@ Die Menschen, deren Arbeit in diesem Repo steckt:
 
 ## Lizenz
 
-MIT, siehe [`LICENSE`](LICENSE). Die Schrift Outfit steht unter der SIL Open Font License, siehe
+MIT, siehe [`LICENSE`](../../LICENSE). Die Schrift Outfit steht unter der SIL Open Font License, siehe
 `launcher/FONT-LICENSE-OFL.txt`.

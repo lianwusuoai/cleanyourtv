@@ -2,7 +2,7 @@
 
 # Il launcher
 
-[Torna al README](../../README.it.md#cosa-offre-il-launcher)
+[Torna al README](../i18n/README.it.md#cosa-offre-il-launcher)
 
 Una piccola schermata Home nativa per Android TV: **circa 609 KB**, Java semplice, pensata per TV con 1 GB di RAM.
 Niente sfocature, niente video, nessun permesso di rete, nessun servizio in background. Questa pagina ha i dettagli che il

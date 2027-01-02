@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Okuyun: <a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · Türkçe · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
+  Okuyun: <a href="../../README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · Türkçe · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/PRESS.md"><img src="docs/card.jpg" alt="568 TV modeli · 156 marka · 36 dil · 609 KB başlatıcı. Yer aldığı yayınlar: Bloomberg, TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris ve 606 yayın daha: 59 ülkeden 622 makale. Önce: sponsorlu reklam içeren standart Google TV ana ekranı. Sonra: Clean Your TV başlatıcısı. Haftanın 1 numaralı trend deposu, 19–25 Ekim 2026, trendshift.io'ya göre." width="800"></a>
+  <a href="../PRESS.md"><img src="../card.jpg" alt="568 TV modeli · 156 marka · 36 dil · 609 KB başlatıcı. Yer aldığı yayınlar: Bloomberg, TechCrunch, TechRadar, Tom's Guide, Mashable, Android Authority, XDA, FlatpanelsHD, It's FOSS, Phandroid, GIGAZINE, Xataka, WinFuture, Frandroid, Macitynet, Techaeris ve 606 yayın daha: 59 ülkeden 622 makale. Önce: sponsorlu reklam içeren standart Google TV ana ekranı. Sonra: Clean Your TV başlatıcısı. Haftanın 1 numaralı trend deposu, 19–25 Ekim 2026, trendshift.io'ya göre." width="800"></a>
 </p>
 
 ## Buradan başlayın
@@ -73,7 +73,7 @@ komutları da oradadır.
 | Nerede | Ne yapılır |
 |---|---|
 | **1. TV'de** | Ayarlar → Cihaz Tercihleri → Hakkında → **Derleme** (Build) üzerinde yedi kez OK'a basın → geri → Geliştirici seçenekleri → **USB hata ayıklama** açık. Ağ veya ADB hata ayıklama anahtarı görürseniz onu da açın. TV'yi açık tutun. |
-| **2. Bilgisayarınızda** | Depoyu klonlayın ve o klasörü asistanınızda açın (`git clone https://github.com/Gathin23/cleanyourtv`), ardından [`PROMPT.md`](PROMPT.md) dosyasını yapıştırıp TV modelinizi yazın. |
+| **2. Bilgisayarınızda** | Depoyu klonlayın ve o klasörü asistanınızda açın (`git clone https://github.com/Gathin23/cleanyourtv`), ardından [`PROMPT.md`](../../PROMPT.md) dosyasını yapıştırıp TV modelinizi yazın. |
 | **3. Takip edin** | TV'de "USB hata ayıklamaya izin verilsin mi?" sorusunu onaylayın, ardından kontrol listesini yanıtlayın: hangi uygulamaları kullandığınız, dock boyutu ve uygulama sırası, sesli asistanın, Chromecast'in ve güncellemelerin kalıp kalmayacağı. |
 
 Klonlamak önemlidir: asistan kendi betiklerini yazmak yerine bu deponun `tools/disable.sh` ve
@@ -102,13 +102,13 @@ analitik yok, hiç istemediğiniz uygulamalar yok.
 
 | | |
 |---|---|
-| ![Üst raf, odaklanılan uygulamanın adını kendi rengindeki ortam ışıltısının üzerinde gösterir](docs/focus-2-up-netflix.png) | ![Girişler açılır penceresi: bağlı olanlarla HDMI portları, AV ve Canlı TV](docs/inputs-menu.jpg) |
+| ![Üst raf, odaklanılan uygulamanın adını kendi rengindeki ortam ışıltısının üzerinde gösterir](../focus-2-up-netflix.png) | ![Girişler açılır penceresi: bağlı olanlarla HDMI portları, AV ve Canlı TV](../inputs-menu.jpg) |
 | *Üst raf ve ortam ışıltısı* | *Girişler: bağlantı durumuyla HDMI, AV, Canlı TV* |
-| ![Bir kutucuğun üzerinde cam vurgu ve altında adıyla ızgara](docs/focus-1-fancode.png) | ![Saat ekran koruyucusu: ışıltının üzerinde kayan ince bir saat](docs/clock-screensaver.png) |
+| ![Bir kutucuğun üzerinde cam vurgu ve altında adıyla ızgara](../focus-1-fancode.png) | ![Saat ekran koruyucusu: ışıltının üzerinde kayan ince bir saat](../clock-screensaver.png) |
 | *Izgara, tek cam vurgu, kutucuğun adı* | *Saat ekran koruyucusu, ekran izi kalmasın diye kayar* |
-| ![Aurora teması: yeniden derlemeden gönderilen bir duvar kâğıdı ve renk tonlu düğmeler](themes/aurora/screenshot.jpg) | ![Bir temanın config.json dosyasından altı sütun ve altı uygulamalık dock](themes/six-columns/screenshot.jpg) |
+| ![Aurora teması: yeniden derlemeden gönderilen bir duvar kâğıdı ve renk tonlu düğmeler](../../themes/aurora/screenshot.jpg) | ![Bir temanın config.json dosyasından altı sütun ve altı uygulamalık dock](../../themes/six-columns/screenshot.jpg) |
 | *`tools/theme.sh` ile gönderilen Aurora teması* | *Altı sütun ve altı uygulamalık dock, aynı başlatıcı* |
-| ![Bir kutucuğu taşımak: OK basılı tutuldu, Taşı seçildi, kutucuk alındı ve diğerleri soluklaştı](docs/tile-move.jpg) | ![Uygulama kitaplığı: yüklü uygulamalar, tek basışla bir uygulama Ana ekrana geri eklenir](docs/app-library.jpg) |
+| ![Bir kutucuğu taşımak: OK basılı tutuldu, Taşı seçildi, kutucuk alındı ve diğerleri soluklaştı](../tile-move.jpg) | ![Uygulama kitaplığı: yüklü uygulamalar, tek basışla bir uygulama Ana ekrana geri eklenir](../app-library.jpg) |
 | *Bir kutucukta OK'u basılı tutun, Taşı: oklar onu taşır, Geri yerine bırakır* | *Uygulama kitaplığı: tek basış, kaldırılmış bir uygulamayı Ana ekrana geri koyar* |
 
 ## Desteklenen TV'ler
@@ -118,11 +118,11 @@ analitik yok, hiç istemediğiniz uygulamalar yok.
 | Platform | Ne çalışır |
 |---|---|
 | **Android TV, Google TV** | Gereksiz yazılım temizliği ve başlatıcı. |
-| **Fire TV** | Temizlik kısmı, çünkü Fire OS Ana ekranı üçüncü taraf bir başlatıcıya bırakmaz. Fire TV Stick 4K'da (AFTKM, Fire OS 8) başlatıcı yine de `stock_home_redirect` ile Amazon'un Ana ekranının üzerinde çalışır: [listesine](examples/amazon-fire-tv-stick-4k-2023/debloat.txt) bakın. 2015 Fire TV Box'ta (Fire OS 5) bu kısım bile başarısız olur: her `pm` yolu reddedilir. |
+| **Fire TV** | Temizlik kısmı, çünkü Fire OS Ana ekranı üçüncü taraf bir başlatıcıya bırakmaz. Fire TV Stick 4K'da (AFTKM, Fire OS 8) başlatıcı yine de `stock_home_redirect` ile Amazon'un Ana ekranının üzerinde çalışır: [listesine](../../examples/amazon-fire-tv-stick-4k-2023/debloat.txt) bakın. 2015 Fire TV Box'ta (Fire OS 5) bu kısım bile başarısız olur: her `pm` yolu reddedilir. |
 | **Çin pazarına yönelik birkaç TCL modeli** | Hiçbir başlatıcının kurulmasına izin vermezler; listelerinin başlığında bu belirtilir. |
-| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Desteklenmez (ADB yok). Bunun yerine takibi kapatın: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Dört webOS uyarlaması için [SHOWCASE.md](SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) dosyasına, bir Tizen uyarlaması düşünüyorsanız 2021 model bir Samsung TV'nin Wi-Fi üzerinden neye yanıt verdiği için (ADB yok, dolayısıyla `pm disable-user` da yok) [docs/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) dosyasına bakın. LG webOS 26 bir TV için [docs/devices/lg-webos.md](docs/devices/lg-webos.md), ayarları ve diğer çözümleyicilere karşı bir güvenlik duvarı kuralıyla DNS filtrelemeyi anlatır. |
+| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Desteklenmez (ADB yok). Bunun yerine takibi kapatın: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Dört webOS uyarlaması için [SHOWCASE.md](../../SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) dosyasına, bir Tizen uyarlaması düşünüyorsanız 2021 model bir Samsung TV'nin Wi-Fi üzerinden neye yanıt verdiği için (ADB yok, dolayısıyla `pm disable-user` da yok) [docs/devices/samsung-tizen.md](../devices/samsung-tizen.md) dosyasına bakın. LG webOS 26 bir TV için [docs/devices/lg-webos.md](../devices/lg-webos.md), ayarları ve diğer çözümleyicilere karşı bir güvenlik duvarı kuralıyla DNS filtrelemeyi anlatır. |
 
-Katkıda bulunanlardan gelen test edilmiş listeler, her model için bir klasör olarak [`examples/`](examples/)
+Katkıda bulunanlardan gelen test edilmiş listeler, her model için bir klasör olarak [`examples/`](../../examples/)
 içindedir. En çok listesi olan markalar, her biri web sitesindeki modellerine bağlantılı:
 
 <!-- tv-brands:start: generated by tools/gen_tables.py from examples/*/tv.json; edit those, not this -->
@@ -156,10 +156,10 @@ Alwtniet, Anker Nebula, Aurzen, BYINTEK, Chihi, Dangbei, Epson, Gadnic, HOTACK, 
 <!-- tv-brands:end -->
 
 **TV'nizi bulun:** [cleanyour.tv/tvs](https://cleanyour.tv/tvs) üzerinde arayın veya
-[examples/README.md](examples/README.md) dosyasındaki tam tabloya bakın.
+[examples/README.md](../../examples/README.md) dosyasındaki tam tabloya bakın.
 
 TV'niz burada yok mu? İstem gereksiz yazılımları kendisi bulur. Ardından listenizi ekleyin; sizinle aynı modele
-sahip bir sonraki kişi bu adımı atlayabilsin: [CONTRIBUTING.md](CONTRIBUTING.md).
+sahip bir sonraki kişi bu adımı atlayabilsin: [CONTRIBUTING.md](../../CONTRIBUTING.md).
 
 ## Elle yapmak
 
@@ -176,7 +176,7 @@ standart `adb` ile bir kez eşleştirin. Ardından ya portu açmak için `adb tc
 (bu genellikle yalnızca TV yeniden başlayana kadar sürer) ya da portu kapalı tutun: `TV_ADB_BINARY`'yi aynı
 `adb`'ye, `TV_HOST`'u da Kablosuz hata ayıklama ekranının gösterdiği porta yönlendirin; araçlar TV'ye
 5555'te hiçbir şey dinlemeden eşleştirilmiş bağlantı üzerinden ulaşır
-([tools/native-adb.md](tools/native-adb.md)). [Sorun giderme](docs/TROUBLESHOOTING.md#connecting) belgesi
+([tools/native-adb.md](../../tools/native-adb.md)). [Sorun giderme](../TROUBLESHOOTING.md#connecting) belgesi
 ikisini de eşleştirme adımlarıyla birlikte anlatır.
 
 ```bash
@@ -195,26 +195,26 @@ tools/venv/bin/python -I tools/wallpaper_prep.py ~/Pictures/trip mytheme/wallpap
 
 | Araç | Ne yapar |
 |---|---|
-| [`tools/tv.py`](tools/tv.py) | Saf Python ADB istemcisi: kabuk, toplu komut, gönderme (push), çekme (pull), yeniden başlatma ve isteğe bağlı olarak önce kumanda tuşlarına basarak ekran görüntüsü. Standart `adb` ikili dosyasının engellendiği yerlerde çalışır. Şifreli Kablosuz hata ayıklama için isteğe bağlı [eşleştirilmiş Google ADB arka ucu](tools/native-adb.md). |
-| [`tools/docker-build.sh`](tools/docker-build.sh) | Başlatıcıyı veya bir eklentiyi Docker'da (JDK 17, Android SDK 34) derler; böylece bu bilgisayarda Docker dışında hiçbir şeye gerek kalmaz. Sonucu `SKIP_BUILD=1` ile kurun. [Kılavuz](tools/docker-build.md). |
-| [`tools/b64push.py`](tools/b64push.py) | APK gibi büyük dosyaları base64 parçaları hâlinde yükler ve sağlama toplamını doğrular. |
-| [`tools/relay.py`](tools/relay.py) | Korumalı alanı (sandbox) ağınıza erişemeyen asistanlar için yerel bir portu TV'nin ADB portuna yönlendirir. Yalnızca bu bilgisayarda dinler. [Kılavuz](tools/relay.md). |
-| [`tools/disable.sh`](tools/disable.sh), [`restore.sh`](tools/restore.sh) | Bir temizlik listesini uygular veya geri alır; geri alma, değişiklikten önce kaydedilen durumdan yapılır. |
-| [`tools/recovery.py`](tools/recovery.py) | `disable.sh`'nin kendini geri alabilmesi için gereken kaydı yazar ve geri yükleme komut grubunu yazdırır. |
-| [`tools/check.py`](tools/check.py) | Bir bellenim güncellemesinin neyi geri aldığını görmek için TV'yi uygulanan listeyle karşılaştırır; `--fix` eski hâline getirir. |
-| [`tools/match.py`](tools/match.py) | Kaydedilmiş bir `pm list packages` çıktısını okur ve her paket için `examples/` içindeki kaç listenin onu devre dışı bıraktığını, kaçının yorum satırı olarak tuttuğunu ve en sık geçen notlarını yazdırır; Android'in çekirdek paketleri `never` olarak görünür. Çevrimdışı çalışır, hiçbir şeyi değiştirmez (`tools/venv/bin/python -I tools/match.py packages.txt`). |
-| [`tools/adb-closed.py`](tools/adb-closed.py) | Hata ayıklama kapatıldıktan sonra TV'nin ağ ADB portunun kapalı olduğunu kontrol eder: TV bağlantıyı reddederse 0, port hâlâ açıksa 1, hiçbir şey yanıt vermezse veya kontrolün kendisi çalışamazsa 2 ile çıkar. `nc` gerekmez. |
-| [`tools/philips-api.py`](tools/philips-api.py) | Yalnızca Philips: Home Assistant'ın kullandığı JointSpace kontrol API'sinin temizlikten önce ve sonra hâlâ yanıt verdiğini kontrol eder (`tools/venv/bin/python -I tools/philips-api.py <tv ip>`). Önce HTTPS üzerinden 1926 portu, sonra 1925; yalnızca eşleştirme olmadan yanıt verenleri okur. |
-| [`tools/privacy.py`](tools/privacy.py) | TV'yi ses, ACR ve telemetri adayları için denetler ve her biri için kanıtı yazdırır; `--write`, bulguları `disable.sh` ve `restore.sh`'nin zaten anladığı bir listeye dönüştürür. |
-| [`tools/theme.sh`](tools/theme.sh), [`theme_restart.py`](tools/theme_restart.py) | [`themes/`](themes/) içindeki bir klasörü başlatıcıya gönderir ve Ana ekranı yeniden başlatır. |
-| [`tools/wallpaper_prep.py`](tools/wallpaper_prep.py) | Kendi fotoğraflarınızın bulunduğu bir klasörü (JPEG, PNG, WebP, HEIC), bir temanın `wallpapers/` klasörü için 300 KB'ın altında, koyulaştırılmış 1280×720 JPEG'lere dönüştürür. Pillow, HEIC için ayrıca pillow-heif gerekir (`tools/requirements-photos.txt`). Asıl dosyalara asla dokunmaz. [Nasıl kullanılır](#başlatıcı). |
-| [`tools/manage.py`](tools/manage.py) | Her eklentiyi, temayı ve anahtarı ekran görüntüsüyle listeler, TV'de neyin olduğunu gösterir ve oluşturucusunun kendi betiğini çalıştırarak birini kurar, günceller veya kaldırır. |
-| [`tools/bench.py`](tools/bench.py) | HOME'a yanıt veren başlatıcıyı ölçer: tuş gecikmesi, odağın ne kadar ilerlediği, takılan kareler, soğuk başlatma, Ana ekrana dönüş ve boştayken harcadığı CPU ile PSS. TV'de hiçbir şeyi değiştirmez ve tuş başına ham değerleri JSON'a yazar; ek kurulum gerekmez. |
-| [`tools/trace.py`](tools/trace.py), [`trace_report.py`](tools/trace_report.py) | Başlatıcının Perfetto izlerini (Ana ekrana dönüş, soğuk başlatma, D-pad) kaydeder ve zamanın nereye gittiğini, çalıştırma başına ve önce/sonra karşılaştırmalı olarak raporlar. İsteğe bağlı: [`requirements-perf.txt`](tools/requirements-perf.txt) gerekir. [Kılavuz](tools/trace.md). |
-| [`tools/flamechart.py`](tools/flamechart.py) | Bir pull request için bu izlerden önce/sonra alev grafiği çizer: ortak bir zaman ölçeğinde iş parçacığı başına bir şerit; bir değişikliğin hedeflediği iş, toplamıyla birlikte macenta renkte. İz araçları gibi isteğe bağlıdır. [Kılavuz](tools/flamechart.md). |
-| [`tools/screendiff.py`](tools/screendiff.py) | Önce ve sonra ekran görüntülerini piksel piksel karşılaştırır; saati veya maskelediğiniz her şeyi dışarıda bırakır ve çifti Wi-Fi adınız bulanıklaştırılmış olarak yazar. İz araçları gibi isteğe bağlıdır. [Kılavuz](tools/screendiff.md). |
-| [`tools/race_calendar.py`](tools/race_calendar.py) | Yarış hafta sonu modu için bu sezonun F1 takvimini ücretsiz Jolpica API'sinden bir temaya yazar. |
-| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Küçültülmüş bir sürüm (yaklaşık 609 KB) derler, kurar, Ana ekranı değiştirir ve Ana ekran ona geçmezse geri alır. |
+| [`tools/tv.py`](../../tools/tv.py) | Saf Python ADB istemcisi: kabuk, toplu komut, gönderme (push), çekme (pull), yeniden başlatma ve isteğe bağlı olarak önce kumanda tuşlarına basarak ekran görüntüsü. Standart `adb` ikili dosyasının engellendiği yerlerde çalışır. Şifreli Kablosuz hata ayıklama için isteğe bağlı [eşleştirilmiş Google ADB arka ucu](../../tools/native-adb.md). |
+| [`tools/docker-build.sh`](../../tools/docker-build.sh) | Başlatıcıyı veya bir eklentiyi Docker'da (JDK 17, Android SDK 34) derler; böylece bu bilgisayarda Docker dışında hiçbir şeye gerek kalmaz. Sonucu `SKIP_BUILD=1` ile kurun. [Kılavuz](../../tools/docker-build.md). |
+| [`tools/b64push.py`](../../tools/b64push.py) | APK gibi büyük dosyaları base64 parçaları hâlinde yükler ve sağlama toplamını doğrular. |
+| [`tools/relay.py`](../../tools/relay.py) | Korumalı alanı (sandbox) ağınıza erişemeyen asistanlar için yerel bir portu TV'nin ADB portuna yönlendirir. Yalnızca bu bilgisayarda dinler. [Kılavuz](../../tools/relay.md). |
+| [`tools/disable.sh`](../../tools/disable.sh), [`restore.sh`](../../tools/restore.sh) | Bir temizlik listesini uygular veya geri alır; geri alma, değişiklikten önce kaydedilen durumdan yapılır. |
+| [`tools/recovery.py`](../../tools/recovery.py) | `disable.sh`'nin kendini geri alabilmesi için gereken kaydı yazar ve geri yükleme komut grubunu yazdırır. |
+| [`tools/check.py`](../../tools/check.py) | Bir bellenim güncellemesinin neyi geri aldığını görmek için TV'yi uygulanan listeyle karşılaştırır; `--fix` eski hâline getirir. |
+| [`tools/match.py`](../../tools/match.py) | Kaydedilmiş bir `pm list packages` çıktısını okur ve her paket için `examples/` içindeki kaç listenin onu devre dışı bıraktığını, kaçının yorum satırı olarak tuttuğunu ve en sık geçen notlarını yazdırır; Android'in çekirdek paketleri `never` olarak görünür. Çevrimdışı çalışır, hiçbir şeyi değiştirmez (`tools/venv/bin/python -I tools/match.py packages.txt`). |
+| [`tools/adb-closed.py`](../../tools/adb-closed.py) | Hata ayıklama kapatıldıktan sonra TV'nin ağ ADB portunun kapalı olduğunu kontrol eder: TV bağlantıyı reddederse 0, port hâlâ açıksa 1, hiçbir şey yanıt vermezse veya kontrolün kendisi çalışamazsa 2 ile çıkar. `nc` gerekmez. |
+| [`tools/philips-api.py`](../../tools/philips-api.py) | Yalnızca Philips: Home Assistant'ın kullandığı JointSpace kontrol API'sinin temizlikten önce ve sonra hâlâ yanıt verdiğini kontrol eder (`tools/venv/bin/python -I tools/philips-api.py <tv ip>`). Önce HTTPS üzerinden 1926 portu, sonra 1925; yalnızca eşleştirme olmadan yanıt verenleri okur. |
+| [`tools/privacy.py`](../../tools/privacy.py) | TV'yi ses, ACR ve telemetri adayları için denetler ve her biri için kanıtı yazdırır; `--write`, bulguları `disable.sh` ve `restore.sh`'nin zaten anladığı bir listeye dönüştürür. |
+| [`tools/theme.sh`](../../tools/theme.sh), [`theme_restart.py`](../../tools/theme_restart.py) | [`themes/`](../../themes/) içindeki bir klasörü başlatıcıya gönderir ve Ana ekranı yeniden başlatır. |
+| [`tools/wallpaper_prep.py`](../../tools/wallpaper_prep.py) | Kendi fotoğraflarınızın bulunduğu bir klasörü (JPEG, PNG, WebP, HEIC), bir temanın `wallpapers/` klasörü için 300 KB'ın altında, koyulaştırılmış 1280×720 JPEG'lere dönüştürür. Pillow, HEIC için ayrıca pillow-heif gerekir (`tools/requirements-photos.txt`). Asıl dosyalara asla dokunmaz. [Nasıl kullanılır](#başlatıcı). |
+| [`tools/manage.py`](../../tools/manage.py) | Her eklentiyi, temayı ve anahtarı ekran görüntüsüyle listeler, TV'de neyin olduğunu gösterir ve oluşturucusunun kendi betiğini çalıştırarak birini kurar, günceller veya kaldırır. |
+| [`tools/bench.py`](../../tools/bench.py) | HOME'a yanıt veren başlatıcıyı ölçer: tuş gecikmesi, odağın ne kadar ilerlediği, takılan kareler, soğuk başlatma, Ana ekrana dönüş ve boştayken harcadığı CPU ile PSS. TV'de hiçbir şeyi değiştirmez ve tuş başına ham değerleri JSON'a yazar; ek kurulum gerekmez. |
+| [`tools/trace.py`](../../tools/trace.py), [`trace_report.py`](../../tools/trace_report.py) | Başlatıcının Perfetto izlerini (Ana ekrana dönüş, soğuk başlatma, D-pad) kaydeder ve zamanın nereye gittiğini, çalıştırma başına ve önce/sonra karşılaştırmalı olarak raporlar. İsteğe bağlı: [`requirements-perf.txt`](../../tools/requirements-perf.txt) gerekir. [Kılavuz](../../tools/trace.md). |
+| [`tools/flamechart.py`](../../tools/flamechart.py) | Bir pull request için bu izlerden önce/sonra alev grafiği çizer: ortak bir zaman ölçeğinde iş parçacığı başına bir şerit; bir değişikliğin hedeflediği iş, toplamıyla birlikte macenta renkte. İz araçları gibi isteğe bağlıdır. [Kılavuz](../../tools/flamechart.md). |
+| [`tools/screendiff.py`](../../tools/screendiff.py) | Önce ve sonra ekran görüntülerini piksel piksel karşılaştırır; saati veya maskelediğiniz her şeyi dışarıda bırakır ve çifti Wi-Fi adınız bulanıklaştırılmış olarak yazar. İz araçları gibi isteğe bağlıdır. [Kılavuz](../../tools/screendiff.md). |
+| [`tools/race_calendar.py`](../../tools/race_calendar.py) | Yarış hafta sonu modu için bu sezonun F1 takvimini ücretsiz Jolpica API'sinden bir temaya yazar. |
+| [`launcher/build-and-install.sh`](../../launcher/build-and-install.sh) | Küçültülmüş bir sürüm (yaklaşık 609 KB) derler, kurar, Ana ekranı değiştirir ve Ana ekran ona geçmezse geri alır. |
 
 Betikler TV'yi asla Ana ekran uygulaması olmadan bırakmaz: yalnızca tanıdıkları standart bir başlatıcıyı devre
 dışı bırakırlar ve başka bir başlatıcı HOME'a yanıt verene kadar listedeki Ana ekran uygulamasını atlarlar.
@@ -272,35 +272,35 @@ girdi de uygulanır; `FORCE_HOME=1` (`$env:FORCE_HOME`) onu her durumda devre d�
 
 "Bu paketlerden hangisi dinliyor?" sorusunun dürüst, tek satırlık bir yanıtı yoktur: bir izin taraması,
 hiçbir şey kaydetmeyen ve `RECORD_AUDIO` iznine sahip elli sistem paketi gösterir; ACR istemcileri ise hiçbir ses
-izni olmadan ekranı görür. [`tools/privacy.py`](tools/privacy.py), her ses, ACR ve telemetri adayı için kanıtıyla
+izni olmadan ekranı görür. [`tools/privacy.py`](../../tools/privacy.py), her ses, ACR ve telemetri adayı için kanıtıyla
 birlikte TV'nin gerçekte ne söylediğini raporlar:
 `TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py`; `--write` bunları normal bir temizlik
-listesine dönüştürür. Denetimin yapamayacağı şey niyeti kanıtlamaktır: nedenini [docs/privacy.md](docs/privacy.md)
+listesine dönüştürür. Denetimin yapamayacağı şey niyeti kanıtlamaktır: nedenini [docs/privacy.md](../privacy.md)
 açıklıyor.
 
 ## Başlatıcı
 
 Android TV için küçük, yerel bir ana ekran: **yaklaşık 609 KB**, düz Java, 1 GB RAM'li TV'ler için yapıldı.
 Bulanıklık yok, video yok, ağ izni yok, arka plan hizmeti yok. **TV**'nin Android 8.0 (API 26) veya daha yeni
-olması gerekir; bu, [`launcher/app/build.gradle`](launcher/app/build.gradle) içindeki `minSdk` değeridir. Daha eski
-bir cihazda neyin kaldığı [Sorun giderme](docs/TROUBLESHOOTING.md) belgesindedir.
+olması gerekir; bu, [`launcher/app/build.gradle`](../../launcher/app/build.gradle) içindeki `minSdk` değeridir. Daha eski
+bir cihazda neyin kaldığı [Sorun giderme](../TROUBLESHOOTING.md) belgesindedir.
 
 | Ne | Nasıl çalışır |
 |---|---|
-| **Yapılandırma** | Dock sırası, gizli uygulamalar, Canlı TV uygulaması, satır başına 4 ile 7 arası kutucuk, azaltılmış hareket. Hepsi [`config.xml`](launcher/app/src/main/res/values/config.xml) içinde |
+| **Yapılandırma** | Dock sırası, gizli uygulamalar, Canlı TV uygulaması, satır başına 4 ile 7 arası kutucuk, azaltılmış hareket. Hepsi [`config.xml`](../../launcher/app/src/main/res/values/config.xml) içinde |
 | **TV'deki ayarlar** | Başlatıcı ayarları için Ayarlar üzerinde OK'u basılı tutun. İsteğe bağlı `launcher_settings_button`, normal bir tıklamanın onları doğrudan açmasını sağlar; TV ayarları ayarlar sayfasında ve kendi uygulama kutucuğunda kalır. |
-| **Temalar** | Wi-Fi üzerinden gönderilen bir `config.json` ile arka plan, duvar kâğıdı ve düzen, yeniden derleme yok. Yerleşik `default/` dahil 37 tema [`themes/`](themes/) içinde gelir |
+| **Temalar** | Wi-Fi üzerinden gönderilen bir `config.json` ile arka plan, duvar kâğıdı ve düzen, yeniden derleme yok. Yerleşik `default/` dahil 37 tema [`themes/`](../../themes/) içinde gelir |
 | **36 dil** | TV'nin diline uyar; İbranice için tamamen aynalanmış, sağdan sola bir düzen sunar |
-| **Uygulama kitaplığı** | İsteğe bağlı: yüklü tüm uygulamalara göz atın ve Ana ekran kısayolları ekleyin veya kaldırın. Bkz. [uygulama kitaplığı kılavuzu](docs/app-library.md) |
+| **Uygulama kitaplığı** | İsteğe bağlı: yüklü tüm uygulamalara göz atın ve Ana ekran kısayolları ekleyin veya kaldırın. Bkz. [uygulama kitaplığı kılavuzu](../app-library.md) |
 | **Kutucuk menüsü** | Varsayılan olarak açık (`tile_menu`): Dock'a ekle (`dock_row` ile), Taşı ve Uygulama bilgileri için bir kutucukta OK'u basılı tutun; uygulama kitaplığı açıksa Ana ekrandan kaldır da çıkar. Kapalıyken OK'u basılı tutmak Uygulama bilgilerini açar |
-| **Modül kartları** | Herhangi bir TV uygulaması kendi kutucuğunu sunabilir; her birini bir kez onaylarsınız. Bkz. [`docs/modules.md`](docs/modules.md) |
-| **Eklentiler** | Modül kartı olarak bağlanan isteğe bağlı uygulamalar; [`addons/`](addons/) içinde tutulur ve asla başlatıcıya derlenmez |
+| **Modül kartları** | Herhangi bir TV uygulaması kendi kutucuğunu sunabilir; her birini bir kez onaylarsınız. Bkz. [`docs/modules.md`](../modules.md) |
+| **Eklentiler** | Modül kartı olarak bağlanan isteğe bağlı uygulamalar; [`addons/`](../../addons/) içinde tutulur ve asla başlatıcıya derlenmez |
 | **Saat ekran koruyucusu** | Ekran izi kalmasın diye ışıltının üzerinde kayan bir saat |
 | **Kumanda tuşları** | Standart başlatıcı gittikten sonra Giriş, YouTube ve dişli tuşlarının çalışmaya devam etmesini sağlar |
 
 Temalar, anahtarlar ve eklentiler bir arada, ekran görüntüleriyle: [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
-**Daha fazlası:** [docs/launcher.md](docs/launcher.md) başlatıcı ayarları sayfasını satır satır, varsayılan
+**Daha fazlası:** [docs/launcher.md](../launcher.md) başlatıcı ayarları sayfasını satır satır, varsayılan
 ana ekranı değiştirmeyi, dilleri, kumanda tuşlarını, Saat ekran koruyucusunu, gezinmeyi ve kendiniz derlemeyi
 anlatır.
 
@@ -310,7 +310,7 @@ anlatır.
 Bir tema, yeniden derlemeye gerek kalmadan bir klasördeki resimleri Ana ekranın arkasında döndürebilir. Depoyla
 birlikte hiçbir resim gelmez: resimleri siz getirirsiniz ve onları gösterme hakkınız olduğuna siz karar verirsiniz.
 
-1. **Bir tema klasörü başlatın.** [Temalar klasöründen](themes/) beğendiğiniz bir temayı, örneğin
+1. **Bir tema klasörü başlatın.** [Temalar klasöründen](../../themes/) beğendiğiniz bir temayı, örneğin
    `themes/aurora`'yı, `mytheme/` gibi yeni bir klasöre kopyalayın veya boş bir `config.json` ile başlayın.
 2. **Fotoğrafları hazırlayın.** Parlak bir 12 MP fotoğraf, 1-2 GB'lık bir TV için ağırdır ve saati ile kutucukları
    bastırır. `tools/wallpaper_prep.py` resmi ortadan 16:9 kırpar, 300 KB'ın altında 1280×720 JPEG'ler olarak
@@ -354,7 +354,7 @@ Yapamadıkları: geçiş efekti yoktur (resim kesmeyle değişir), bir dakikadan
 koruyucusu yalnızca saati ve tarihi gösterir; tema `clock_wallpaper` anahtarını açarsa Ana ekranın resimleri saatin
 arkasında görünür. `wallpapers/` klasörü olmadan da tema çalışır
 ve Ana ekran düz rengini korur. Ana ekran bir resmi gösterirken o resim belleğe açılır: varsayılan 16 bit renkte
-1080p'de yaklaşık 4 MB, `wallpaper_true_color` ile 8 MB (bkz. [themes/README.md](themes/README.md)); bu yüzden
+1080p'de yaklaşık 4 MB, `wallpaper_true_color` ile 8 MB (bkz. [themes/README.md](../../themes/README.md)); bu yüzden
 1 GB'lık bir TV'de resimleri küçük tutun.
 
 </details>
@@ -375,7 +375,7 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 | **Başlatıcı kurulu kalır** | Kaldırmak istiyorsanız TV'nin Ayarlar → Uygulamalar bölümünden kaldırın. |
 | **Bilgisayar yok mu?** | TV'ye erişilemiyorsa kendi Ayarlar → Uygulamalar sayfası da paketleri yeniden etkinleştirebilir. |
 
-**Daha fazlası:** [docs/restore.md](docs/restore.md) kaydın neleri içerdiğini, standart başlatıcı argümanının
+**Daha fazlası:** [docs/restore.md](../restore.md) kaydın neleri içerdiğini, standart başlatıcı argümanının
 ne zaman önemli olduğunu ve kayıt olmadan ne olacağını anlatır.
 
 ## Bir bellenim güncellemesinden sonra
@@ -388,21 +388,21 @@ başlatıcıya geçer ve hiçbir listenin bahsetmediği yeni ön yüklü uygulam
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/debloat.txt
 ```
 
-**Daha fazlası:** [docs/firmware-updates.md](docs/firmware-updates.md) çıkış kodlarını, haftalık bir kontrolü,
+**Daha fazlası:** [docs/firmware-updates.md](../firmware-updates.md) çıkış kodlarını, haftalık bir kontrolü,
 `--fix`'in neyi değiştirdiğini, standart başlatıcıyı Ana ekran olarak tutan TV'leri ve güncelleyiciyi devre
 dışı bırakan listeleri anlatır.
 
 ## Bir şeyler ters giderse
 
-Başımıza gelen her şeyin tam listesi [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) içinde. En
+Başımıza gelen her şeyin tam listesi [docs/TROUBLESHOOTING.md](../TROUBLESHOOTING.md) içinde. En
 önemli üçü:
 
-- 🍎 **macOS, port açık olduğu hâlde "No route to host" bildirir**: Yerel Ağ gizliliği terminal uygulamasını yerel alt ağın dışında tutar ve izin istemciye değil o uygulamaya aittir; bu yüzden standart `adb` de `tools/tv.py` de aynı şekilde başarısız olur (macOS 26'da görüldü). Sistem Ayarları → Gizlilik ve Güvenlik → Yerel Ağ altında Terminal, iTerm2 veya VS Code'a izin verin, ardından uygulamadan çıkıp yeniden açın ([Sorun giderme](docs/TROUBLESHOOTING.md#connecting)).
+- 🍎 **macOS, port açık olduğu hâlde "No route to host" bildirir**: Yerel Ağ gizliliği terminal uygulamasını yerel alt ağın dışında tutar ve izin istemciye değil o uygulamaya aittir; bu yüzden standart `adb` de `tools/tv.py` de aynı şekilde başarısız olur (macOS 26'da görüldü). Sistem Ayarları → Gizlilik ve Güvenlik → Yerel Ağ altında Terminal, iTerm2 veya VS Code'a izin verin, ardından uygulamadan çıkıp yeniden açın ([Sorun giderme](../TROUBLESHOOTING.md#connecting)).
 - ⚠️ **Standart başlatıcıyı yalnızca yenisi kurulup çalıştıktan sonra devre dışı bırakın**, aksi hâlde Ana ekran bir fabrika test uygulamasına düşer. Kurulum betiği bu sırayı sizin için ayarlar.
 - 🔁 **Google TV'de kurulum sihirbazı** (`com.google.android.tungsten.setupwraith`), standart başlatıcı devre dışı bırakıldıktan sonra Ana ekranı ele geçirip sistemi çökme döngüsüne sokabilir. Onu da devre dışı bırakın ve geri yüklemenin onu geri getirmesi için `debloat.txt` dosyanıza ekleyin.
   - Ama önce `dumpsys wifi | grep -o 'cname=[^ ]*'` komutunu kontrol edin: Wi-Fi ağı kurulum sırasında kaydedildiyse setupwraith'e aittir ve onu devre dışı bırakmak ağı siler (önce Ayarlar'dan ağa yeniden katılın; siz bunu yapana kadar `tools/disable.sh` setupwraith'i atlar).
-  - Google'ın kendi Chromecast'inde ve Google TV Streamer'da telefondan yayın yapmayı da bozar, bkz. [Sorun giderme](docs/TROUBLESHOOTING.md).
-  - Zaten takıldınız mı? `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'`. Bazı cihazlarda (TCL Smart TV Pro, Android 14'te görüldü) bu tek yönlüdür: bu başlatıcıya geri dönmek için o zaman ADB gerekir; ya da launcherx'i tutup `stock_home_redirect` kullanın, bkz. [Sorun giderme](docs/TROUBLESHOOTING.md#working-on-the-tv).
+  - Google'ın kendi Chromecast'inde ve Google TV Streamer'da telefondan yayın yapmayı da bozar, bkz. [Sorun giderme](../TROUBLESHOOTING.md).
+  - Zaten takıldınız mı? `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'`. Bazı cihazlarda (TCL Smart TV Pro, Android 14'te görüldü) bu tek yönlüdür: bu başlatıcıya geri dönmek için o zaman ADB gerekir; ya da launcherx'i tutup `stock_home_redirect` kullanın, bkz. [Sorun giderme](../TROUBLESHOOTING.md#working-on-the-tv).
 
 ## Sık sorulan sorular
 
@@ -435,7 +435,7 @@ gruplar hâlinde uygulanır. TV'nin kendi Ayarlar → Uygulamalar sayfası, ara�
 etkinleştirebilir. TV buna yetecek kadar açılmıyorsa, kurtarma menüsünden fabrika ayarlarına sıfırlamak genellikle
 geri dönüş yoludur.
 
-Daha fazlası: [docs/faq.md](docs/faq.md#is-this-safe-can-it-brick-the-tv)
+Daha fazlası: [docs/faq.md](../faq.md#is-this-safe-can-it-brick-the-tv)
 
 </details>
 
@@ -462,7 +462,7 @@ Başlatıcı yalnızca yüklü olanları listeler ve onları on yıldır değiş
 
 **Ayarlar** (sağ üstte) üzerinde OK'u basılı tutun ve **Uygulamaları sırala**'yı seçin. OK bir uygulamayı
 alır, oklar onu taşır, Geri yerine koyar ve tekrar Geri bitirir. Bir kutucukta OK'u basılı tutmak da o
-uygulamayı hemen alan **Taşı** seçeneğini sunar (`tile_menu`, varsayılan olarak açık). Daha fazlası: [docs/launcher.md](docs/launcher.md#launcher-settings-and-the-default-home)
+uygulamayı hemen alan **Taşı** seçeneğini sunar (`tile_menu`, varsayılan olarak açık). Daha fazlası: [docs/launcher.md](../launcher.md#launcher-settings-and-the-default-home)
 
 </details>
 
@@ -472,7 +472,7 @@ uygulamayı hemen alan **Taşı** seçeneğini sunar (`tile_menu`, varsayılan o
 Evet, aynı Wi-Fi yerine özel bir [Tailscale](https://tailscale.com) bağlantısı üzerinden: ya onların TV'sinde
 Tailscale kurulu olur ve sizinle paylaşılır ya da onların evindeki bir bilgisayar veya Apple TV trafiği TV'ye
 yönlendirir. Asla onların modeminde ADB portunu açarak değil. Adım adım anlatımı
-[docs/REMOTE.md](docs/REMOTE.md) içinde.
+[docs/REMOTE.md](../REMOTE.md) içinde.
 
 </details>
 
@@ -489,7 +489,7 @@ yüzden işiniz bitince kapatın:
    `python3 tools/adb-closed.py <tv ip>` portun kapalı olduğunu söylemelidir.
 
 Başlatıcı hata ayıklama olmadan da çalışmaya devam eder. Kablosuz hata ayıklamanın kendi portunu kontrol etmek dahil
-daha fazlası: [docs/faq.md](docs/faq.md#isnt-adb-access-a-security-hole)
+daha fazlası: [docs/faq.md](../faq.md#isnt-adb-access-a-security-hole)
 
 </details>
 
@@ -501,7 +501,7 @@ reklam engelleyen bir çözümleyiciye yönlendirin; her uygulamanın reklam ve 
 çözümlenmez hâle gelir ve bu, yeniden başlatmalardan sonra da kalır. Bedeli: o çözümleyici TV'nin yaptığı her DNS
 sorgusunu görür ve YouTube reklamlarını kaldırmaz.
 
-İki komut ve nasıl geri dönüleceğiyle birlikte daha fazlası: [docs/faq.md](docs/faq.md#can-it-block-ads-inside-apps-too)
+İki komut ve nasıl geri dönüleceğiyle birlikte daha fazlası: [docs/faq.md](../faq.md#can-it-block-ads-inside-apps-too)
 
 </details>
 
@@ -513,7 +513,7 @@ tarama'yı kapatın; standart başlatıcının kaldığı yerlerde ayrıca Yaln�
 temizlikten önce değiştirin; bazı TV'lerde sayfası temizlikle birlikte gider.
 
 Google TV, Android TV ve Fire OS için yollarla birlikte daha fazlası:
-[docs/faq.md](docs/faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
+[docs/faq.md](../faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
 
 </details>
 
@@ -544,20 +544,20 @@ bağlantılar çalışır.
 
 İki hafta sonra, 19–25 Ekim haftasında GitHub'ın 1 numaralı trend deposu oldu; 46 binden fazla yıldız, 5,7 bin
 fork, 14 günde 1,4 milyon görüntülenme ve 260 bin klon. 20 Kasım itibarıyla 59 bin yıldız ve 7,8 bin fork. Listeler artık 568 TV modelini ve 156 markayı kapsıyor.
-Basındaki karşılığı: 622 makale (59 ülkeden) ve YouTube ile Bilibili'de 944 video, hepsi [docs/PRESS.md](docs/PRESS.md)
+Basındaki karşılığı: 622 makale (59 ülkeden) ve YouTube ile Bilibili'de 944 video, hepsi [docs/PRESS.md](../PRESS.md)
 içinde (rakamlar 26 Aralık 2026 itibarıyla).
 
 ## Katkıda bulunma
 
 En faydalı katkı, TV'nizin temizlik listesidir; böylece aynı modele sahip bir sonraki kişi onu yeniden keşfetmek
-zorunda kalmaz. Biçim ve istediğimiz testler [CONTRIBUTING.md](CONTRIBUTING.md) içinde.
-Bir kodlama asistanı aracılığıyla mı katkıda bulunuyorsunuz? [AGENTS.md](AGENTS.md) ona aynı kuralları verir.
+zorunda kalmaz. Biçim ve istediğimiz testler [CONTRIBUTING.md](../../CONTRIBUTING.md) içinde.
+Bir kodlama asistanı aracılığıyla mı katkıda bulunuyorsunuz? [AGENTS.md](../../AGENTS.md) ona aynı kuralları verir.
 
 | Nasıl yardım edilir | Ne anlama gelir |
 |---|---|
 | **TV'nizin temizlik listesi** | En faydalısı: aynı modele sahip bir sonraki kişi keşif adımını atlar. |
 | **Başlatıcı ve istem** | Başlatıcı iyileştirmeleri ve istemin daha net ifade edilmesi de memnuniyetle karşılanır. |
-| **Üzerine bir şey mi yaptınız?** | Bir başlatıcı, bir uyarlama, bir tema: [SHOWCASE.md](SHOWCASE.md) dosyasına ekleyin; orada ana ekranlar, fork'lar, eklentiler, araçlar ve diğer platformlar olarak sınıflandırılmış, TV markasına göre dizinli projeler zaten bulunuyor. |
+| **Üzerine bir şey mi yaptınız?** | Bir başlatıcı, bir uyarlama, bir tema: [SHOWCASE.md](../../SHOWCASE.md) dosyasına ekleyin; orada ana ekranlar, fork'lar, eklentiler, araçlar ve diğer platformlar olarak sınıflandırılmış, TV markasına göre dizinli projeler zaten bulunuyor. |
 
 Çalışmaları bu depoda yer alan kişiler:
 
@@ -576,7 +576,7 @@ Bir kodlama asistanı aracılığıyla mı katkıda bulunuyorsunuz? [AGENTS.md](
 |---|---|
 | **TV'nizle ilgili sorular** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
 | **Basın ve sorular** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Güvenlik sorunları** | [Security sekmesi](https://github.com/Gathin23/cleanyourtv/security) üzerinden gizli olarak bildirin, bkz. [`SECURITY.md`](SECURITY.md) |
+| **Güvenlik sorunları** | [Security sekmesi](https://github.com/Gathin23/cleanyourtv/security) üzerinden gizli olarak bildirin, bkz. [`SECURITY.md`](../../SECURITY.md) |
 
 ## Yasal
 
@@ -593,5 +593,5 @@ Bir kodlama asistanı aracılığıyla mı katkıda bulunuyorsunuz? [AGENTS.md](
 
 ## Lisans
 
-MIT, bkz. [`LICENSE`](LICENSE). Outfit yazı tipi SIL Open Font License kapsamındadır, bkz.
+MIT, bkz. [`LICENSE`](../../LICENSE). Outfit yazı tipi SIL Open Font License kapsamındadır, bkz.
 `launcher/FONT-LICENSE-OFL.txt`.

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Oʻqing: <a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · Oʻzbekcha · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
+  Oʻqing: <a href="../../README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · Oʻzbekcha · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/310225"><img src="docs/trending-badge.png" alt="Haftaning 1-oʻrindagi trend ombori, 19–25 oktabr 2026, trendshift.io boʻyicha" width="360"></a>
+  <a href="https://trendshift.io/repositories/310225"><img src="../trending-badge.png" alt="Haftaning 1-oʻrindagi trend ombori, 19–25 oktabr 2026, trendshift.io boʻyicha" width="360"></a>
 </p>
 
 # CleanYourTV: oʻzbekcha qoʻllanma
@@ -32,14 +32,14 @@ Bu sahifa asosiy imkoniyatlarni va ulardan qanday foydalanishni koʻrsatadi. Har
 firmware versiyasining oʻz dasturlar roʻyxati va cheklovlari bor, shuning uchun avval televizoringizga oid
 maʼlumotlarni tekshiring.
 
-Farq boʻlsa, [inglizcha README](README.md) asosiy hisoblanadi. Har bir modelga oid izohlar
-[qoʻllab-quvvatlanadigan televizorlar roʻyxatida](examples/README.md).
+Farq boʻlsa, [inglizcha README](../../README.md) asosiy hisoblanadi. Har bir modelga oid izohlar
+[qoʻllab-quvvatlanadigan televizorlar roʻyxatida](../../examples/README.md).
 
 > [!WARNING]
 > **Televizoringiz Samsung, LG, Roku yoki Android ishlatmaydigan boshqa brendmi?**
 > <br>CleanYourTV ularda ishlamaydi, lekin kuzatuvni faqat pult yordamida bosqichma-bosqich oʻchirishingiz mumkin: [cleanyour.tv/not-android](https://cleanyour.tv/not-android).
 
-![Standart Google TV bosh ekrani va CleanYourTV launcheri taqqoslamasi](docs/stock-vs-new-side.jpg)
+![Standart Google TV bosh ekrani va CleanYourTV launcheri taqqoslamasi](../stock-vs-new-side.jpg)
 
 ## Shu yerdan boshlang
 
@@ -95,7 +95,7 @@ Bularning hammasi ishlaydi: Claude Code ([0G Private Computer](https://pc.0g.ai/
 | Qayerda | Nima qilish kerak |
 |---|---|
 | **1. Televizorda** | Sozlamalar → Qurilma afzalliklari → Haqida → **Build** ustida yetti marta OK bosing → orqaga → Dasturchi sozlamalari → **USB debugging** yoqilgan. Tarmoq yoki ADB debugging tugmasini koʻrsangiz, uni ham yoqing. Televizorni yoqib turing. |
-| **2. Kompyuteringizda** | Omborni klonlang va shu papkani yordamchingizda oching (`git clone https://github.com/Gathin23/cleanyourtv`), soʻng [`PROMPT.md`](PROMPT.md) ni joylashtirib TV modelingizni yozing. |
+| **2. Kompyuteringizda** | Omborni klonlang va shu papkani yordamchingizda oching (`git clone https://github.com/Gathin23/cleanyourtv`), soʻng [`PROMPT.md`](../../PROMPT.md) ni joylashtirib TV modelingizni yozing. |
 | **3. Kuzatib boring** | Televizorda "USB debugging ga ruxsat berilsinmi?" soʻrovini qabul qiling, soʻng tekshiruv roʻyxatiga javob bering: qaysi ilovalarni ishlatasiz, dock oʻlchami va ilovalar tartibi, ovozli yordamchi, Chromecast va yangilanishlar qoladimi. |
 
 Klonlash muhim: yordamchi oʻz skriptlarini yozish oʻrniga bu omborning `tools/disable.sh` va
@@ -124,13 +124,13 @@ maʼlumot yuboradigan analitika yoʻq, hech soʻramagan ilovalaringiz yoʻq.
 
 | | |
 |---|---|
-| ![Yuqori javon fokusdagi ilova nomini uning rangidagi muhit porlashi ustida koʻrsatadi](docs/focus-2-up-netflix.png) | ![Kirishlar oynasi: ulangan narsalar bilan HDMI portlar, AV va Jonli TV](docs/inputs-menu.jpg) |
+| ![Yuqori javon fokusdagi ilova nomini uning rangidagi muhit porlashi ustida koʻrsatadi](../focus-2-up-netflix.png) | ![Kirishlar oynasi: ulangan narsalar bilan HDMI portlar, AV va Jonli TV](../inputs-menu.jpg) |
 | *Yuqori javon va muhit porlashi* | *Kirishlar: ulanish holati bilan HDMI, AV, Jonli TV* |
-| ![Katakcha ustida shisha taʼkid va ostida nomi bilan panjara](docs/focus-1-fancode.png) | ![Soat ekran himoyachisi: porlash ustida siljiydigan ingichka soat](docs/clock-screensaver.png) |
+| ![Katakcha ustida shisha taʼkid va ostida nomi bilan panjara](../focus-1-fancode.png) | ![Soat ekran himoyachisi: porlash ustida siljiydigan ingichka soat](../clock-screensaver.png) |
 | *Panjara, bitta shisha taʼkid, katakcha nomi* | *Soat ekran himoyachisi, iz qolmasin deb siljiydi* |
-| ![Aurora mavzusi: qayta yigʻmasdan yuborilgan fon rasmi va ranglangan tugmalar](themes/aurora/screenshot.jpg) | ![Mavzuning config.json faylidan oltita ustun va oltita ilovali dock](themes/six-columns/screenshot.jpg) |
+| ![Aurora mavzusi: qayta yigʻmasdan yuborilgan fon rasmi va ranglangan tugmalar](../../themes/aurora/screenshot.jpg) | ![Mavzuning config.json faylidan oltita ustun va oltita ilovali dock](../../themes/six-columns/screenshot.jpg) |
 | *`tools/theme.sh` bilan yuborilgan Aurora mavzusi* | *Oltita ustun va oltita ilovali dock, xuddi shu launcher* |
-| ![Katakchani koʻchirish: OK bosib turildi, Koʻchirish tanlandi, katakcha olindi va boshqalar xiralashdi](docs/tile-move.jpg) | ![Ilovalar kutubxonasi: oʻrnatilgan ilovalar, bir bosish bilan ilova Home ga qaytariladi](docs/app-library.jpg) |
+| ![Katakchani koʻchirish: OK bosib turildi, Koʻchirish tanlandi, katakcha olindi va boshqalar xiralashdi](../tile-move.jpg) | ![Ilovalar kutubxonasi: oʻrnatilgan ilovalar, bir bosish bilan ilova Home ga qaytariladi](../app-library.jpg) |
 | *Katakchada OK ni bosib turing, Koʻchirish: strelkalar uni koʻchiradi, Orqaga joyiga qoʻyadi* | *Ilovalar kutubxonasi: bir bosish olib tashlangan ilovani Home ga qaytaradi* |
 
 ## Qoʻllab-quvvatlanadigan televizorlar
@@ -142,16 +142,16 @@ maʼlumot yuboradigan analitika yoʻq, hech soʻramagan ilovalaringiz yoʻq.
 | **Android TV, Google TV** | Tozalash va launcher. |
 | **Fire TV** | Faqat tozalash qismi, chunki Fire OS Home ni uchinchi tomon launcherga bermaydi. 2015 Fire TV Box da (Fire OS 5) bu qism ham muvaffaqiyatsiz: har bir `pm` yoʻli rad etiladi. |
 | **Xitoy bozoriga moʻljallangan baʼzi TCL modellari** | Umuman hech qanday launcher oʻrnatishga ruxsat bermaydi; roʻyxatlarining sarlavhasida shu aytiladi. |
-| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Qoʻllab-quvvatlanmaydi (ADB yoʻq). Buning oʻrniga kuzatuvni oʻchiring: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Toʻrtta webOS portdari uchun [SHOWCASE.md](SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) ga, Tizen portini oʻylab koʻrayotgan boʻlsangiz 2021-yilgi Samsung televizor Wi-Fi orqali nima javob berishi uchun (ADB yoʻq, demak `pm disable-user` ham yoʻq) [docs/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) ga qarang. |
+| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Qoʻllab-quvvatlanmaydi (ADB yoʻq). Buning oʻrniga kuzatuvni oʻchiring: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Toʻrtta webOS portdari uchun [SHOWCASE.md](../../SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) ga, Tizen portini oʻylab koʻrayotgan boʻlsangiz 2021-yilgi Samsung televizor Wi-Fi orqali nima javob berishi uchun (ADB yoʻq, demak `pm disable-user` ham yoʻq) [docs/devices/samsung-tizen.md](../devices/samsung-tizen.md) ga qarang. |
 
-Hissa qoʻshuvchilardan kelgan sinovdan oʻtgan roʻyxatlar, har bir model uchun bitta papka sifatida [`examples/`](examples/)
+Hissa qoʻshuvchilardan kelgan sinovdan oʻtgan roʻyxatlar, har bir model uchun bitta papka sifatida [`examples/`](../../examples/)
 ichida.
 
 **Televizoringizni toping:** [cleanyour.tv/tvs](https://cleanyour.tv/tvs) da qidiring yoki
-[examples/README.md](examples/README.md) dagi toʻliq jadvalga qarang.
+[examples/README.md](../../examples/README.md) dagi toʻliq jadvalga qarang.
 
 Televizoringiz bu yerda yoʻqmi? Prompt ortiqcha dasturlarni oʻzi topadi. Keyin roʻyxatingizni qoʻshing; sizning
-modelingizga ega keyingi kishi bu qadamni oʻtkazib yubora olsin: [CONTRIBUTING.md](CONTRIBUTING.md).
+modelingizga ega keyingi kishi bu qadamni oʻtkazib yubora olsin: [CONTRIBUTING.md](../../CONTRIBUTING.md).
 
 ## Qoʻlda bajarish
 
@@ -168,7 +168,7 @@ bir marta standart `adb` bilan juftlashtiring. Soʻng portni ochish uchun `adb t
 odatda faqat televizor qayta yoqilgunga qadar saqlanadi — yoki yopiq qoldiring: `TV_ADB_BINARY` ni oʻsha
 `adb` ga va `TV_HOST` ni Wireless debugging ekrani koʻrsatadigan portga yoʻnaltiring; vositalar televizorga
 5555 da hech narsa tinglamay turib juftlashgan ulanish orqali yetadi
-([tools/native-adb.md](tools/native-adb.md)). [Nosozliklarni bartaraf etish](docs/TROUBLESHOOTING.md#connecting)
+([tools/native-adb.md](../../tools/native-adb.md)). [Nosozliklarni bartaraf etish](../TROUBLESHOOTING.md#connecting)
 ikkisini ham, juftlash qadamlari bilan, beradi.
 
 ```bash
@@ -186,24 +186,24 @@ tools/theme.sh themes/aurora                                 # push a theme; --r
 
 | Vosita | Nima qiladi |
 |---|---|
-| [`tools/tv.py`](tools/tv.py) | Sof Python ADB mijozi: shell, toʻplam, push, pull, qayta yoqish va ixtiyoriy ravishda avval pult tugmalarini bosib skrinshot. Standart `adb` ikkilik fayli bloklangan joylarda ishlaydi. Shifrlangan Wireless debugging uchun ixtiyoriy [juftlashgan Google ADB backend](tools/native-adb.md). |
-| [`tools/docker-build.sh`](tools/docker-build.sh) | Launcherni yoki qoʻshimchani Docker da (JDK 17, Android SDK 34) yigʻadi; shuning uchun bu kompyuterda Docker dan boshqa hech narsa kerak emas. Natijani `SKIP_BUILD=1` bilan oʻrnating. [Qoʻllanma](tools/docker-build.md). |
-| [`tools/b64push.py`](tools/b64push.py) | APK kabi katta fayllarni base64 boʻlaklari bilan yuklaydi va nazorat yigʻindisini tekshiradi. |
-| [`tools/relay.py`](tools/relay.py) | Sandbox tarmogʻingizga yetolmaydigan yordamchilar uchun mahalliy portni televizorning ADB portiga yoʻnaltiradi. Faqat shu kompyuterda tinglaydi. [Qoʻllanma](tools/relay.md). |
-| [`tools/disable.sh`](tools/disable.sh), [`restore.sh`](tools/restore.sh) | Tozalash roʻyxatini qoʻllaydi yoki bekor qiladi; bekor qilish oʻzgarishdan oldin yozib olingan holatdan. |
-| [`tools/recovery.py`](tools/recovery.py) | `disable.sh` oʻzini bekor qila olishi uchun kerakli yozuvni yozadi va tiklash toʻplamini chiqaradi. |
-| [`tools/check.py`](tools/check.py) | Firmware yangilanishi nima bekor qilganini koʻrish uchun televizorni qoʻllangan roʻyxat bilan solishtiradi; `--fix` eski holatiga qaytaradi. |
-| [`tools/adb-closed.py`](tools/adb-closed.py) | Debugging oʻchirilgandan keyin televizorning tarmoq ADB porti yopiqligini tekshiradi: televizor ulanishni rad etsa 0, port hali ochiq boʻlsa 1, hech narsa javob bermasa yoki tekshiruvning oʻzi ishlamasa 2 bilan chiqadi. `nc` kerak emas. |
-| [`tools/philips-api.py`](tools/philips-api.py) | Faqat Philips: Home Assistant ishlatadigan JointSpace boshqaruv API si tozalashdan oldin va keyin hali javob berishini tekshiradi (`tools/venv/bin/python -I tools/philips-api.py <tv ip>`). Avval HTTPS orqali 1926-port, soʻng 1925; faqat juftlashsiz javob berganlarini oʻqiydi. |
-| [`tools/privacy.py`](tools/privacy.py) | Televizorni ovoz, ACR va telemetriya nomzodlari uchun tekshiradi va har biri uchun dalilni chiqaradi; `--write` topilmalarni `disable.sh` va `restore.sh` allaqachon tushunadigan roʻyxatga aylantiradi. |
-| [`tools/theme.sh`](tools/theme.sh), [`theme_restart.py`](tools/theme_restart.py) | [`themes/`](themes/) dagi papkani launcherga yuboradi va Home ni qayta ishga tushiradi. |
-| [`tools/manage.py`](tools/manage.py) | Har bir qoʻshimcha, mavzu va kalitni skrinshoti bilan roʻyxatlaydi, televizorda nima borligini koʻrsatadi va yaratuvchisining oʻz skriptini ishga tushirib birini oʻrnatadi, yangilaydi yoki olib tashlaydi. |
-| [`tools/bench.py`](tools/bench.py) | HOME ga javob beradigan launcherni oʻlchaydi: tugma kechikishi, fokus qanchalik siljigani, sekin kadrlar, sovuq ishga tushish, Home ga qaytish va boʻsh turganda sarflagan CPU va PSS. Televizorda hech narsani oʻzgartirmaydi va tugma boʻyicha xom qiymatlarni JSON ga yozadi; qoʻshimcha oʻrnatish kerak emas. |
-| [`tools/trace.py`](tools/trace.py), [`trace_report.py`](tools/trace_report.py) | Launcherning Perfetto izlarini (Home ga qaytish, sovuq ishga tushish, D-pad) yozib oladi va vaqt qayerga ketishini, ishga tushirish boʻyicha va oldin/keyin solishtirib hisobot qiladi. Ixtiyoriy: [`requirements-perf.txt`](tools/requirements-perf.txt) kerak. [Qoʻllanma](tools/trace.md). |
-| [`tools/flamechart.py`](tools/flamechart.py) | Pull request uchun shu izlardan oldin/keyin alanga diagrammasini chizadi: umumiy vaqt shkalasida ip boʻyicha bitta yoʻlak; oʻzgarish nishonga olgan ish jami bilan magenta rangda. Iz vositalari kabi ixtiyoriy. [Qoʻllanma](tools/flamechart.md). |
-| [`tools/screendiff.py`](tools/screendiff.py) | Oldin va keyin skrinshotlarni pikselma-piksel solishtiradi; soatni yoki maskalagan narsangizni tashlab ketadi va juftni Wi-Fi nomingiz xiralashtirilgan holda yozadi. Iz vositalari kabi ixtiyoriy. [Qoʻllanma](tools/screendiff.md). |
-| [`tools/race_calendar.py`](tools/race_calendar.py) | Poyga dam olish kuni rejimi uchun bu mavsumning F1 taqvimini bepul Jolpica API sidan mavzuga yozadi. |
-| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Kichraytirilgan reliz (taxminan 609 KB) yigʻadi, oʻrnatadi, Home ni almashtiradi va Home unga oʻtmasa orqaga qaytaradi. |
+| [`tools/tv.py`](../../tools/tv.py) | Sof Python ADB mijozi: shell, toʻplam, push, pull, qayta yoqish va ixtiyoriy ravishda avval pult tugmalarini bosib skrinshot. Standart `adb` ikkilik fayli bloklangan joylarda ishlaydi. Shifrlangan Wireless debugging uchun ixtiyoriy [juftlashgan Google ADB backend](../../tools/native-adb.md). |
+| [`tools/docker-build.sh`](../../tools/docker-build.sh) | Launcherni yoki qoʻshimchani Docker da (JDK 17, Android SDK 34) yigʻadi; shuning uchun bu kompyuterda Docker dan boshqa hech narsa kerak emas. Natijani `SKIP_BUILD=1` bilan oʻrnating. [Qoʻllanma](../../tools/docker-build.md). |
+| [`tools/b64push.py`](../../tools/b64push.py) | APK kabi katta fayllarni base64 boʻlaklari bilan yuklaydi va nazorat yigʻindisini tekshiradi. |
+| [`tools/relay.py`](../../tools/relay.py) | Sandbox tarmogʻingizga yetolmaydigan yordamchilar uchun mahalliy portni televizorning ADB portiga yoʻnaltiradi. Faqat shu kompyuterda tinglaydi. [Qoʻllanma](../../tools/relay.md). |
+| [`tools/disable.sh`](../../tools/disable.sh), [`restore.sh`](../../tools/restore.sh) | Tozalash roʻyxatini qoʻllaydi yoki bekor qiladi; bekor qilish oʻzgarishdan oldin yozib olingan holatdan. |
+| [`tools/recovery.py`](../../tools/recovery.py) | `disable.sh` oʻzini bekor qila olishi uchun kerakli yozuvni yozadi va tiklash toʻplamini chiqaradi. |
+| [`tools/check.py`](../../tools/check.py) | Firmware yangilanishi nima bekor qilganini koʻrish uchun televizorni qoʻllangan roʻyxat bilan solishtiradi; `--fix` eski holatiga qaytaradi. |
+| [`tools/adb-closed.py`](../../tools/adb-closed.py) | Debugging oʻchirilgandan keyin televizorning tarmoq ADB porti yopiqligini tekshiradi: televizor ulanishni rad etsa 0, port hali ochiq boʻlsa 1, hech narsa javob bermasa yoki tekshiruvning oʻzi ishlamasa 2 bilan chiqadi. `nc` kerak emas. |
+| [`tools/philips-api.py`](../../tools/philips-api.py) | Faqat Philips: Home Assistant ishlatadigan JointSpace boshqaruv API si tozalashdan oldin va keyin hali javob berishini tekshiradi (`tools/venv/bin/python -I tools/philips-api.py <tv ip>`). Avval HTTPS orqali 1926-port, soʻng 1925; faqat juftlashsiz javob berganlarini oʻqiydi. |
+| [`tools/privacy.py`](../../tools/privacy.py) | Televizorni ovoz, ACR va telemetriya nomzodlari uchun tekshiradi va har biri uchun dalilni chiqaradi; `--write` topilmalarni `disable.sh` va `restore.sh` allaqachon tushunadigan roʻyxatga aylantiradi. |
+| [`tools/theme.sh`](../../tools/theme.sh), [`theme_restart.py`](../../tools/theme_restart.py) | [`themes/`](../../themes/) dagi papkani launcherga yuboradi va Home ni qayta ishga tushiradi. |
+| [`tools/manage.py`](../../tools/manage.py) | Har bir qoʻshimcha, mavzu va kalitni skrinshoti bilan roʻyxatlaydi, televizorda nima borligini koʻrsatadi va yaratuvchisining oʻz skriptini ishga tushirib birini oʻrnatadi, yangilaydi yoki olib tashlaydi. |
+| [`tools/bench.py`](../../tools/bench.py) | HOME ga javob beradigan launcherni oʻlchaydi: tugma kechikishi, fokus qanchalik siljigani, sekin kadrlar, sovuq ishga tushish, Home ga qaytish va boʻsh turganda sarflagan CPU va PSS. Televizorda hech narsani oʻzgartirmaydi va tugma boʻyicha xom qiymatlarni JSON ga yozadi; qoʻshimcha oʻrnatish kerak emas. |
+| [`tools/trace.py`](../../tools/trace.py), [`trace_report.py`](../../tools/trace_report.py) | Launcherning Perfetto izlarini (Home ga qaytish, sovuq ishga tushish, D-pad) yozib oladi va vaqt qayerga ketishini, ishga tushirish boʻyicha va oldin/keyin solishtirib hisobot qiladi. Ixtiyoriy: [`requirements-perf.txt`](../../tools/requirements-perf.txt) kerak. [Qoʻllanma](../../tools/trace.md). |
+| [`tools/flamechart.py`](../../tools/flamechart.py) | Pull request uchun shu izlardan oldin/keyin alanga diagrammasini chizadi: umumiy vaqt shkalasida ip boʻyicha bitta yoʻlak; oʻzgarish nishonga olgan ish jami bilan magenta rangda. Iz vositalari kabi ixtiyoriy. [Qoʻllanma](../../tools/flamechart.md). |
+| [`tools/screendiff.py`](../../tools/screendiff.py) | Oldin va keyin skrinshotlarni pikselma-piksel solishtiradi; soatni yoki maskalagan narsangizni tashlab ketadi va juftni Wi-Fi nomingiz xiralashtirilgan holda yozadi. Iz vositalari kabi ixtiyoriy. [Qoʻllanma](../../tools/screendiff.md). |
+| [`tools/race_calendar.py`](../../tools/race_calendar.py) | Poyga dam olish kuni rejimi uchun bu mavsumning F1 taqvimini bepul Jolpica API sidan mavzuga yozadi. |
+| [`launcher/build-and-install.sh`](../../launcher/build-and-install.sh) | Kichraytirilgan reliz (taxminan 609 KB) yigʻadi, oʻrnatadi, Home ni almashtiradi va Home unga oʻtmasa orqaga qaytaradi. |
 
 Skriptlar televizorni hech qachon Home ilovasiz qoldirmaydi: faqat taniydigan standart launcherni
 oʻchiradi va boshqa launcher HOME ga javob berguncha roʻyxatdagi Home ilovasini oʻtkazib yuboradi.
@@ -260,35 +260,35 @@ yozuv ham qoʻllanadi; `FORCE_HOME=1` (`$env:FORCE_HOME`) uni baribir oʻchiradi
 
 "Bu paketlardan qaysi biri tinglayapti?" savolining rostgoʻy, bir qatorlik javobi yoʻq: ruxsatlar skani
 hech narsa yozmaydigan va `RECORD_AUDIO` ruxsatiga ega ellikta tizim paketini koʻrsatadi; ACR mijozlari esa hech
-qanday ovoz ruxsatisiz ekranni koʻradi. [`tools/privacy.py`](tools/privacy.py) har bir ovoz, ACR va telemetriya
+qanday ovoz ruxsatisiz ekranni koʻradi. [`tools/privacy.py`](../../tools/privacy.py) har bir ovoz, ACR va telemetriya
 nomzodi uchun dalili bilan televizor aslida nima deganini hisobot qiladi:
 `TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py`; `--write` ularni oddiy tozalash
-roʻyxatiga aylantiradi. Tekshiruv qila olmaydigan narsa — niyatni isbotlash: sababini [docs/privacy.md](docs/privacy.md)
+roʻyxatiga aylantiradi. Tekshiruv qila olmaydigan narsa — niyatni isbotlash: sababini [docs/privacy.md](../privacy.md)
 tushuntiradi.
 
 ## Launcher
 
 Android TV uchun kichik mahalliy bosh ekran: **taxminan 609 KB**, oddiy Java, 1 GB RAM li televizorlar uchun
 qilingan. Xiralik yoʻq, video yoʻq, tarmoq ruxsati yoʻq, fon xizmatlari yoʻq. **Televizor** Android 8.0 (API 26)
-yoki undan yangiroq boʻlishi kerak; bu [`launcher/app/build.gradle`](launcher/app/build.gradle) dagi `minSdk`.
-Eskiroq qurilmada nima qolgani [Nosozliklarni bartaraf etish](docs/TROUBLESHOOTING.md) da.
+yoki undan yangiroq boʻlishi kerak; bu [`launcher/app/build.gradle`](../../launcher/app/build.gradle) dagi `minSdk`.
+Eskiroq qurilmada nima qolgani [Nosozliklarni bartaraf etish](../TROUBLESHOOTING.md) da.
 
 | Nima | Qanday ishlaydi |
 |---|---|
-| **Sozlash** | Dock tartibi, yashirin ilovalar, Jonli TV ilovasi, qatoriga 4 dan 7 gacha katakcha, kamaytirilgan harakat. Hammasi [`config.xml`](launcher/app/src/main/res/values/config.xml) da |
+| **Sozlash** | Dock tartibi, yashirin ilovalar, Jonli TV ilovasi, qatoriga 4 dan 7 gacha katakcha, kamaytirilgan harakat. Hammasi [`config.xml`](../../launcher/app/src/main/res/values/config.xml) da |
 | **Televizordagi sozlamalar** | Launcher sozlamalari uchun Sozlamalar ustida OK ni bosib turing. Ixtiyoriy `launcher_settings_button` oddiy bosish ularni toʻgʻridan-toʻgʻri ochishini taʼminlaydi; televizor sozlamalari sozlamalar sahifasida va oʻz ilova katakchasida qoladi. |
 | **36 til** | Televizor tiliga ergashadi; ivrit uchun toʻliq oynalashtirilgan, oʻngdan chapga joylashuv |
-| **Mavzular** | Wi-Fi orqali yuborilgan `config.json` bilan fon, fon rasmi va joylashuv, qayta yigʻish yoʻq. Ichki `default/` bilan birga 37 ta mavzu [`themes/`](themes/) da keladi |
-| **Ilovalar kutubxonasi** | Ixtiyoriy: oʻrnatilgan barcha ilovalarni koʻrib chiqing va Home yorliqlarini qoʻshing yoki olib tashlang. Qarang: [ilovalar kutubxonasi qoʻllanmasi](docs/app-library.md) |
+| **Mavzular** | Wi-Fi orqali yuborilgan `config.json` bilan fon, fon rasmi va joylashuv, qayta yigʻish yoʻq. Ichki `default/` bilan birga 37 ta mavzu [`themes/`](../../themes/) da keladi |
+| **Ilovalar kutubxonasi** | Ixtiyoriy: oʻrnatilgan barcha ilovalarni koʻrib chiqing va Home yorliqlarini qoʻshing yoki olib tashlang. Qarang: [ilovalar kutubxonasi qoʻllanmasi](../app-library.md) |
 | **Katakcha menyusi** | Standart boʻyicha yoqilgan (`tile_menu`): Koʻchirish va Ilova maʼlumoti uchun katakchada OK ni bosib turing; ilovalar kutubxonasi yoqilganda Home dan olib tashlash ham chiqadi. Oʻchiqda OK ni bosib turish Ilova maʼlumotini ochadi |
-| **Modul kartochkalari** | Har qanday TV ilovasi oʻz katakchasini taklif qilishi mumkin; har birini bir marta tasdiqlaysiz. Qarang: [`docs/modules.md`](docs/modules.md) |
-| **Qoʻshimchalar** | Modul kartochkasi sifatida ulanadigan ixtiyoriy ilovalar; [`addons/`](addons/) da saqlanadi va hech qachon launcherga yigʻilmaydi |
+| **Modul kartochkalari** | Har qanday TV ilovasi oʻz katakchasini taklif qilishi mumkin; har birini bir marta tasdiqlaysiz. Qarang: [`docs/modules.md`](../modules.md) |
+| **Qoʻshimchalar** | Modul kartochkasi sifatida ulanadigan ixtiyoriy ilovalar; [`addons/`](../../addons/) da saqlanadi va hech qachon launcherga yigʻilmaydi |
 | **Soat ekran himoyachisi** | Iz qolmasin deb porlash ustida siljiydigan soat |
 | **Pult tugmalari** | Standart launcher ketgandan keyin Kirish, YouTube va tishli tugmalar ishlashda davom etishini taʼminlaydi |
 
 Mavzular, kalitlar va qoʻshimchalar birga, skrinshotlar bilan: [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
-**Koʻproq:** [docs/launcher.md](docs/launcher.md) launcher sozlamalari sahifasini qatorma-qator, standart
+**Koʻproq:** [docs/launcher.md](../launcher.md) launcher sozlamalari sahifasini qatorma-qator, standart
 bosh ekranni oʻzgartirishni, tillarni, pult tugmalarini, Soat ekran himoyachisini, navigatsiyani va oʻzingiz
 yigʻishni tushuntiradi.
 
@@ -308,7 +308,7 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 | **Launcher oʻrnatilgan holda qoladi** | Olib tashlamoqchi boʻlsangiz televizorning Sozlamalar → Ilovalar boʻlimidan olib tashlang. |
 | **Kompyuter yoʻqmi?** | Televizorga yetib boʻlmasa, uning oʻz Sozlamalar → Ilovalar sahifasi ham paketlarni qayta yoqishi mumkin. |
 
-**Koʻproq:** [docs/restore.md](docs/restore.md) yozuv nimalarni saqlashini, standart launcher argumenti
+**Koʻproq:** [docs/restore.md](../restore.md) yozuv nimalarni saqlashini, standart launcher argumenti
 qachon muhimligini va yozuvsiz nima boʻlishini tushuntiradi.
 
 ## Firmware yangilanishidan keyin
@@ -322,20 +322,20 @@ roʻyxatingiz bilan solishtiring; `--fix` eski holatiga qaytaradi:
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/debloat.txt
 ```
 
-**Koʻproq:** [docs/firmware-updates.md](docs/firmware-updates.md) chiqish kodlarini, haftalik tekshiruvni,
+**Koʻproq:** [docs/firmware-updates.md](../firmware-updates.md) chiqish kodlarini, haftalik tekshiruvni,
 `--fix` nima oʻzgartirishini, standart launcherni Home sifatida saqlaydigan televizorlarni va yangilovchini
 oʻchiradigan roʻyxatlarni tushuntiradi.
 
 ## Nimadir notoʻgʻri ketganda
 
-Boshimizga kelgan hamma narsaning toʻliq roʻyxati [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) da. Eng
+Boshimizga kelgan hamma narsaning toʻliq roʻyxati [docs/TROUBLESHOOTING.md](../TROUBLESHOOTING.md) da. Eng
 muhim uchtasi:
 
-- 🍎 **macOS port ochiq boʻlsa-da "No route to host" deb xabar beradi**: Mahalliy tarmoq maxfiyligi terminal ilovasini mahalliy pasttarmoqdan ushlab turadi va ruxsat mijozga emas, shu ilovaga tegishli; shuning uchun standart `adb` va `tools/tv.py` bir xil tarzda muvaffaqiyatsiz boʻladi (macOS 26 da koʻrilgan). System Settings → Privacy & Security → Local Network ostida Terminal, iTerm2 yoki VS Code ga ruxsat bering, soʻng uni yopib qayta oching ([Nosozliklarni bartaraf etish](docs/TROUBLESHOOTING.md#connecting)).
+- 🍎 **macOS port ochiq boʻlsa-da "No route to host" deb xabar beradi**: Mahalliy tarmoq maxfiyligi terminal ilovasini mahalliy pasttarmoqdan ushlab turadi va ruxsat mijozga emas, shu ilovaga tegishli; shuning uchun standart `adb` va `tools/tv.py` bir xil tarzda muvaffaqiyatsiz boʻladi (macOS 26 da koʻrilgan). System Settings → Privacy & Security → Local Network ostida Terminal, iTerm2 yoki VS Code ga ruxsat bering, soʻng uni yopib qayta oching ([Nosozliklarni bartaraf etish](../TROUBLESHOOTING.md#connecting)).
 - ⚠️ **Standart launcherni faqat yangisi oʻrnatilib ishlagandan keyin oʻchiring**, aks holda Home zavod sinov ilovasiga tushadi. Oʻrnatish skripti bu tartibni siz uchun belgilaydi.
 - 🔁 **Google TV da sozlash sehrgari** (`com.google.android.tungsten.setupwraith`) standart launcher oʻchirilgandan keyin Home ni egallab tizimni qulash tsikliga solishi mumkin. Uni ham oʻchiring va tiklash qaytarishi uchun `debloat.txt` ga qoʻshing.
   - Lekin avval `dumpsys wifi | grep -o 'cname=[^ ]*'` ni tekshiring: Wi-Fi tarmogʻi sozlash paytida saqlangan boʻlsa setupwraith ga tegishli va uni oʻchirish tarmoqni oʻchiradi (avval Sozlamalardan qayta ulang; siz buni qilmaguncha `tools/disable.sh` setupwraith ni oʻtkazib yuboradi).
-  - Google ning oʻz Chromecast ida va Google TV Streamer da telefondan uzatishni ham buzadi, qarang: [Nosozliklarni bartaraf etish](docs/TROUBLESHOOTING.md).
+  - Google ning oʻz Chromecast ida va Google TV Streamer da telefondan uzatishni ham buzadi, qarang: [Nosozliklarni bartaraf etish](../TROUBLESHOOTING.md).
   - Allaqachon tiqilib qoldingizmi? `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'`.
 
 ## Koʻp soʻraladigan savollar
@@ -369,7 +369,7 @@ bilan kichik partiyalarda qoʻllanadi. Televizorning oʻz Sozlamalar → Ilovala
 paketlarni qayta yoqishi mumkin. Televizor shunga yetarli ochilmasa, tiklash menyusidan zavod sozlamalariga
 qaytarish odatda qaytish yoʻlidir.
 
-Koʻproq: [docs/faq.md](docs/faq.md#is-this-safe-can-it-brick-the-tv)
+Koʻproq: [docs/faq.md](../faq.md#is-this-safe-can-it-brick-the-tv)
 
 </details>
 
@@ -397,7 +397,7 @@ Launcher faqat oʻrnatilganlarni roʻyxatlaydi va ularni oʻn yildan beri barqar
 **Sozlamalar** (yuqori oʻngda) ustida OK ni bosib turing va **Ilovalarni qayta tartiblash** ni tanlang. OK
 ilovani oladi, strelkalar uni koʻchiradi, Orqaga joyiga qoʻyadi va yana Orqaga tugatadi. Katakchada OK ni
 bosib turish ham **Koʻchirish** (`tile_menu`, standart yoqilgan) ni taklif qiladi — shu ilovani darhol oladi.
-Koʻproq: [docs/launcher.md](docs/launcher.md#launcher-settings-and-the-default-home)
+Koʻproq: [docs/launcher.md](../launcher.md#launcher-settings-and-the-default-home)
 
 </details>
 
@@ -407,7 +407,7 @@ Koʻproq: [docs/launcher.md](docs/launcher.md#launcher-settings-and-the-default-
 Ha, bir xil Wi-Fi oʻrniga shaxsiy [Tailscale](https://tailscale.com) ulanishi orqali: yo ularning
 televizorida Tailscale oʻrnatilgan va siz bilan ulashilgan, yo ularning uyidagi kompyuter yoki Apple TV
 trafikni unga yoʻnaltiradi. Hech qachon ularning routerida ADB portini ochib emas. Qadamma-qadam
-[docs/REMOTE.md](docs/REMOTE.md) da.
+[docs/REMOTE.md](../REMOTE.md) da.
 
 </details>
 
@@ -424,7 +424,7 @@ qurilma shell oladi; shuning uchun ishingiz tugagach yoping:
    `python3 tools/adb-closed.py <tv ip>` port yopiqligini aytishi kerak.
 
 Launcher debugging siz ham ishlashda davom etadi. Wireless debugging ning oʻz portini tekshirish bilan birga
-koʻproq: [docs/faq.md](docs/faq.md#isnt-adb-access-a-security-hole)
+koʻproq: [docs/faq.md](../faq.md#isnt-adb-access-a-security-hole)
 
 </details>
 
@@ -436,7 +436,7 @@ kabi reklama bloklovchi resolver ga yoʻnaltiring; har bir ilovaning reklama va 
 hal qilinmaydigan boʻladi va bu qayta yoqishlardan keyin ham saqlanadi. Narxi: oʻsha resolver televizor
 qiladigan har bir DNS soʻrovini koʻradi va YouTube reklamalarini olib tashlamaydi.
 
-Ikki buyruq va qanday qaytish bilan birga koʻproq: [docs/faq.md](docs/faq.md#can-it-block-ads-inside-apps-too)
+Ikki buyruq va qanday qaytish bilan birga koʻproq: [docs/faq.md](../faq.md#can-it-block-ads-inside-apps-too)
 
 </details>
 
@@ -448,7 +448,7 @@ Doimo mavjud skanerlash, shuningdek standart launcher qoladigan joylarda Faqat i
 va diagnostikani tozalashdan oldin oʻzgartiring; baʼzi televizorlarda uning sahifasi tozalash bilan birga ketadi.
 
 Google TV, Android TV va Fire OS uchun yoʻllar bilan birga koʻproq:
-[docs/faq.md](docs/faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
+[docs/faq.md](../faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
 
 </details>
 
@@ -481,19 +481,19 @@ deb ataldi; eski havolalar ishlaydi.
 Ikki hafta oʻtib, 19–25 oktabr haftasida GitHub ning 1-oʻrindagi trend ombori boʻldi; 46 mingdan ortiq yulduz,
 5,7 ming fork, 14 kunda 1,4 million koʻrish va 260 ming klon. 18-dekabr holatiga 65 ming yulduz va 8,7 ming fork. Roʻyxatlar endi 568 TV modelini va 156 brendni
 qamrab oladi. Matbuotdagi aks: 622 maqola (59 mamlakatdan) va YouTube hamda Bilibili da 944 video, hammasi
-[docs/PRESS.md](docs/PRESS.md) da (raqamlar 2026-yil 26-dekabr holatiga).
+[docs/PRESS.md](../PRESS.md) da (raqamlar 2026-yil 26-dekabr holatiga).
 
 ## Hissa qoʻshish
 
 Eng foydali hissa — televizoringizning tozalash roʻyxati; shunday qilib shu modelga ega keyingi kishi uni
-qayta kashf qilishi shart emas. Format va soʻragan sinovlarimiz [CONTRIBUTING.md](CONTRIBUTING.md) da.
-Kodlash agenti orqali hissa qoʻshyapsizmi? [AGENTS.md](AGENTS.md) unga xuddi shu qoidalarni beradi.
+qayta kashf qilishi shart emas. Format va soʻragan sinovlarimiz [CONTRIBUTING.md](../../CONTRIBUTING.md) da.
+Kodlash agenti orqali hissa qoʻshyapsizmi? [AGENTS.md](../../AGENTS.md) unga xuddi shu qoidalarni beradi.
 
 | Qanday yordam | Nima anglatadi |
 |---|---|
 | **Televizoringizning tozalash roʻyxati** | Eng foydalisi: shu modelga ega keyingi kishi kashfiyotni oʻtkazib yuboradi. |
 | **Launcher va prompt** | Launcher yaxshilanishlari va promptning aniqroq ifodalanishi ham mamnuniyat bilan qabul qilinadi. |
-| **Ustiga biror narsa qildingizmi?** | Launcher, port, mavzu: [SHOWCASE.md](SHOWCASE.md) ga qoʻshing; u yerda bosh ekranlar, fork lar, qoʻshimchalar, vositalar va boshqa platformalar boʻyicha tartiblangan, TV brendi boʻyicha indekslangan 327 ta loyiha allaqachon yashaydi. |
+| **Ustiga biror narsa qildingizmi?** | Launcher, port, mavzu: [SHOWCASE.md](../../SHOWCASE.md) ga qoʻshing; u yerda bosh ekranlar, fork lar, qoʻshimchalar, vositalar va boshqa platformalar boʻyicha tartiblangan, TV brendi boʻyicha indekslangan 327 ta loyiha allaqachon yashaydi. |
 
 Ishlari bu omborda joylashgan odamlar:
 
@@ -512,7 +512,7 @@ Ishlari bu omborda joylashgan odamlar:
 |---|---|
 | **Televizoringiz haqidagi savollar** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
 | **Matbuot va soʻrovlar** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Xavfsizlik muammolari** | [Security yorligʻi](https://github.com/Gathin23/cleanyourtv/security) orqali maxfiy xabar qiling, qarang [`SECURITY.md`](SECURITY.md) |
+| **Xavfsizlik muammolari** | [Security yorligʻi](https://github.com/Gathin23/cleanyourtv/security) orqali maxfiy xabar qiling, qarang [`SECURITY.md`](../../SECURITY.md) |
 
 ## Huquqiy maʼlumot
 
@@ -530,5 +530,5 @@ Ishlari bu omborda joylashgan odamlar:
 
 ## Litsenziya
 
-MIT, qarang [`LICENSE`](LICENSE). Outfit shrifti SIL Open Font License ostida, qarang
+MIT, qarang [`LICENSE`](../../LICENSE). Outfit shrifti SIL Open Font License ostida, qarang
 `launcher/FONT-LICENSE-OFL.txt`.

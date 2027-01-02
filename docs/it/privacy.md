@@ -2,7 +2,7 @@
 
 # Il microfono, e cosa si può dire
 
-[Torna al README](../../README.it.md#il-microfono-e-cosa-si-può-dire)
+[Torna al README](../i18n/README.it.md#il-microfono-e-cosa-si-può-dire)
 
 «Quale di questi pacchetti ascolta?» non ha una risposta onesta in una riga, e una scansione dei permessi la
 complica:

@@ -41,6 +41,11 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def front_page(root, name):
+    """A front page by its file name: README.md at the root, its translations in docs/i18n/."""
+    return Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
 sys.path.insert(0, str(ROOT / "tools"))
 import gen_tables  # noqa: E402  (needs tools/ on the path)
 
@@ -75,7 +80,7 @@ ROW = re.compile(r"^\| \*\*(\d+) ([^*|\n]+?)\*\* \|", re.M)
 
 def front_pages(root=ROOT):
     """Every front page: README.md and the translations beside it."""
-    return sorted(p for p in root.glob("README*.md") if p.is_file())
+    return sorted((p for p in [*root.glob("README*.md"), *root.glob("docs/i18n/README*.md")] if p.is_file()), key=lambda p: p.name)
 
 
 # Ukrainian inflects the noun by the number: 1, 21, 31 мова; 2-4, 22-24, 32-34 мови; 5-20, 25-30 мов.
@@ -111,7 +116,7 @@ class LanguageCountTest(unittest.TestCase):
     def test_every_page_in_the_table_states_the_count_the_launcher_ships(self):
         shipped = languages()
         for name, word in sorted(LANG_ROW.items()):
-            page = ROOT / name
+            page = front_page(ROOT, name)
             with self.subTest(page=name):
                 self.assertTrue(page.is_file(), f"{name} is gone from the front pages")
                 text = page.read_text(encoding="utf-8")
@@ -137,7 +142,7 @@ class LanguageCountTest(unittest.TestCase):
         numbers for the same thing, one of them a language short.
         """
         for name, word in sorted(LANG_ROW.items()):
-            page = ROOT / name
+            page = front_page(ROOT, name)
             if not page.is_file():
                 continue  # the first test names the page that is gone
             stated = [number for number, label in rows(page.read_text(encoding="utf-8"))
@@ -191,7 +196,7 @@ class LanguageCountTest(unittest.TestCase):
         knew its word: the coverage test above only sees rows written in a word already in the table,
         so a generated page could sit outside the check and go unread by the suite.
         """
-        for name in sorted(gen_tables.TRANSLATIONS):
+        for name in sorted(Path(path).name for path in gen_tables.TRANSLATIONS):
             with self.subTest(page=name):
                 self.assertIn(
                     name, LANG_ROW,
@@ -278,8 +283,8 @@ class TheReader(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "README.md").write_text("| **1 languages** | x |", encoding="utf-8")
-            (root / "README.he.md").write_text("| **1 שפות** | x |", encoding="utf-8")
-            (root / "docs").mkdir()
+            (root / "docs" / "i18n").mkdir(parents=True)
+            (root / "docs" / "i18n" / "README.he.md").write_text("| **1 שפות** | x |", encoding="utf-8")
             (root / "docs" / "README.other.md").write_text("nothing", encoding="utf-8")
             self.assertEqual(["README.he.md", "README.md"],
                              [p.name for p in front_pages(root)])

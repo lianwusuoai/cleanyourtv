@@ -2,7 +2,7 @@
 
 # Dopo un aggiornamento del firmware
 
-[Torna al README](../../README.it.md#dopo-un-aggiornamento-del-firmware)
+[Torna al README](../i18n/README.it.md#dopo-un-aggiornamento-del-firmware)
 
 Un aggiornamento si installa sopra il sistema ripulito: i pacchetti dell'elenco tornano, la Home passa al launcher
 originale e compaiono nuove app preinstallate che nessun elenco cita. Nient'altro se ne accorge, quindi confronta la
@@ -12,9 +12,9 @@ TV con l'elenco che hai applicato.
 
 Il controllo e `--fix` raggiungono la TV con l'ADB di rete. Se hai chiuso l'ADB come descrive
 [L'accesso ADB non è un buco di sicurezza?](faq.md#laccesso-adb-non-è-un-buco-di-sicurezza), riaprilo prima: debug USB, e
-debug di rete / ADB se la TV lo ha, di nuovo attivi come al passo 1 dell'[Avvio rapido](../../README.it.md#avvio-rapido).
+debug di rete / ADB se la TV lo ha, di nuovo attivi come al passo 1 dell'[Avvio rapido](../i18n/README.it.md#avvio-rapido).
 Su una TV la cui porta 5555 si apre solo con il debug wireless, attiva anche quello e abbinala di nuovo con l'`adb`
-originale. Da lì vanno bene entrambe le strade: `adb tcpip 5555`, come in [Fai da te](../../README.it.md#fai-da-te), che di
+originale. Da lì vanno bene entrambe le strade: `adb tcpip 5555`, come in [Fai da te](../i18n/README.it.md#fai-da-te), che di
 solito dura solo fino al riavvio della TV, oppure tenere chiusa la 5555 e controllare tramite il canale abbinato, che
 descrive il paragrafo dopo il comando qui sotto.
 La chiusura ha revocato l'autorizzazione di questo computer, quindi la strada della 5555 chiede «Consentire il debug

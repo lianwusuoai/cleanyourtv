@@ -76,6 +76,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def front_page(root, name):
+    """A front page by its file name: README.md at the root, its translations in docs/i18n/."""
+    return Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
 THEMES = ROOT / "themes"
 FRONT = ROOT / "README.md"
 
@@ -145,7 +150,7 @@ COUNT_WORDS = {"one": 1, **NUMBER_WORDS}
 # The link is written with the folder in code spans on every page but README.he.md, which writes
 # "[themes](themes/)"; both are the themes link, so both are read. Matching the code-span form alone
 # made the Hebrew page's count invisible rather than wrong, which is the failure this file exists for.
-THEMES_LINK = re.compile(r"\[`?themes/?`?\]\(themes/?\)")
+THEMES_LINK = re.compile(r"\[`?themes/?`?\]\((?:\.\./\.\./)?themes/?\)")
 
 
 def word_alternation(words):
@@ -185,7 +190,7 @@ def theme_folders(root=THEMES):
 
 def front_pages(root=ROOT):
     """Every front page: README.md and the translations beside it."""
-    return sorted(p for p in root.glob("README*.md") if p.is_file())
+    return sorted((p for p in [*root.glob("README*.md"), *root.glob("docs/i18n/README*.md")] if p.is_file()), key=lambda p: p.name)
 
 
 def claims(text):
@@ -415,8 +420,9 @@ class CountTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "README.md").write_text("eleven ship in [`themes/`](themes/)", encoding="utf-8")
-            (root / "README.de.md").write_text("Zehn liegen in [`themes/`](themes/)", encoding="utf-8")
-            (root / "docs").mkdir()
+            (root / "docs" / "i18n").mkdir(parents=True)
+            (root / "docs" / "i18n" / "README.de.md").write_text("Zehn liegen in [`themes/`](../../themes/)",
+                                                                  encoding="utf-8")
             (root / "docs" / "README.other.md").write_text("nothing", encoding="utf-8")
             self.assertEqual(["README.de.md", "README.md"],
                              [p.name for p in front_pages(root)])

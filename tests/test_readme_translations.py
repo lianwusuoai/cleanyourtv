@@ -17,6 +17,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def front_page(root, name):
+    """A front page by its file name: README.md at the root, its translations in docs/i18n/."""
+    return Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
 FRONT = "README.md"
 TRANSLATION = re.compile(r"^README\.[A-Za-z][A-Za-z-]*\.md$")
 # `[text](target)` and `href="target"`, the two shapes the language rows use.
@@ -24,7 +29,7 @@ LINK = re.compile(r"\]\(([^)\s]+)\)|href=\"([^\"]+)\"")
 
 
 def translations():
-    return sorted(p.name for p in ROOT.iterdir() if p.is_file() and TRANSLATION.match(p.name))
+    return sorted(p.name for p in (ROOT / "docs" / "i18n").iterdir() if p.is_file() and TRANSLATION.match(p.name))
 
 
 def links(text):
@@ -37,6 +42,10 @@ def links(text):
                 target = target[len(prefix):]
         if target.startswith("./"):
             target = target[2:]
+        # README.md links docs/i18n/README.<lang>.md, and a translation links ../../README.md
+        for prefix in ("docs/i18n/", "../../"):
+            if target.startswith(prefix) and "/" not in target[len(prefix):]:
+                target = target[len(prefix):]
         if target and "/" not in target and not target.startswith(("http", "mailto", "data:")):
             found.add(target)
     return found
@@ -54,6 +63,11 @@ class ReadmeTranslationsTest(unittest.TestCase):
         self.assertGreaterEqual(len(translations()), 3, "no README.<language>.md files were found")
         self.assertIn("README.vi.md", translations())
 
+    def test_translations_live_in_docs_i18n(self):
+        # The root keeps README.md alone, so the file list on the repository page stays short.
+        stray = sorted(p.name for p in ROOT.iterdir() if p.is_file() and TRANSLATION.match(p.name))
+        self.assertEqual([], stray, "a translated README goes in docs/i18n/, next to the others")
+
     def test_the_front_page_links_every_translation(self):
         text = (ROOT / FRONT).read_text(encoding="utf-8")
         self.assertEqual([], missing(translations(), text),
@@ -63,7 +77,7 @@ class ReadmeTranslationsTest(unittest.TestCase):
         every = [FRONT] + translations()
         for name in translations():
             with self.subTest(page=name):
-                text = (ROOT / name).read_text(encoding="utf-8")
+                text = front_page(ROOT, name).read_text(encoding="utf-8")
                 needed = [other for other in every if other != name]
                 self.assertEqual([], missing(needed, text), f"{name} does not link {needed}")
 

@@ -101,8 +101,9 @@ alte Markenzeile
 def checkout(tmp, dutch: str | None = NL, german: str | None = DE):
     """The fake checkout test_gen_tables.py builds, with the translated READMEs beside its README.md."""
     root = tree(tmp, LISTS)
-    for page, text in (("README.nl.md", dutch), ("README.de.md", german)):
+    for page, text in (("docs/i18n/README.nl.md", dutch), ("docs/i18n/README.de.md", german)):
         if text is not None:
+            (root / page).parent.mkdir(parents=True, exist_ok=True)
             (root / page).write_text(text, encoding="utf-8")
     return root
 
@@ -143,7 +144,7 @@ class TranslatedCountsTest(unittest.TestCase):
     def test_the_translated_page_states_this_checkout_s_numbers_in_its_own_words(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
-            dutch = self.render(root)["README.nl.md"]
+            dutch = self.render(root)["docs/i18n/README.nl.md"]
             entries = gen_tables.load(root)
             self.assertEqual((3, 2, 3), (len(entries), len(gen_tables.brands(entries)),
                                          gen_tables.languages(root)))
@@ -157,7 +158,7 @@ class TranslatedCountsTest(unittest.TestCase):
         # them would be editing the translation, which is not what this script is for.
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
-            dutch = self.render(root)["README.nl.md"]
+            dutch = self.render(root)["docs/i18n/README.nl.md"]
         self.assertIn("launcher\nvan 523 KB", dutch)
         self.assertIn("Een gewone regel Nederlandse tekst die niet van deze generator is.", dutch)
         self.assertIn("| **Thema's** | Achtergrond en indeling uit een `config.json`. |", dutch)
@@ -165,7 +166,7 @@ class TranslatedCountsTest(unittest.TestCase):
     def test_only_the_two_count_lines_move_outside_the_generated_blocks(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
-            dutch = self.render(root)["README.nl.md"]
+            dutch = self.render(root)["docs/i18n/README.nl.md"]
         before, after = outside(NL), outside(dutch)
         self.assertEqual(len(before), len(after), "the block padding changed the page's shape")
         moved = [(a, b) for a, b in zip(before, after) if a != b]
@@ -184,7 +185,7 @@ class TranslatedCountsTest(unittest.TestCase):
     def test_a_README_nl_that_is_not_there_is_not_written(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp, dutch=None)
-            self.assertNotIn("README.nl.md", self.render(root))
+            self.assertNotIn("docs/i18n/README.nl.md", self.render(root))
 
     def test_each_translated_page_states_the_numbers_in_its_own_words(self):
         # Two pages in the mapping, two sets of words: the Dutch one must not take the German words or the
@@ -192,17 +193,17 @@ class TranslatedCountsTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
             rendered = self.render(root)
-        self.assertIn("3 tv-modellen · 2 merken · 3 talen · ", rendered["README.nl.md"])
-        self.assertIn("| **3 talen** |", rendered["README.nl.md"])
-        self.assertIn("3 TV-Modelle · 2 Marken · 3 Sprachen · ", rendered["README.de.md"])
-        self.assertIn("| **3 Sprachen** |", rendered["README.de.md"])
-        self.assertNotIn("Marken", rendered["README.nl.md"])
-        self.assertNotIn("merken", rendered["README.de.md"])
+        self.assertIn("3 tv-modellen · 2 merken · 3 talen · ", rendered["docs/i18n/README.nl.md"])
+        self.assertIn("| **3 talen** |", rendered["docs/i18n/README.nl.md"])
+        self.assertIn("3 TV-Modelle · 2 Marken · 3 Sprachen · ", rendered["docs/i18n/README.de.md"])
+        self.assertIn("| **3 Sprachen** |", rendered["docs/i18n/README.de.md"])
+        self.assertNotIn("Marken", rendered["docs/i18n/README.nl.md"])
+        self.assertNotIn("merken", rendered["docs/i18n/README.de.md"])
 
     def test_the_german_page_keeps_what_the_generator_does_not_own(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
-            german = self.render(root)["README.de.md"]
+            german = self.render(root)["docs/i18n/README.de.md"]
         self.assertIn("Launcher\nmit 523 KB", german)
         self.assertIn("Eine gewöhnliche deutsche Zeile, die nicht von diesem Generator stammt.", german)
         self.assertIn("| **Themes** | Hintergrund und Aufteilung aus einer `config.json`. |", german)
@@ -211,14 +212,14 @@ class TranslatedCountsTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp, german=None)
             rendered = self.render(root)
-        self.assertNotIn("README.de.md", rendered)
-        self.assertIn("README.nl.md", rendered)
+        self.assertNotIn("docs/i18n/README.de.md", rendered)
+        self.assertIn("docs/i18n/README.nl.md", rendered)
 
     def test_both_translated_pages_get_the_brand_block_beside_their_counts(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
             rendered = self.render(root)
-        for page in ("README.nl.md", "README.de.md"):
+        for page in ("docs/i18n/README.nl.md", "docs/i18n/README.de.md"):
             with self.subTest(page=page):
                 block = section(rendered[page], "tv-brands")
                 self.assertIn("[Acme](https://cleanyour.tv/tvs?q=Acme) · 2", " ".join(block))
@@ -228,7 +229,7 @@ class TranslatedCountsTest(unittest.TestCase):
         # The point of moving the numbers: the grid under them is generated from every tv.json.
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
-            dutch = self.render(root)["README.nl.md"]
+            dutch = self.render(root)["docs/i18n/README.nl.md"]
         block = section(dutch, "tv-brands")
         self.assertIn("[Acme](https://cleanyour.tv/tvs?q=Acme) · 2", " ".join(block))
         self.assertIn("| Acme A | Android TV 11 |", dutch)
@@ -238,7 +239,7 @@ class PluralFormsTest(unittest.TestCase):
     """README.uk.md said "387 модель телевізорів · 103 брендів": Ukrainian changes the noun with the number,
     so its words are (one, few, many) and the form follows the count."""
 
-    UK = gen_tables.TRANSLATIONS["README.uk.md"]
+    UK = gen_tables.TRANSLATIONS["docs/i18n/README.uk.md"]
 
     def test_the_form_follows_the_number(self):
         models, brand, language = self.UK
@@ -291,15 +292,16 @@ class ThisRepositoryTest(unittest.TestCase):
         """
         with tempfile.TemporaryDirectory() as tmp:
             root = checkout(tmp)
-            self.assertIn("README.nl.md", gen_tables.stale(root))
+            self.assertIn("docs/i18n/README.nl.md", gen_tables.stale(root))
             out = io.StringIO()
             with redirect_stdout(out):
                 status = gen_tables.main(["--check", "--root", str(root)])
             self.assertEqual(1, status, "a lagging translated page is not an error for --check")
-            self.assertIn("README.nl.md", out.getvalue(), "the report does not name the translated page")
+            self.assertIn("docs/i18n/README.nl.md", out.getvalue(), "the report does not name the translated page")
             for path, text in gen_tables.render(root).items():
+                (root / path).parent.mkdir(parents=True, exist_ok=True)
                 (root / path).write_text(text, encoding="utf-8")
-            self.assertNotIn("README.nl.md", gen_tables.stale(root))
+            self.assertNotIn("docs/i18n/README.nl.md", gen_tables.stale(root))
             with redirect_stdout(io.StringIO()):
                 self.assertEqual(0, gen_tables.main(["--check", "--root", str(root)]))
 
@@ -308,10 +310,10 @@ class ThisRepositoryTest(unittest.TestCase):
         # script writes: README.de.md copied it by hand and was left out, and its grid said "Xiaomi · 32"
         # and "+49 more brands" over 97 brands. A translation that copies the block next is held here.
         pages, marker = [], "<!-- tv-brands:start"
-        for path in sorted(ROOT.glob("README*.md")):
+        for path in sorted([*ROOT.glob("README*.md"), *ROOT.glob("docs/i18n/README*.md")], key=lambda p: p.name):
             if marker in path.read_text(encoding="utf-8"):
-                pages.append(path.name)
-        self.assertLessEqual({"README.md", "README.nl.md", "README.de.md"}, set(pages),
+                pages.append(path.relative_to(ROOT).as_posix())
+        self.assertLessEqual({"README.md", "docs/i18n/README.nl.md", "docs/i18n/README.de.md"}, set(pages),
                              f"the brand block's marker was not found where this test expects it: {pages}")
         written = set(gen_tables.OWNED) | set(gen_tables.TRANSLATIONS)
         for page in pages:

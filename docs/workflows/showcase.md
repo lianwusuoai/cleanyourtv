@@ -21,9 +21,9 @@
    features, Made for one TV or brand, Ports to older Android), at the end of that group's table.
 2. Bump the count by one everywhere it is stated: `SHOWCASE.md` opens with an `N projects so far.` line,
    and the "Built something on top?" row carries the same number on the front page and its nine
-   translations - `README.md` ("... projects already live") and `README.pt-BR.md` ("que já reúne ... projetos")
-   spell it in words, while `README.de.md`, `README.nl.md`, `README.uk.md`, `README.uz.md`, `README.fr.md`,
-   `README.es.md`, `README.el.md` and `README.hu.md` write it in digits, the shape a German or Hungarian
+   translations - `README.md` ("... projects already live") and `docs/i18n/README.pt-BR.md` ("que já reúne ... projetos")
+   spell it in words, while `docs/i18n/README.de.md`, `docs/i18n/README.nl.md`, `docs/i18n/README.uk.md`, `docs/i18n/README.uz.md`, `docs/i18n/README.fr.md`,
+   `docs/i18n/README.es.md`, `docs/i18n/README.el.md` and `docs/i18n/README.hu.md` write it in digits, the shape a German or Hungarian
    compound or an Uzbek classified numeral cannot be read out of. `tests/test_showcase_project_count.py`
    counts the rows and reads every page in its
    `COUNT_PAGES` table with the parser or the digits reader that page needs, and refuses a row that leaves

@@ -223,7 +223,7 @@ class RepositoryLinksTest(unittest.TestCase):
         # README.nl.md is the page this rule was written for: its headings are Dutch and its links
         # are the English page's, so the ids it states by hand are the only thing that makes them
         # land. A section added there without its <a id> reads as a link that does nothing.
-        page = ROOT / "README.nl.md"
+        page = ROOT / "docs" / "i18n" / "README.nl.md"
         text = FENCE.sub("", page.read_text(encoding="utf-8"))
         used = {unquote(target.partition("#")[2]).strip().lower()
                 for target in targets(text)

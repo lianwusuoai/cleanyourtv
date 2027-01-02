@@ -14,11 +14,11 @@
    the two rows are the same article.
 2. Update the counts in every place `tests/test_press_counts.py` checks: the `docs/PRESS.md` intro line, its
    index line, the card's alt text in every `README*.md` that shows `docs/card.jpg` - today `README.md` ("and N
-   more: N articles from N countries"), the Dutch `README.nl.md` ("nog N media: N artikelen uit N landen") and
-   the German `README.de.md` ("und N weitere: N Artikel aus N Ländern"), the Ukrainian
-   `README.uk.md` ("та ще N видань: N статей із N країн"), the Turkish `README.tr.md`
+   more: N articles from N countries"), the Dutch `docs/i18n/README.nl.md` ("nog N media: N artikelen uit N landen") and
+   the German `docs/i18n/README.de.md` ("und N weitere: N Artikel aus N Ländern"), the Ukrainian
+   `docs/i18n/README.uk.md` ("та ще N видань: N статей із N країн"), the Turkish `docs/i18n/README.tr.md`
    ("ve N yayın daha: N ülkeden N makale", the country count before the article total) and the Hungarian
-   `README.hu.md` ("és további N helyen: N cikk N országból") - and `MORE` in
+   `docs/i18n/README.hu.md` ("és további N helyen: N cikk N országból") - and `MORE` in
    `tools/readme_featured.py`. Every page shows the same picture, so a translation that copies it states the
    same numbers in its own words: the pages named here are the ones that carry it today, not the rule.
    The end of each page's story section repeats the three numbers once more, in prose ("The coverage:
@@ -39,8 +39,8 @@
    `tests/test_press_as_of_date.py` reads that parenthetical in each page's own words, off every page whose
    story paragraph carries the link, so a translation that copies the sentence is read the day it lands; a
    page that writes none is not judged. That paragraph is also read on the front pages that have it without
-   the card: `README.pt-BR.md`, the Hebrew `README.he.md`, the Uzbek `README.uz.md`, the French
-   `README.fr.md`, the Spanish `README.es.md` and the Greek `README.el.md` show no `docs/card.jpg`, so their
+   the card: `docs/i18n/README.pt-BR.md`, the Hebrew `docs/i18n/README.he.md`, the Uzbek `docs/i18n/README.uz.md`, the French
+   `docs/i18n/README.fr.md`, the Spanish `docs/i18n/README.es.md` and the Greek `docs/i18n/README.el.md` show no `docs/card.jpg`, so their
    numbers are held to `README.md`'s alt text and to `docs/PRESS.md` on their own, and their coverage clause
    has to open with a colon like the others ("A repercussão: 412 artigos ...", "סיקור בתקשורת: 412 כתבות ...",
    "Matbuotdagi aks: 412 maqola ...", "La couverture médiatique : 534 articles ..."), since that colon is

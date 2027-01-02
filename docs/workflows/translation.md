@@ -48,11 +48,11 @@
    and attach a screenshot. Right-to-left languages mirror the layout like Hebrew; `tests/test_hebrew_resources.py`
    checks that `layout-iw` keeps every view.
 9. The language count moves with the folder. Six front pages state it in the card's alt text and in the
-   `| **N languages** |` row - `README.md`, `README.nl.md`, `README.de.md`, `README.uk.md`,
-   `README.tr.md` and `README.hu.md` - and `tools/readme_stats.py`'s `STATS` carries it for the
+   `| **N languages** |` row - `README.md`, `docs/i18n/README.nl.md`, `docs/i18n/README.de.md`, `docs/i18n/README.uk.md`,
+   `docs/i18n/README.tr.md` and `docs/i18n/README.hu.md` - and `tools/readme_stats.py`'s `STATS` carries it for the
    pictures, so a language added without them leaves those pages and the card claiming the old number.
-   Six more state it in that row alone, in digits: `README.he.md`, `README.pt-BR.md`, `README.uz.md`,
-   `README.fr.md`, `README.es.md` and `README.el.md`. None of the six carries the
+   Six more state it in that row alone, in digits: `docs/i18n/README.he.md`, `docs/i18n/README.pt-BR.md`, `docs/i18n/README.uz.md`,
+   `docs/i18n/README.fr.md`, `docs/i18n/README.es.md` and `docs/i18n/README.el.md`. None of the six carries the
    generated brand block or the card, so `tools/gen_tables.py` does not write them at all, and nothing else
    read them: a language added without moving those rows left the Hebrew and Portuguese front pages
    offering one fewer language than the launcher ships, with the suite green, and the Uzbek page - whose row

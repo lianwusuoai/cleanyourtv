@@ -2,7 +2,7 @@
 
 # Domande frequenti: le risposte lunghe
 
-[Torna al README](../../README.it.md#domande-frequenti)
+[Torna al README](../i18n/README.it.md#domande-frequenti)
 
 Il README tiene una risposta breve a ogni domanda. Queste sono quelle che hanno bisogno di più spazio.
 

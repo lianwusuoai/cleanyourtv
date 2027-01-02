@@ -62,6 +62,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def front_page(root, name):
+    """A front page by its file name: README.md at the root, its translations in docs/i18n/."""
+    return Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
 PRESS = ROOT / "docs" / "PRESS.md"
 
 # The link every front page uses to point at the press list, in the story paragraph.
@@ -184,7 +189,7 @@ def clause_date(clause):
 def dated_pages(root=ROOT):
     """[(name, date)] for every front page whose story dates the numbers, in name order."""
     out = []
-    for path in sorted(Path(root).glob("README*.md")):
+    for path in sorted([*Path(root).glob("README*.md"), *Path(root).glob("docs/i18n/README*.md")], key=lambda p: p.name):
         date = clause_date(date_clause(path.read_text(encoding="utf-8")))
         if date is not None:
             out.append((path.name, date))
@@ -274,7 +279,7 @@ class ReaderTest(unittest.TestCase):
             "README.hu.md": (2026, 12, 26),
         }
         for name, date in expected.items():
-            text = (ROOT / name).read_text(encoding="utf-8")
+            text = front_page(ROOT, name).read_text(encoding="utf-8")
             self.assertEqual(date, clause_date(date_clause(text)), f"{name}'s dated clause")
 
     def test_a_clause_in_each_language_reads_the_same_way(self):

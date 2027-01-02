@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="docs/banner.png" alt="CleanYourTV: trả lại cho TV một màn hình chính gọn gàng" width="800"></a>
+  <a href="https://cleanyour.tv"><img src="../banner.png" alt="CleanYourTV: trả lại cho TV một màn hình chính gọn gàng" width="800"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · Tiếng Việt · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
+  <a href="../../README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · Tiếng Việt · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
 </p>
 
 <p align="center">
   <a href="https://cleanyour.tv">Trang dự án</a> ·
-  <a href="PROMPT.md">Câu lệnh cho trợ lý</a> ·
-  <a href="examples/README.md">Danh sách TV</a> ·
-  <a href="SHOWCASE.md">Dự án cộng đồng</a>
+  <a href="../../PROMPT.md">Câu lệnh cho trợ lý</a> ·
+  <a href="../../examples/README.md">Danh sách TV</a> ·
+  <a href="../../SHOWCASE.md">Dự án cộng đồng</a>
 </p>
 
 # CleanYourTV: hướng dẫn tiếng Việt
@@ -21,27 +21,27 @@ root, không cần cài lại firmware, không cần cáp USB. Các ứng dụng
 script để khôi phục.
 
 Tài liệu này giới thiệu các tính năng chung và cách dùng. Mỗi dòng TV, mỗi khu vực và mỗi bản firmware có danh sách
-ứng dụng và giới hạn riêng, nên hãy đối chiếu với TV của bạn trước. Khi có thay đổi, [README tiếng Anh](README.md)
-là bản chuẩn; ghi chú cho từng dòng TV nằm trong [danh sách TV](examples/README.md).
+ứng dụng và giới hạn riêng, nên hãy đối chiếu với TV của bạn trước. Khi có thay đổi, [README tiếng Anh](../../README.md)
+là bản chuẩn; ghi chú cho từng dòng TV nằm trong [danh sách TV](../../examples/README.md).
 
 **TV Samsung, LG, Roku hoặc TV không chạy Android khác?** CleanYourTV không chạy được trên đó, nhưng bạn vẫn có thể
 tắt tính năng theo dõi, từng bước bằng điều khiển: [cleanyour.tv/not-android](https://cleanyour.tv/not-android)
 
-![Màn hình Google TV gốc so với launcher CleanYourTV](docs/stock-vs-new-side.jpg)
+![Màn hình Google TV gốc so với launcher CleanYourTV](../stock-vs-new-side.jpg)
 
 ## Cách hoạt động
 
 Bật USB debugging (gỡ lỗi USB) trong tuỳ chọn nhà phát triển của TV, cho phép máy tính kết nối ADB qua mạng một lần,
 rồi làm ba bước:
 
-1. **Sao lưu** danh sách ứng dụng đã cài và các cài đặt liên quan. Nếu dùng [câu lệnh cho trợ lý](PROMPT.md), trợ lý
+1. **Sao lưu** danh sách ứng dụng đã cài và các cài đặt liên quan. Nếu dùng [câu lệnh cho trợ lý](../../PROMPT.md), trợ lý
    sẽ lưu một bản sao lưu đầy đủ trước; nếu tự chạy `tools/disable.sh`, công cụ chỉ ghi lại những gì cần để khôi phục
    đúng danh sách đó.
 2. **Tắt** các dịch vụ thu thập dữ liệu, quảng cáo, hàng gợi ý nội dung và ứng dụng cài sẵn bạn không dùng, bằng
    `pm disable-user`.
 3. **Cài launcher gọn gàng** và đặt nó làm màn hình chính (HOME) mặc định.
 
-Mỗi hãng cần giữ lại những thành phần hệ thống khác nhau. [Câu lệnh cho trợ lý](PROMPT.md) sẽ hướng dẫn trợ lý lập
+Mỗi hãng cần giữ lại những thành phần hệ thống khác nhau. [Câu lệnh cho trợ lý](../../PROMPT.md) sẽ hướng dẫn trợ lý lập
 trình kiểm tra TV thật trước, rồi hỏi bạn đang dùng những ứng dụng và tính năng nào.
 
 ## Bắt đầu nhanh
@@ -53,7 +53,7 @@ Bạn cần một máy tính nối cùng mạng với TV và một trợ lý l�
 | Bước | Làm gì |
 |---|---|
 | 1. Trên TV | Vào **Cài đặt → Hệ thống (hoặc Tuỳ chọn thiết bị) → Giới thiệu**, bấm OK bảy lần vào mục **Bản dựng / Build**, quay lại mở **Tuỳ chọn nhà phát triển** và bật **USB debugging**. Nếu có thêm công tắc gỡ lỗi mạng / ADB thì bật luôn. Tên menu khác nhau tuỳ máy. |
-| 2. Trên máy tính | Sao chép kho lưu trữ và mở thư mục đó trong trợ lý (`git clone https://github.com/Gathin23/cleanyourtv`), rồi dán nội dung [`PROMPT.md`](PROMPT.md) cho trợ lý và điền model TV của bạn. |
+| 2. Trên máy tính | Sao chép kho lưu trữ và mở thư mục đó trong trợ lý (`git clone https://github.com/Gathin23/cleanyourtv`), rồi dán nội dung [`PROMPT.md`](../../PROMPT.md) cho trợ lý và điền model TV của bạn. |
 | 3. Trả lời trợ lý | Bấm **Allow** khi TV hỏi cho phép gỡ lỗi, rồi cho trợ lý biết bạn hay dùng ứng dụng nào, muốn để app nào trên thanh dock, có giữ trợ lý giọng nói, Chromecast và cập nhật hệ thống hay không. |
 | 4. Kiểm tra | Làm theo hướng dẫn để sao lưu, dọn dẹp và cài đặt, rồi thử mở ứng dụng, nút remote, chuyển nguồn HDMI và cách khôi phục. |
 
@@ -74,7 +74,7 @@ Vì sao cần sao chép kho lưu trữ: trợ lý dùng luôn `tools/disable.sh`
 - **Theme**: đổi màu, hình nền, thanh dock và số cột bằng file cấu hình, không cần build lại.
 - **Thẻ module**: ứng dụng khác có thể thêm thẻ lên màn hình chính, chỉ hiện khi bạn đồng ý.
 
-![Ứng dụng đang chọn và ánh màu nền](docs/focus-2-up-netflix.png)
+![Ứng dụng đang chọn và ánh màu nền](../focus-2-up-netflix.png)
 
 ### Chỉnh cài đặt ngay trên TV
 
@@ -109,31 +109,31 @@ thể vẫn cần chuột hoặc màn hình cảm ứng.
 - Bớt khỏi màn hình chính không gỡ ứng dụng. Lựa chọn được giữ qua khởi động lại, cập nhật ứng dụng, và khi đẩy hoặc
   reset theme.
 
-Xem thêm [hướng dẫn thư viện ứng dụng](docs/app-library.md).
+Xem thêm [hướng dẫn thư viện ứng dụng](../app-library.md).
 
 ## TV nào dùng được
 
 Danh sách dọn dẹp dành cho **Android TV / Google TV**; launcher hiện cần **Android 8.0 (API 26) trở lên**. Cộng đồng đã
 đóng góp cấu hình cho nhiều dòng TV và TV box; một số máy chạy Android thấp hơn mức tối thiểu của launcher, nên có danh
 sách dọn dẹp chưa chắc đã cài được launcher. Hãy đối chiếu model, khu vực và firmware trong
-[danh sách TV](examples/README.md), đọc ghi chú trong thư mục tương ứng rồi mới dùng danh sách tắt ứng dụng.
+[danh sách TV](../../examples/README.md), đọc ghi chú trong thư mục tương ứng rồi mới dùng danh sách tắt ứng dụng.
 
 - Samsung Tizen và LG webOS không chạy được launcher Android của dự án;
-  [docs/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) ghi lại những gì một TV Tizen đời 2021 mở ra trong
+  [docs/devices/samsung-tizen.md](../devices/samsung-tizen.md) ghi lại những gì một TV Tizen đời 2021 mở ra trong
   mạng nội bộ (không có ADB, nên không tắt được ứng dụng). Các bản chuyển sang nền tảng khác của cộng đồng nằm trong
-  [Dự án cộng đồng](SHOWCASE.md). Để tắt tính năng theo dõi trên Samsung, LG, Roku và các TV không chạy Android khác:
+  [Dự án cộng đồng](../../SHOWCASE.md). Để tắt tính năng theo dõi trên Samsung, LG, Roku và các TV không chạy Android khác:
   [cleanyour.tv/not-android](https://cleanyour.tv/not-android).
-- Fire TV có các ghi chú dọn dẹp để tự làm theo; [câu lệnh cho trợ lý](PROMPT.md) không dùng cho Fire TV, và Fire OS
+- Fire TV có các ghi chú dọn dẹp để tự làm theo; [câu lệnh cho trợ lý](../../PROMPT.md) không dùng cho Fire TV, và Fire OS
   không cho thay màn hình chính mặc định.
 - Một số TV bán tại Trung Quốc đại lục từ chối cài APK ngoài hoặc launcher bên thứ ba. Đừng đoán khả năng tương thích
   chỉ dựa vào hãng.
 - Chưa có danh sách cho TV của bạn thì để trợ lý kiểm tra TV thật, rồi gửi lại cấu hình đã kiểm chứng theo
-  [hướng dẫn đóng góp](CONTRIBUTING.md).
+  [hướng dẫn đóng góp](../../CONTRIBUTING.md).
 
 ### Lưu ý cho TV bán tại Việt Nam
 
-- [TCL 55P8LS](examples/tcl-55p8ls/debloat.txt) đã có danh sách đầy đủ, cùng nền tảng G10 với
-  [`tcl-g10-google-tv`](examples/tcl-g10-google-tv/debloat.txt).
+- [TCL 55P8LS](../../examples/tcl-55p8ls/debloat.txt) đã có danh sách đầy đủ, cùng nền tảng G10 với
+  [`tcl-g10-google-tv`](../../examples/tcl-g10-google-tv/debloat.txt).
 - Trên nhiều máy Google TV, mạng Wi-Fi lưu lúc cài đặt ban đầu thuộc về trình cài đặt `setupwraith`. Hãy **quên mạng
   Wi-Fi rồi kết nối lại** trong Cài đặt trước khi tắt nó, nếu không TV sẽ mất mạng (xem
   [Xử lý sự cố](#xử-lý-sự-cố)).
@@ -145,7 +145,7 @@ sách dọn dẹp chưa chắc đã cài được launcher. Hãy đối chiếu 
 Các lệnh dưới đây chạy từ thư mục gốc của repo. `192.168.1.50` là địa chỉ ví dụ, hãy thay bằng IP của TV (xem trong
 **Cài đặt → Mạng và Internet**, bấm vào mạng đang kết nối). `tools/tv.py` mặc định kết nối ADB qua TCP cổng 5555; nếu
 TV chỉ có **Gỡ lỗi không dây** cần ghép đôi bằng mã, hãy ghép đôi và mở cổng 5555 theo
-[các bước kết nối trong câu lệnh cho trợ lý](PROMPT.md) trước.
+[các bước kết nối trong câu lệnh cho trợ lý](../../PROMPT.md) trước.
 
 ### 1. Chuẩn bị công cụ kết nối
 
@@ -218,24 +218,24 @@ powershell -ExecutionPolicy Bypass -File launcher\build-and-install.ps1 -TvHost 
 Script PowerShell dùng `-StockLauncher <tên gói>` để chỉ định launcher gốc, hoặc `-StockLauncher none` để giữ nó bật.
 Script PowerShell hiện đặt màn hình chính mới trước rồi mới kiểm tra launcher mới có chạy không, ngược thứ tự với script
 Shell ở trên; hãy chắc chắn vẫn kết nối ADB được để khôi phục trước khi chạy. Dọn dẹp và khôi phục dùng
-[`tools/disable.ps1`](tools/disable.ps1) và [`tools/restore.ps1`](tools/restore.ps1).
+[`tools/disable.ps1`](../../tools/disable.ps1) và [`tools/restore.ps1`](../../tools/restore.ps1).
 
 ### Danh sách công cụ
 
 | Công cụ | Dùng để |
 |---|---|
-| [`tools/tv.py`](tools/tv.py) | ADB client viết bằng Python: chạy lệnh, chạy hàng loạt, đẩy và kéo file. |
-| [`tools/b64push.py`](tools/b64push.py) | Đẩy file lớn như APK theo từng khúc và kiểm tra lại. |
-| [`tools/disable.sh`](tools/disable.sh) / [`tools/restore.sh`](tools/restore.sh) | Áp dụng danh sách tắt ứng dụng, hoặc khôi phục theo bản ghi trước khi làm. |
-| [`tools/recovery.py`](tools/recovery.py) | Lưu bản ghi khôi phục và tạo lệnh khôi phục. |
-| [`tools/theme.sh`](tools/theme.sh) | Đẩy hoặc reset theme rồi khởi động lại màn hình chính. |
-| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Build, cài launcher và đổi màn hình chính. |
+| [`tools/tv.py`](../../tools/tv.py) | ADB client viết bằng Python: chạy lệnh, chạy hàng loạt, đẩy và kéo file. |
+| [`tools/b64push.py`](../../tools/b64push.py) | Đẩy file lớn như APK theo từng khúc và kiểm tra lại. |
+| [`tools/disable.sh`](../../tools/disable.sh) / [`tools/restore.sh`](../../tools/restore.sh) | Áp dụng danh sách tắt ứng dụng, hoặc khôi phục theo bản ghi trước khi làm. |
+| [`tools/recovery.py`](../../tools/recovery.py) | Lưu bản ghi khôi phục và tạo lệnh khôi phục. |
+| [`tools/theme.sh`](../../tools/theme.sh) | Đẩy hoặc reset theme rồi khởi động lại màn hình chính. |
+| [`launcher/build-and-install.sh`](../../launcher/build-and-install.sh) | Build, cài launcher và đổi màn hình chính. |
 
 ## Cấu hình thêm
 
 ### Bố cục và theme
 
-Cấu hình gốc nằm trong [`config.xml`](launcher/app/src/main/res/values/config.xml): thứ tự thanh dock, ứng dụng ẩn,
+Cấu hình gốc nằm trong [`config.xml`](../../launcher/app/src/main/res/values/config.xml): thứ tự thanh dock, ứng dụng ẩn,
 tên gói truyền hình trực tiếp, số cột, số hàng hiện dưới dock, ứng dụng VPN gắn với nút mạng, `reduced_motion`, v.v.
 
 `show_stats` hiện CPU, bộ nhớ trống và dung lượng trống dưới đồng hồ, mặc định tắt và chỉ cập nhật khi đang ở màn hình
@@ -253,7 +253,7 @@ Quay về cấu hình gốc:
 TV_HOST=192.168.1.50 tools/theme.sh --reset
 ```
 
-Định dạng theme và các khoá cấu hình xem trong [`themes/README.md`](themes/README.md).
+Định dạng theme và các khoá cấu hình xem trong [`themes/README.md`](../../themes/README.md).
 
 ### Ngôn ngữ, trình bảo vệ màn hình và remote
 
@@ -275,8 +275,8 @@ Các lệnh ADB dưới đây dùng đường dẫn venv của macOS/Linux; trê
 Ứng dụng có thể khai báo tên thẻ, mô tả và màu nền. Launcher sẽ hỏi bạn có muốn hiện không, mặc định ẩn, và lưu lựa
 chọn theo chữ ký ứng dụng và tên thẻ. Giữ OK trên nút Cài đặt và chọn menu thẻ module để quản lý.
 
-Hướng dẫn cho lập trình viên xem [`docs/modules.md`](docs/modules.md), quy ước giao tiếp xem
-[`docs/specs/card.md`](docs/specs/card.md).
+Hướng dẫn cho lập trình viên xem [`docs/modules.md`](../modules.md), quy ước giao tiếp xem
+[`docs/specs/card.md`](../specs/card.md).
 
 ## Khôi phục launcher và ứng dụng gốc
 
@@ -312,7 +312,7 @@ TV_HOST=192.168.1.50 tools/restore.sh "examples/model-cua-ban/debloat.txt" com.g
 
 ## Xử lý sự cố
 
-Hướng dẫn đầy đủ (tiếng Anh) trong [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md).
+Hướng dẫn đầy đủ (tiếng Anh) trong [`docs/TROUBLESHOOTING.md`](../TROUBLESHOOTING.md).
 
 - **macOS báo `No route to host`**: kiểm tra quyền Mạng cục bộ (Local Network) của macOS; có thể dùng công cụ ADB viết
   bằng Python của repo qua `tools/venv/bin/python -I tools/tv.py`.
@@ -338,19 +338,19 @@ cập nhật qua kho ứng dụng nếu bạn giữ nó; tuỳ TV và danh sách
 
 **Có làm hộ người khác từ xa được không?**
 
-Được, qua một mạng Tailscale riêng, xem [hướng dẫn làm từ xa](docs/REMOTE.md). Đừng mở cổng ADB ra Internet trên router.
+Được, qua một mạng Tailscale riêng, xem [hướng dẫn làm từ xa](../REMOTE.md). Đừng mở cổng ADB ra Internet trên router.
 
 **Làm xong có cần tắt gỡ lỗi không?**
 
 Có. Kết nối ADB qua TCP (mặc định cổng 5555) mà công cụ dùng không được mã hoá, và một số firmware còn không đòi cho
 phép. Làm xong hãy tắt USB debugging và gỡ lỗi mạng / ADB, thu hồi quyền gỡ lỗi đã cấp, rồi kiểm tra cổng đã đóng theo
-[các bước trong README tiếng Anh](README.md#questions-people-ask).
+[các bước trong README tiếng Anh](../../README.md#questions-people-ask).
 
 **Có hỗ trợ DNS riêng hay AirPlay không?**
 
 DNS riêng (Private DNS) là tính năng của hệ thống Android trên một số phiên bản, không phải tính năng chặn quảng cáo
 của launcher, và không chặn được mọi quảng cáo trong video. AirPlay không có sẵn trong launcher, phải cài và cấu hình
-riêng. Các lựa chọn thêm xem [câu hỏi thường gặp bản tiếng Anh](README.md#questions-people-ask).
+riêng. Các lựa chọn thêm xem [câu hỏi thường gặp bản tiếng Anh](../../README.md#questions-people-ask).
 
 **Có file APK cài sẵn không?**
 
@@ -359,8 +359,8 @@ Hiện tại repo build và cài launcher bằng script cài đặt, để tiệ
 ## Đóng góp
 
 Rất hoan nghênh danh sách TV đã kiểm chứng trên máy thật, cải tiến launcher, sửa tài liệu và theme mới. Đọc
-[`CONTRIBUTING.md`](CONTRIBUTING.md) trước khi gửi, mỗi PR một chủ đề và ghi rõ đã thử trên TV nào. Các dự án phái sinh
-và launcher phong cách khác có thể đăng ký trong [`SHOWCASE.md`](SHOWCASE.md).
+[`CONTRIBUTING.md`](../../CONTRIBUTING.md) trước khi gửi, mỗi PR một chủ đề và ghi rõ đã thử trên TV nào. Các dự án phái sinh
+và launcher phong cách khác có thể đăng ký trong [`SHOWCASE.md`](../../SHOWCASE.md).
 
 Khi README tiếng Anh thay đổi, rất mong bạn cập nhật luôn bản này. Số lượng model, danh sách hỗ trợ và danh sách theme
 xem trực tiếp trong các thư mục tương ứng để đỡ phải sửa nhiều chỗ.
@@ -368,9 +368,9 @@ xem trực tiếp trong các thư mục tương ứng để đỡ phải sửa n
 ## Liên hệ và báo lỗi bảo mật
 
 Câu hỏi khi dùng TV có thể trao đổi trên [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions).
-Liên hệ báo chí và hợp tác xem [phần liên hệ tiếng Anh](README.md#contact). Lỗ hổng bảo mật xin báo riêng qua
-[trang Security](https://github.com/Gathin23/cleanyourtv/security) của repo, xem [`SECURITY.md`](SECURITY.md).
+Liên hệ báo chí và hợp tác xem [phần liên hệ tiếng Anh](../../README.md#contact). Lỗ hổng bảo mật xin báo riêng qua
+[trang Security](https://github.com/Gathin23/cleanyourtv/security) của repo, xem [`SECURITY.md`](../../SECURITY.md).
 
 ## Giấy phép
 
-Dự án dùng [giấy phép MIT](LICENSE). Font Outfit dùng [SIL Open Font License](launcher/FONT-LICENSE-OFL.txt).
+Dự án dùng [giấy phép MIT](../../LICENSE). Font Outfit dùng [SIL Open Font License](../../launcher/FONT-LICENSE-OFL.txt).

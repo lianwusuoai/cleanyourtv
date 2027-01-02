@@ -139,7 +139,7 @@ def differences(generated, hand):
 
 
 def page(name, root=ROOT):
-    path = Path(root) / name
+    path = Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
     return block(path.read_text(encoding="utf-8")) if path.is_file() else None
 
 

@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV — מסך בית נקי מפרסומות לטלוויזיה" width="800"></a></p>
 
-<p align="center" dir="ltr"><a href="README.md">English</a> · <strong lang="he" dir="rtl">עברית</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a></p>
+<p align="center" dir="ltr"><a href="../../README.md">English</a> · <strong lang="he" dir="rtl">עברית</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a></p>
 
 <p align="center">
   <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="כוכבים ב־GitHub"></a>
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/310225"><img src="docs/trending-badge.png" alt="מקום ראשון ב־Trendshift בשבוע 19–25 באוקטובר 2026" width="360"></a>
+  <a href="https://trendshift.io/repositories/310225"><img src="../trending-badge.png" alt="מקום ראשון ב־Trendshift בשבוע 19–25 באוקטובר 2026" width="360"></a>
 </p>
 
 ## מתחילים כאן
@@ -49,7 +49,7 @@
 | איפה | מה עושים |
 |---:|---:|
 | **1. בטלוויזיה** | נכנסים להגדרות, להעדפות המכשיר ואז ל״מידע״. לוחצים 7 פעמים על OK בשורה ״מספר Build״, חוזרים לאפשרויות למפתחים ומפעילים ניפוי שגיאות ב־USB. אם יש מתג לניפוי שגיאות דרך הרשת או ADB, מפעילים גם אותו. משאירים את הטלוויזיה דולקת. |
-| **2. במחשב** | משכפלים את המאגר באמצעות <code dir="ltr">git clone https://github.com/Gathin23/cleanyourtv</code>, פותחים את התיקייה בעוזר הקוד, מדביקים את תוכן [PROMPT.md](PROMPT.md) ומציינים את דגם הטלוויזיה. |
+| **2. במחשב** | משכפלים את המאגר באמצעות <code dir="ltr">git clone https://github.com/Gathin23/cleanyourtv</code>, פותחים את התיקייה בעוזר הקוד, מדביקים את תוכן [PROMPT.md](../../PROMPT.md) ומציינים את דגם הטלוויזיה. |
 | **3. במהלך ההתקנה** | מאשרים את בקשת ניפוי השגיאות בטלוויזיה ובוחרים אילו אפליקציות להשאיר, מה יוצג בשורת המועדפים ובאיזה סדר, ואם להשאיר את העוזר הקולי, Chromecast ועדכוני הקושחה. |
 
 חשוב לשכפל את המאגר כדי שעוזר הקוד ישתמש בסקריפטים הקיימים, <code dir="ltr">tools/disable.sh</code> ו־<code dir="ltr">launcher/build-and-install.sh</code>. הם כוללים גיבוי, בדיקה שמסך הבית נשאר זמין ותיעוד לשחזור. העוזר מגבה, משבית, בונה ומתקין, ובודק את השלבים בעזרת צילומי מסך מהטלוויזיה.
@@ -70,13 +70,13 @@
 
 | | |
 |---:|---:|
-| ![שם האפליקציה המסומנת והילה בצבע הסמל](docs/focus-2-up-netflix.png) | ![תפריט מקורות קלט עם HDMI, AV ושידור חי](docs/inputs-menu.jpg) |
+| ![שם האפליקציה המסומנת והילה בצבע הסמל](../focus-2-up-netflix.png) | ![תפריט מקורות קלט עם HDMI, AV ושידור חי](../inputs-menu.jpg) |
 | האזור העליון וההילה | מקורות קלט ומצב חיבור |
-| ![רשת האפליקציות עם מסגרת הזכוכית](docs/focus-1-fancode.png) | ![שעון דק נע מעל הילה](docs/clock-screensaver.png) |
+| ![רשת האפליקציות עם מסגרת הזכוכית](../focus-1-fancode.png) | ![שעון דק נע מעל הילה](../clock-screensaver.png) |
 | מסגרת הזכוכית ושם האריח | שומר מסך עם שעון בתנועה |
-| ![ערכת Aurora עם תמונת רקע וכפתורים בגוון תואם](themes/aurora/screenshot.jpg) | ![שש עמודות ושישה מועדפים](themes/six-columns/screenshot.jpg) |
+| ![ערכת Aurora עם תמונת רקע וכפתורים בגוון תואם](../../themes/aurora/screenshot.jpg) | ![שש עמודות ושישה מועדפים](../../themes/six-columns/screenshot.jpg) |
 | ערכת Aurora | שש עמודות באותו מסך בית |
-| ![הזזת אריח לאחר לחיצה ארוכה על OK](docs/tile-move.jpg) | ![ספריית האפליקציות המותקנות](docs/app-library.jpg) |
+| ![הזזת אריח לאחר לחיצה ארוכה על OK](../tile-move.jpg) | ![ספריית האפליקציות המותקנות](../app-library.jpg) |
 | הזזת אריח בעזרת החצים | החזרת קיצור דרך למסך הבית |
 
 ## טלוויזיות נתמכות
@@ -86,9 +86,9 @@
 | **Android TV, Google TV** | השבתת חבילות והתקנת מסך בית. |
 | **Fire TV** | השבתת חבילות בלבד, כי Fire OS אינו מאפשר להחליף את מסך הבית. ב־Fire TV Box משנת 2015 עם Fire OS 5 גם פקודות <code dir="ltr">pm</code> נחסמות. |
 | **חלק מדגמי TCL לשוק הסיני** | התקנת מסך בית חלופי חסומה. רשימות הדגמים מציינות זאת בראש הקובץ. |
-| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | אין תמיכה ב־ADB. אפשר [לכבות מעקב בשלט](https://cleanyour.tv/not-android). יש גם [פרויקטים ל־webOS](SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) ו[תיעוד בדיקה על Samsung עם Tizen](docs/devices/samsung-tizen.md). |
+| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | אין תמיכה ב־ADB. אפשר [לכבות מעקב בשלט](https://cleanyour.tv/not-android). יש גם [פרויקטים ל־webOS](../../SHOWCASE.md#other-platforms-fire-tv-and-lg-webos) ו[תיעוד בדיקה על Samsung עם Tizen](../devices/samsung-tizen.md). |
 
-הרשימות נבדקו על ידי הקהילה. לכל דגם יש תיקייה ב־[examples](examples/). הטבלה מציגה את המותגים עם הכי הרבה רשימות.
+הרשימות נבדקו על ידי הקהילה. לכל דגם יש תיקייה ב־[examples](../../examples/). הטבלה מציגה את המותגים עם הכי הרבה רשימות.
 
 <div dir="ltr" align="left">
 
@@ -124,7 +124,7 @@ Alwtniet, Anker Nebula, Aurzen, BYINTEK, Chihi, Dangbei, Epson, Gadnic, HOTACK, 
 
 </details>
 
-אפשר לחפש דגם ב־[cleanyour.tv/tvs](https://cleanyour.tv/tvs) או ב[רשימה המלאה](examples/README.md). אם הדגם חסר, עוזר הקוד יכול לבדוק את החבילות בטלוויזיה. אחר כך אפשר [לתרום את הרשימה](CONTRIBUTING.md).
+אפשר לחפש דגם ב־[cleanyour.tv/tvs](https://cleanyour.tv/tvs) או ב[רשימה המלאה](../../examples/README.md). אם הדגם חסר, עוזר הקוד יכול לבדוק את החבילות בטלוויזיה. אחר כך אפשר [לתרום את הרשימה](../../CONTRIBUTING.md).
 
 ## התקנה ידנית
 
@@ -144,7 +144,7 @@ sdkmanager "platforms;android-34" "build-tools;34.0.0"
 
 </div>
 
-הכלי <code dir="ltr">tools/tv.py</code> מתחבר ל־ADB ברשת ביציאה 5555. אם היא סגורה והטלוויזיה מציעה ניפוי שגיאות אלחוטי עם קוד צימוד, אפשר לצמד פעם אחת בעזרת <code dir="ltr">adb</code>. לאחר הצימוד אפשר להריץ <code dir="ltr">adb tcpip 5555</code> כדי לפתוח את היציאה, בדרך כלל עד האתחול הבא. אפשר גם להשאיר אותה סגורה ולהגדיר את <code dir="ltr">TV_ADB_BINARY</code> לנתיב של <code dir="ltr">adb</code> ואת <code dir="ltr">TV_HOST</code> לכתובת וליציאה שמופיעות במסך ניפוי השגיאות האלחוטי. [חיבור ADB מוצפן](tools/native-adb.md) · [פתרון בעיות חיבור](docs/TROUBLESHOOTING.md#connecting)
+הכלי <code dir="ltr">tools/tv.py</code> מתחבר ל־ADB ברשת ביציאה 5555. אם היא סגורה והטלוויזיה מציעה ניפוי שגיאות אלחוטי עם קוד צימוד, אפשר לצמד פעם אחת בעזרת <code dir="ltr">adb</code>. לאחר הצימוד אפשר להריץ <code dir="ltr">adb tcpip 5555</code> כדי לפתוח את היציאה, בדרך כלל עד האתחול הבא. אפשר גם להשאיר אותה סגורה ולהגדיר את <code dir="ltr">TV_ADB_BINARY</code> לנתיב של <code dir="ltr">adb</code> ואת <code dir="ltr">TV_HOST</code> לכתובת וליציאה שמופיעות במסך ניפוי השגיאות האלחוטי. [חיבור ADB מוצפן](../../tools/native-adb.md) · [פתרון בעיות חיבור](../TROUBLESHOOTING.md#connecting)
 
 <div dir="ltr" align="left">
 
@@ -165,24 +165,24 @@ tools/theme.sh themes/aurora                                 # push a theme; --r
 
 | כלי | מה הוא עושה |
 |---:|---:|
-| [<code dir="ltr">tools/tv.py</code>](tools/tv.py) | לקוח ADB ב־Python להרצת פקודות, העברת קבצים, אתחול וצילומי מסך. תומך גם ב[חיבור מצומד ומוצפן](tools/native-adb.md). |
-| [<code dir="ltr">tools/docker-build.sh</code>](tools/docker-build.sh) | בונה את מסך הבית או תוסף ב־Docker. מתקינים את התוצר עם <code dir="ltr">SKIP_BUILD=1</code>. [מדריך](tools/docker-build.md) |
-| [<code dir="ltr">tools/b64push.py</code>](tools/b64push.py) | מעביר קבצים גדולים במקטעי Base64 ומאמת את תקינותם. |
-| [<code dir="ltr">tools/relay.py</code>](tools/relay.py) | מעביר יציאה מקומית ליציאת ADB של הטלוויזיה. מאזין במחשב המקומי בלבד. [מדריך](tools/relay.md) |
-| [<code dir="ltr">tools/disable.sh</code>](tools/disable.sh), [<code dir="ltr">restore.sh</code>](tools/restore.sh) | משביתים חבילות לפי רשימה ומשחזרים לפי המצב שתועד לפני השינוי. |
-| [<code dir="ltr">tools/recovery.py</code>](tools/recovery.py) | כותב את רשומת השחזור ומדפיס את רצף פקודות השחזור. |
-| [<code dir="ltr">tools/check.py</code>](tools/check.py) | בודק אילו שינויים עדכון קושחה ביטל. האפשרות <code dir="ltr">--fix</code> מחילה אותם מחדש. |
-| [<code dir="ltr">tools/adb-closed.py</code>](tools/adb-closed.py) | בודק אם יציאת ADB סגורה. מחזיר 0 אם החיבור נדחה, 1 אם היציאה פתוחה ו־2 כשאין תשובה או הבדיקה לא רצה. |
-| [<code dir="ltr">tools/philips-api.py</code>](tools/philips-api.py) | בודק אם JointSpace בטלוויזיות Philips עדיין זמין ל־Home Assistant. מנסה תחילה HTTPS ביציאה 1926 ואז 1925, וקורא רק מידע שזמין בלי צימוד. |
-| [<code dir="ltr">tools/privacy.py</code>](tools/privacy.py) | מציג ראיות לשירותי קול, זיהוי תוכן וטלמטריה. האפשרות <code dir="ltr">--write</code> שומרת רשימה בפורמט של כלי ההשבתה והשחזור. |
-| [<code dir="ltr">tools/theme.sh</code>](tools/theme.sh), [<code dir="ltr">theme_restart.py</code>](tools/theme_restart.py) | מעבירים ערכת עיצוב מ־[themes](themes/) ומפעילים מחדש את מסך הבית. |
-| [<code dir="ltr">tools/manage.py</code>](tools/manage.py) | מציג תוספים, ערכות ומתגים עם צילומי מסך, בודק מה מותקן ומריץ את סקריפט ההתקנה, העדכון או ההסרה של כל פריט. |
-| [<code dir="ltr">tools/bench.py</code>](tools/bench.py) | מודד זמני תגובה, תנועת מיקוד, גמגומים, זמני פתיחה וחזרה לבית, ומעבד וזיכרון במנוחה. שומר מדידות ב־JSON. |
-| [<code dir="ltr">tools/trace.py</code>](tools/trace.py), [<code dir="ltr">trace_report.py</code>](tools/trace_report.py) | מקליטים נתוני Perfetto לפתיחה, לחזרה לבית ולניווט, ומשווים את חלוקת הזמן. [מדריך](tools/trace.md) |
-| [<code dir="ltr">tools/flamechart.py</code>](tools/flamechart.py) | מצייר השוואת לפני ואחרי מצילומי Perfetto, עם מסלול לכל תהליכון. [מדריך](tools/flamechart.md) |
-| [<code dir="ltr">tools/screendiff.py</code>](tools/screendiff.py) | משווה צילומי מסך ברמת הפיקסל, מדלג על אזורים שמוסכו ומטשטש את שם הרשת. [מדריך](tools/screendiff.md) |
-| [<code dir="ltr">tools/race_calendar.py</code>](tools/race_calendar.py) | מוסיף לערכת עיצוב את לוח מרוצי F1 לעונה דרך Jolpica API. |
-| [<code dir="ltr">launcher/build-and-install.sh</code>](launcher/build-and-install.sh) | בונה גרסה מוקטנת, מתקין אותה, מחליף את מסך הבית ומשחזר את המצב אם ההחלפה לא הצליחה. |
+| [<code dir="ltr">tools/tv.py</code>](../../tools/tv.py) | לקוח ADB ב־Python להרצת פקודות, העברת קבצים, אתחול וצילומי מסך. תומך גם ב[חיבור מצומד ומוצפן](../../tools/native-adb.md). |
+| [<code dir="ltr">tools/docker-build.sh</code>](../../tools/docker-build.sh) | בונה את מסך הבית או תוסף ב־Docker. מתקינים את התוצר עם <code dir="ltr">SKIP_BUILD=1</code>. [מדריך](../../tools/docker-build.md) |
+| [<code dir="ltr">tools/b64push.py</code>](../../tools/b64push.py) | מעביר קבצים גדולים במקטעי Base64 ומאמת את תקינותם. |
+| [<code dir="ltr">tools/relay.py</code>](../../tools/relay.py) | מעביר יציאה מקומית ליציאת ADB של הטלוויזיה. מאזין במחשב המקומי בלבד. [מדריך](../../tools/relay.md) |
+| [<code dir="ltr">tools/disable.sh</code>](../../tools/disable.sh), [<code dir="ltr">restore.sh</code>](../../tools/restore.sh) | משביתים חבילות לפי רשימה ומשחזרים לפי המצב שתועד לפני השינוי. |
+| [<code dir="ltr">tools/recovery.py</code>](../../tools/recovery.py) | כותב את רשומת השחזור ומדפיס את רצף פקודות השחזור. |
+| [<code dir="ltr">tools/check.py</code>](../../tools/check.py) | בודק אילו שינויים עדכון קושחה ביטל. האפשרות <code dir="ltr">--fix</code> מחילה אותם מחדש. |
+| [<code dir="ltr">tools/adb-closed.py</code>](../../tools/adb-closed.py) | בודק אם יציאת ADB סגורה. מחזיר 0 אם החיבור נדחה, 1 אם היציאה פתוחה ו־2 כשאין תשובה או הבדיקה לא רצה. |
+| [<code dir="ltr">tools/philips-api.py</code>](../../tools/philips-api.py) | בודק אם JointSpace בטלוויזיות Philips עדיין זמין ל־Home Assistant. מנסה תחילה HTTPS ביציאה 1926 ואז 1925, וקורא רק מידע שזמין בלי צימוד. |
+| [<code dir="ltr">tools/privacy.py</code>](../../tools/privacy.py) | מציג ראיות לשירותי קול, זיהוי תוכן וטלמטריה. האפשרות <code dir="ltr">--write</code> שומרת רשימה בפורמט של כלי ההשבתה והשחזור. |
+| [<code dir="ltr">tools/theme.sh</code>](../../tools/theme.sh), [<code dir="ltr">theme_restart.py</code>](../../tools/theme_restart.py) | מעבירים ערכת עיצוב מ־[themes](../../themes/) ומפעילים מחדש את מסך הבית. |
+| [<code dir="ltr">tools/manage.py</code>](../../tools/manage.py) | מציג תוספים, ערכות ומתגים עם צילומי מסך, בודק מה מותקן ומריץ את סקריפט ההתקנה, העדכון או ההסרה של כל פריט. |
+| [<code dir="ltr">tools/bench.py</code>](../../tools/bench.py) | מודד זמני תגובה, תנועת מיקוד, גמגומים, זמני פתיחה וחזרה לבית, ומעבד וזיכרון במנוחה. שומר מדידות ב־JSON. |
+| [<code dir="ltr">tools/trace.py</code>](../../tools/trace.py), [<code dir="ltr">trace_report.py</code>](../../tools/trace_report.py) | מקליטים נתוני Perfetto לפתיחה, לחזרה לבית ולניווט, ומשווים את חלוקת הזמן. [מדריך](../../tools/trace.md) |
+| [<code dir="ltr">tools/flamechart.py</code>](../../tools/flamechart.py) | מצייר השוואת לפני ואחרי מצילומי Perfetto, עם מסלול לכל תהליכון. [מדריך](../../tools/flamechart.md) |
+| [<code dir="ltr">tools/screendiff.py</code>](../../tools/screendiff.py) | משווה צילומי מסך ברמת הפיקסל, מדלג על אזורים שמוסכו ומטשטש את שם הרשת. [מדריך](../../tools/screendiff.md) |
+| [<code dir="ltr">tools/race_calendar.py</code>](../../tools/race_calendar.py) | מוסיף לערכת עיצוב את לוח מרוצי F1 לעונה דרך Jolpica API. |
+| [<code dir="ltr">launcher/build-and-install.sh</code>](../../launcher/build-and-install.sh) | בונה גרסה מוקטנת, מתקין אותה, מחליף את מסך הבית ומשחזר את המצב אם ההחלפה לא הצליחה. |
 
 אפשר להחזיק רשימות מחוץ למאגר. נתיבים יחסיים נפתרים ביחס לתיקייה שממנה מריצים את הפקודה, ואפשר להשתמש גם בנתיבים מוחלטים.
 
@@ -222,7 +222,7 @@ powershell -ExecutionPolicy Bypass -File tools\theme.ps1 -TvHost 192.168.1.50 th
 
 ## המיקרופון ופרטיות
 
-הרשאת <code dir="ltr">RECORD_AUDIO</code> אינה מעידה שחבילה מקליטה בפועל. שירותי זיהוי תוכן אוטומטי (ACR) יכולים לגשת לתוכן שמוצג גם בלי הרשאת שמע. הכלי [privacy.py](tools/privacy.py) מדווח על המידע שהטלוויזיה מספקת לגבי שירותי קול, זיהוי תוכן וטלמטריה. אפשר להוסיף <code dir="ltr">--write</code> כדי להפיק רשימת השבתה. הבדיקה אינה יכולה לקבוע מה מטרת השירות. [מדריך הפרטיות](docs/privacy.md)
+הרשאת <code dir="ltr">RECORD_AUDIO</code> אינה מעידה שחבילה מקליטה בפועל. שירותי זיהוי תוכן אוטומטי (ACR) יכולים לגשת לתוכן שמוצג גם בלי הרשאת שמע. הכלי [privacy.py](../../tools/privacy.py) מדווח על המידע שהטלוויזיה מספקת לגבי שירותי קול, זיהוי תוכן וטלמטריה. אפשר להוסיף <code dir="ltr">--write</code> כדי להפיק רשימת השבתה. הבדיקה אינה יכולה לקבוע מה מטרת השירות. [מדריך הפרטיות](../privacy.md)
 
 <div dir="ltr" align="left">
 
@@ -234,22 +234,22 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py
 
 ## מסך הבית
 
-אפליקציית מסך בית קלה ב־Java, בגודל כ־609 KB, שמתאימה לטלוויזיות עם 1 GB של זיכרון. היא פועלת בלי טשטוש, וידאו, הרשאת אינטרנט או שירותי רקע. הטלוויזיה צריכה להריץ Android 8.0 ומעלה (API 26), לפי <code dir="ltr">minSdk</code> ב־[build.gradle](launcher/app/build.gradle). [אפשרויות לדגמים ישנים](docs/TROUBLESHOOTING.md)
+אפליקציית מסך בית קלה ב־Java, בגודל כ־609 KB, שמתאימה לטלוויזיות עם 1 GB של זיכרון. היא פועלת בלי טשטוש, וידאו, הרשאת אינטרנט או שירותי רקע. הטלוויזיה צריכה להריץ Android 8.0 ומעלה (API 26), לפי <code dir="ltr">minSdk</code> ב־[build.gradle](../../launcher/app/build.gradle). [אפשרויות לדגמים ישנים](../TROUBLESHOOTING.md)
 
 | תכונה | איך היא עובדת |
 |---:|---:|
-| **התאמה אישית** | סדר המועדפים, אפליקציות מוסתרות, אפליקציית שידור חי, 4 עד 7 אריחים בשורה והפחתת תנועה. ההגדרות נמצאות ב־[config.xml](launcher/app/src/main/res/values/config.xml). |
+| **התאמה אישית** | סדר המועדפים, אפליקציות מוסתרות, אפליקציית שידור חי, 4 עד 7 אריחים בשורה והפחתת תנועה. ההגדרות נמצאות ב־[config.xml](../../launcher/app/src/main/res/values/config.xml). |
 | **הגדרות בטלוויזיה** | לחיצה ארוכה על OK בכפתור ההגדרות פותחת את הגדרות מסך הבית. עם <code dir="ltr">launcher_settings_button</code> מספיקה לחיצה רגילה. הגדרות הטלוויזיה זמינות גם מדף ההגדרות ומאריח האפליקציה. |
 | **36 שפות** | השפה נקבעת לפי הטלוויזיה. בעברית הפריסה מוצגת מימין לשמאל. |
-| **ערכות עיצוב** | רקע, תמונה ופריסה מקובץ <code dir="ltr">config.json</code> שנשלח דרך הרשת. יש 37 ערכות ב־[themes](themes/), כולל ברירת המחדל. |
-| **ספריית אפליקציות** | אפשר לדפדף בכל האפליקציות המותקנות ולהוסיף או להסיר קיצורי דרך ממסך הבית. [מדריך](docs/app-library.md) |
+| **ערכות עיצוב** | רקע, תמונה ופריסה מקובץ <code dir="ltr">config.json</code> שנשלח דרך הרשת. יש 37 ערכות ב־[themes](../../themes/), כולל ברירת המחדל. |
+| **ספריית אפליקציות** | אפשר לדפדף בכל האפליקציות המותקנות ולהוסיף או להסיר קיצורי דרך ממסך הבית. [מדריך](../app-library.md) |
 | **תפריט אריח** | <code dir="ltr">tile_menu</code> מופעל כברירת מחדל. לחיצה ארוכה על OK מאפשרת להזיז אריח ולפתוח פרטי אפליקציה. כשספריית האפליקציות מופעלת אפשר גם להסיר את האריח מהבית. כשהתפריט כבוי, לחיצה ארוכה פותחת את פרטי האפליקציה. |
-| **כרטיסי תוספים** | אפליקציות יכולות להציע אריח שמוצג לאחר אישור חד־פעמי. [מפרט הכרטיסים](docs/modules.md) |
-| **תוספים** | אפליקציות נפרדות שמתחברות דרך הכרטיסים. [רשימת תוספים](addons/) |
+| **כרטיסי תוספים** | אפליקציות יכולות להציע אריח שמוצג לאחר אישור חד־פעמי. [מפרט הכרטיסים](../modules.md) |
+| **תוספים** | אפליקציות נפרדות שמתחברות דרך הכרטיסים. [רשימת תוספים](../../addons/) |
 | **שומר מסך עם שעון** | השעון נע על המסך כדי לצמצם צריבה. |
 | **כפתורי השלט** | הכפתורים למקורות קלט, YouTube והגדרות יכולים להמשיך לפעול אחרי החלפת מסך הבית המקורי. |
 
-[ערכות, מתגים ותוספים עם צילומי מסך](https://cleanyour.tv/addons) · [מדריך הגדרות, שפות, שלט, שומר מסך ובנייה](docs/launcher.md)
+[ערכות, מתגים ותוספים עם צילומי מסך](https://cleanyour.tv/addons) · [מדריך הגדרות, שפות, שלט, שומר מסך ובנייה](../launcher.md)
 
 ## שחזור הטלוויזיה
 
@@ -264,7 +264,7 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 
 </div>
 
-לפני ההשבתה הסקריפט מתעד את המצב ב־<code dir="ltr">~/.cleanyourtv/</code>. השחזור משאיר חבילות שכבר היו מושבתות ומחזיר את מסך הבית לרכיב שהיה פעיל קודם. אפליקציית מסך הבית החלופית נשארת מותקנת ואפשר להסיר אותה מהגדרות האפליקציות. אם אין חיבור מהמחשב, אפשר להפעיל חבילות גם דרך הגדרות הטלוויזיה. [מדריך שחזור](docs/restore.md)
+לפני ההשבתה הסקריפט מתעד את המצב ב־<code dir="ltr">~/.cleanyourtv/</code>. השחזור משאיר חבילות שכבר היו מושבתות ומחזיר את מסך הבית לרכיב שהיה פעיל קודם. אפליקציית מסך הבית החלופית נשארת מותקנת ואפשר להסיר אותה מהגדרות האפליקציות. אם אין חיבור מהמחשב, אפשר להפעיל חבילות גם דרך הגדרות הטלוויזיה. [מדריך שחזור](../restore.md)
 
 ## אחרי עדכון קושחה
 
@@ -278,15 +278,15 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 
 </div>
 
-[מדריך עדכוני קושחה](docs/firmware-updates.md) כולל קודי יציאה, בדיקה שבועית, פירוט של <code dir="ltr">--fix</code> ומידע על דגמים שמשאירים את מסך הבית המקורי או משביתים את מנגנון העדכון.
+[מדריך עדכוני קושחה](../firmware-updates.md) כולל קודי יציאה, בדיקה שבועית, פירוט של <code dir="ltr">--fix</code> ומידע על דגמים שמשאירים את מסך הבית המקורי או משביתים את מנגנון העדכון.
 
 ## פתרון בעיות
 
-- **ב־macOS מתקבלת השגיאה “No route to host” גם כשהיציאה פתוחה.** בהגדרות המערכת, תחת פרטיות ואבטחה ואז רשת מקומית, מאשרים את Terminal,‏ iTerm2 או VS Code ופותחים אותו מחדש. ההרשאה שייכת לאפליקציה שמריצה את הפקודה. [פתרון בעיות חיבור](docs/TROUBLESHOOTING.md#connecting)
+- **ב־macOS מתקבלת השגיאה “No route to host” גם כשהיציאה פתוחה.** בהגדרות המערכת, תחת פרטיות ואבטחה ואז רשת מקומית, מאשרים את Terminal,‏ iTerm2 או VS Code ופותחים אותו מחדש. ההרשאה שייכת לאפליקציה שמריצה את הפקודה. [פתרון בעיות חיבור](../TROUBLESHOOTING.md#connecting)
 - **משביתים את מסך הבית המקורי רק אחרי שהחלופי מותקן ופועל.** אחרת הטלוויזיה עלולה לפתוח אפליקציית בדיקות יצרן. סקריפט ההתקנה דואג לסדר הפעולות.
 - **ב־Google TV אשף ההגדרה <code dir="ltr">com.google.android.tungsten.setupwraith</code> עלול לתפוס את מסך הבית ולהיתקע בלולאת קריסות.** לפני השבתתו בודקים את <code dir="ltr">dumpsys wifi &#124; grep -o 'cname=[^ ]*'</code>. אם האשף שמר את הרשת, מתחברים אליה מחדש בהגדרות לפני ההשבתה. בכלי ההשבתה יש בדיקה לכך. השבתת האשף ב־Chromecast וב־Google TV Streamer של Google גם פוגעת בשידור מהטלפון. אם מסך הבית כבר נתקע, אפשר להפעיל את המקורי באמצעות <code dir="ltr">tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'</code>.
 
-[מדריך פתרון בעיות מלא](docs/TROUBLESHOOTING.md)
+[מדריך פתרון בעיות מלא](../TROUBLESHOOTING.md)
 
 ## שאלות נפוצות
 
@@ -309,7 +309,7 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 <details>
 <summary>האם התהליך עלול להשבית את הטלוויזיה?</summary>
 
-השינויים משביתים חבילות בפרופיל המשתמש. השבתת חבילה חיונית עלולה לפגוע בתפקוד, ולכן מחילים את הרשימה בקבוצות קטנות עם סקריפט שחזור זמין. אפשר להפעיל חבילות מחדש דרך הגדרות האפליקציות. אם הטלוויזיה לא עולה עד לשלב הזה, בדרך כלל אפשר לבצע איפוס להגדרות יצרן מתפריט השחזור. [מידע נוסף](docs/faq.md#is-this-safe-can-it-brick-the-tv)
+השינויים משביתים חבילות בפרופיל המשתמש. השבתת חבילה חיונית עלולה לפגוע בתפקוד, ולכן מחילים את הרשימה בקבוצות קטנות עם סקריפט שחזור זמין. אפשר להפעיל חבילות מחדש דרך הגדרות האפליקציות. אם הטלוויזיה לא עולה עד לשלב הזה, בדרך כלל אפשר לבצע איפוס להגדרות יצרן מתפריט השחזור. [מידע נוסף](../faq.md#is-this-safe-can-it-brick-the-tv)
 
 </details>
 
@@ -330,35 +330,35 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 <details>
 <summary>איך מסדרים מחדש אפליקציות?</summary>
 
-לוחצים לחיצה ארוכה על OK בכפתור ההגדרות ובוחרים ״סידור אפליקציות״. לוחצים OK כדי להרים אריח, מזיזים עם החצים ולוחצים ״חזרה״ כדי להניח אותו. לחיצה נוספת על ״חזרה״ מסיימת. בתפריט האריח אפשר לבחור ״הזזה״ כדי להתחיל ישירות. [מדריך הגדרות](docs/launcher.md#launcher-settings-and-the-default-home)
+לוחצים לחיצה ארוכה על OK בכפתור ההגדרות ובוחרים ״סידור אפליקציות״. לוחצים OK כדי להרים אריח, מזיזים עם החצים ולוחצים ״חזרה״ כדי להניח אותו. לחיצה נוספת על ״חזרה״ מסיימת. בתפריט האריח אפשר לבחור ״הזזה״ כדי להתחיל ישירות. [מדריך הגדרות](../launcher.md#launcher-settings-and-the-default-home)
 
 </details>
 
 <details>
 <summary>אפשר לעזור למישהו בבית אחר?</summary>
 
-כן, דרך חיבור פרטי של [Tailscale](https://tailscale.com) בטלוויזיה או באמצעות מחשב או Apple TV שמנתבים אליה מהרשת המקומית. אין לפתוח את יציאת ADB בנתב לאינטרנט. [מדריך חיבור מרחוק](docs/REMOTE.md)
+כן, דרך חיבור פרטי של [Tailscale](https://tailscale.com) בטלוויזיה או באמצעות מחשב או Apple TV שמנתבים אליה מהרשת המקומית. אין לפתוח את יציאת ADB בנתב לאינטרנט. [מדריך חיבור מרחוק](../REMOTE.md)
 
 </details>
 
 <details>
 <summary>האם גישה דרך ADB פוגעת באבטחה?</summary>
 
-ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזיות כל מכשיר ברשת המקומית יכול לקבל גישה למעטפת הפקודות. כשמסיימים, מכבים את מתגי ניפוי השגיאות הזמינים באפשרויות למפתחים ומבטלים הרשאות ניפוי קודמות. מאתחלים ובודקים מהמחשב באמצעות <code dir="ltr">python3 tools/adb-closed.py &lt;tv ip&gt;</code> שהיציאה סגורה. מסך הבית ממשיך לפעול גם לאחר הכיבוי. [מידע נוסף](docs/faq.md#isnt-adb-access-a-security-hole)
+ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזיות כל מכשיר ברשת המקומית יכול לקבל גישה למעטפת הפקודות. כשמסיימים, מכבים את מתגי ניפוי השגיאות הזמינים באפשרויות למפתחים ומבטלים הרשאות ניפוי קודמות. מאתחלים ובודקים מהמחשב באמצעות <code dir="ltr">python3 tools/adb-closed.py &lt;tv ip&gt;</code> שהיציאה סגורה. מסך הבית ממשיך לפעול גם לאחר הכיבוי. [מידע נוסף](../faq.md#isnt-adb-access-a-security-hole)
 
 </details>
 
 <details>
 <summary>אפשר לחסום פרסומות גם בתוך אפליקציות?</summary>
 
-חלקית. ב־Android 9 ומעלה אפשר להשתמש ב־DNS פרטי, למשל [AdGuard DNS](https://adguard-dns.io), כדי לחסום דומיינים של פרסום ומעקב בכל המערכת. ספק ה־DNS יקבל את השאילתות של הטלוויזיה, והשיטה אינה מסירה פרסומות ב־YouTube. [הגדרה ושחזור](docs/faq.md#can-it-block-ads-inside-apps-too)
+חלקית. ב־Android 9 ומעלה אפשר להשתמש ב־DNS פרטי, למשל [AdGuard DNS](https://adguard-dns.io), כדי לחסום דומיינים של פרסום ומעקב בכל המערכת. ספק ה־DNS יקבל את השאילתות של הטלוויזיה, והשיטה אינה מסירה פרסומות ב־YouTube. [הגדרה ושחזור](../faq.md#can-it-block-ads-inside-apps-too)
 
 </details>
 
 <details>
 <summary>אילו הגדרות כדאי לבדוק בטלוויזיה עצמה?</summary>
 
-אפשר לבדוק את מזהה הפרסום, הרשאות המיקום, שימוש ואבחון, סריקה זמינה תמיד ומצב אפליקציות בלבד. כדאי לשנות את ״שימוש ואבחון״ לפני השבתת חבילות, כי בחלק מהדגמים הדף הזה נעלם בעקבותיה. [נתיבים לפי מערכת](docs/faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
+אפשר לבדוק את מזהה הפרסום, הרשאות המיקום, שימוש ואבחון, סריקה זמינה תמיד ומצב אפליקציות בלבד. כדאי לשנות את ״שימוש ואבחון״ לפני השבתת חבילות, כי בחלק מהדגמים הדף הזה נעלם בעקבותיה. [נתיבים לפי מערכת](../faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
 
 </details>
 
@@ -380,13 +380,13 @@ ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזי�
 
 ב־17 באוקטובר 2026 פרסם יוצר הפרויקט [תמונות לפני ואחרי](https://x.com/gathint/status/2111379569030939102) של הטלוויזיה של הוריו, אחרי ניקוי באמצעות Claude Code דרך Wi-Fi. הפרסום הגיע ל־8.6 מיליון צפיות. בתוך ארבעה ימים הקהילה תרמה רשימות ליותר מ־170 דגמים, בעזרת יותר מ־200 תורמים. עד 19 באוקטובר המאגר נקרא tv-vibehack, והקישורים הישנים עדיין עובדים.
 
-בשבוע של 19–25 באוקטובר המאגר הגיע למקום הראשון ברשימת המאגרים הטרנדיים ב־GitHub. נכון ל־30 באוקטובר 2026 הוא צבר יותר מ־46 אלף כוכבים ו־5,700 פיצולים, ו־1.4 מיליון צפיות ו־260 אלף שכפולים בתוך 14 ימים. נכון ל־20 בנובמבר יש לו 59 אלף כוכבים ו־7,800 פיצולים. הרשימות כיסו 568 דגמים מ־156 מותגים. סיקור בתקשורת: 622 כתבות מ־59 מדינות ו־944 סרטונים ב־YouTube וב־Bilibili. [docs/PRESS.md](docs/PRESS.md) (המספרים נכון ל־26 בדצמבר 2026)
+בשבוע של 19–25 באוקטובר המאגר הגיע למקום הראשון ברשימת המאגרים הטרנדיים ב־GitHub. נכון ל־30 באוקטובר 2026 הוא צבר יותר מ־46 אלף כוכבים ו־5,700 פיצולים, ו־1.4 מיליון צפיות ו־260 אלף שכפולים בתוך 14 ימים. נכון ל־20 בנובמבר יש לו 59 אלף כוכבים ו־7,800 פיצולים. הרשימות כיסו 568 דגמים מ־156 מותגים. סיקור בתקשורת: 622 כתבות מ־59 מדינות ו־944 סרטונים ב־YouTube וב־Bilibili. [docs/PRESS.md](../PRESS.md) (המספרים נכון ל־26 בדצמבר 2026)
 
 ## תרומה לפרויקט
 
-התרומה השימושית ביותר היא רשימת השבתה שנבדקה על דגם הטלוויזיה שלכם. אפשר גם לשפר את מסך הבית או את ההנחיות לעוזר הקוד. אם בניתם מסך בית, ערכת עיצוב, כלי או גרסה לפלטפורמה אחרת על בסיס הפרויקט, אפשר להוסיף אותם ל־[SHOWCASE.md](SHOWCASE.md).
+התרומה השימושית ביותר היא רשימת השבתה שנבדקה על דגם הטלוויזיה שלכם. אפשר גם לשפר את מסך הבית או את ההנחיות לעוזר הקוד. אם בניתם מסך בית, ערכת עיצוב, כלי או גרסה לפלטפורמה אחרת על בסיס הפרויקט, אפשר להוסיף אותם ל־[SHOWCASE.md](../../SHOWCASE.md).
 
-[מדריך תרומה ובדיקות](CONTRIBUTING.md) · [הנחיות לעוזרי קוד](AGENTS.md)
+[מדריך תרומה ובדיקות](../../CONTRIBUTING.md) · [הנחיות לעוזרי קוד](../../AGENTS.md)
 
 <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="התורמים לפרויקט"></a>
 
@@ -403,7 +403,7 @@ ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזי�
 |---:|---:|
 | שאלות על הטלוויזיה | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
 | עיתונות ופניות | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| בעיות אבטחה | מדווחים בפרטי דרך [לשונית האבטחה](https://github.com/Gathin23/cleanyourtv/security), לפי [SECURITY.md](SECURITY.md). |
+| בעיות אבטחה | מדווחים בפרטי דרך [לשונית האבטחה](https://github.com/Gathin23/cleanyourtv/security), לפי [SECURITY.md](../../SECURITY.md). |
 
 ## תנאי שימוש
 
@@ -414,6 +414,6 @@ ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזי�
 
 ## רישיון
 
-הפרויקט מופץ תחת [רישיון MIT](LICENSE). הגופן Outfit מופץ תחת [SIL Open Font License](launcher/FONT-LICENSE-OFL.txt).
+הפרויקט מופץ תחת [רישיון MIT](../../LICENSE). הגופן Outfit מופץ תחת [SIL Open Font License](../../launcher/FONT-LICENSE-OFL.txt).
 
 </div>

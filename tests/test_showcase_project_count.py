@@ -50,6 +50,11 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def front_page(root, name):
+    """A front page by its file name: README.md at the root, its translations in docs/i18n/."""
+    return Path(root) / (name if name == "README.md" else "docs/i18n/" + name)
 SHOWCASE = ROOT / "SHOWCASE.md"
 README = ROOT / "README.md"
 
@@ -261,7 +266,7 @@ class ShowcaseProjectCount(unittest.TestCase):
         )
         for page, (word, reader) in COUNT_PAGES.items():
             with self.subTest(page=page):
-                lines = (ROOT / page).read_text(encoding="utf-8").splitlines()
+                lines = front_page(ROOT, page).read_text(encoding="utf-8").splitlines()
                 number, phrase = spelled_count(lines, word, reader)
                 self.assertIsNotNone(
                     number, f"{page} states the project count and none was read"

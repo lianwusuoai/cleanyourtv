@@ -2,7 +2,7 @@
 
 # Ripristinare la TV
 
-[Torna al README](../../README.it.md#ripristinare-il-launcher-e-le-app-originali)
+[Torna al README](../i18n/README.it.md#ripristinare-il-launcher-e-le-app-originali)
 
 Conserva l'elenco che hai applicato. Una riga rimette la TV com'era:
 

@@ -82,7 +82,7 @@ def dead_anchors(markdown):
 
 def translated_readmes(root):
     """The READMEs at the root of the checkout that carry a language code, in a stable order."""
-    return [page for page in sorted(Path(root).glob("README.*.md"))
+    return [page for page in sorted(Path(root).glob("docs/i18n/README.*.md"))
             if TRANSLATED.match(page.name)]
 
 
@@ -147,7 +147,9 @@ class CheckerTest(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name)
-        for name in ("README.md", "README.nl.md", "README.ja.md", "README.pt-BR.md", "README-dev.md"):
+        (root / "docs" / "i18n").mkdir(parents=True)
+        for name in ("README.md", "docs/i18n/README.nl.md", "docs/i18n/README.ja.md", "docs/i18n/README.pt-BR.md",
+                     "README-dev.md", "README.de.md"):
             (root / name).write_text("# Kop\n\n[terug](#kop)\n", encoding="utf-8")
         self.assertEqual(["README.ja.md", "README.nl.md", "README.pt-BR.md"],
                          [page.name for page in translated_readmes(root)])

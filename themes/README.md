@@ -345,9 +345,9 @@ Open a PR with a new folder here containing:
 
 Then add a row to the table above with the screenshot, the same way as the others, and bump the count in
 the Themes feature row of every front page that states it: `README.md` (the `N ship in themes/` sentence),
-`README.de.md`, `README.nl.md`, `README.uk.md`, `README.hu.md`, `README.tr.md`, `README.pt-BR.md`,
-`README.he.md`, `README.uz.md`,
-`README.fr.md`, `README.es.md` and `README.el.md` (the last seven in digits), each in its own words. Those twelve pages are the ones that state
+`docs/i18n/README.de.md`, `docs/i18n/README.nl.md`, `docs/i18n/README.uk.md`, `docs/i18n/README.hu.md`, `docs/i18n/README.tr.md`, `docs/i18n/README.pt-BR.md`,
+`docs/i18n/README.he.md`, `docs/i18n/README.uz.md`,
+`docs/i18n/README.fr.md`, `docs/i18n/README.es.md` and `docs/i18n/README.el.md` (the last seven in digits), each in its own words. Those twelve pages are the ones that state
 it today rather than the rule: `tests/test_readme_theme_count.py` counts the folders here that carry a
 `config.json` and fails on a page whose number is not that count, naming the page, so its list is the one
 a page that starts stating the count joins.

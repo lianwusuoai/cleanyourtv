@@ -178,7 +178,7 @@ launcher's Inputs menu in place of Xiaomi's source picker), and the Settings but
 remotes send.
 
 The mechanism, the other routes and what each of them costs are in
-[A key helper is bound and a held remote button stopped repeating](../../docs/TROUBLESHOOTING.md#a-key-helper-is-bound-and-a-held-remote-button-stopped-repeating).
+[A key helper is bound and a held remote button stopped repeating](../TROUBLESHOOTING.md#a-key-helper-is-bound-and-a-held-remote-button-stopped-repeating).
 
 ## Another unit on the same firmware, on Ethernet (25 November 2026)
 

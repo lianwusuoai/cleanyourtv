@@ -1,17 +1,17 @@
 
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="docs/banner.png" alt="CleanYourTV: restituisci alla tua TV una schermata Home pulita" width="800"></a>
+  <a href="https://cleanyour.tv"><img src="../banner.png" alt="CleanYourTV: restituisci alla tua TV una schermata Home pulita" width="800"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · Italiano · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
+  <a href="../../README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · Italiano · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a>
 </p>
 
 <p align="center">
   <a href="https://cleanyour.tv">Sito del progetto</a> ·
-  <a href="PROMPT.md">Prompt per l'assistente</a> ·
-  <a href="examples/README.md">Elenco delle TV</a> ·
-  <a href="SHOWCASE.md">Progetti della community</a>
+  <a href="../../PROMPT.md">Prompt per l'assistente</a> ·
+  <a href="../../examples/README.md">Elenco delle TV</a> ·
+  <a href="../../SHOWCASE.md">Progetti della community</a>
 </p>
 
 # CleanYourTV: guida in italiano
@@ -23,12 +23,12 @@ solo **disattivate**, mai rimosse, e c'è sempre uno script per ripristinarle.
 
 Questa pagina presenta le funzioni principali e l'uso. Ogni modello, area geografica e versione del firmware ha un
 elenco di app e dei limiti propri, quindi controlla prima quello della tua TV. Quando c'è una differenza, fa fede il
-[README in inglese](README.md); le note sui singoli modelli stanno nell'[elenco delle TV](examples/README.md).
+[README in inglese](../../README.md); le note sui singoli modelli stanno nell'[elenco delle TV](../../examples/README.md).
 
 **Samsung, LG, Roku o un'altra TV non Android?** CleanYourTV lì non funziona, ma puoi comunque disattivare il
 tracciamento, passo per passo con il telecomando: [cleanyour.tv/not-android](https://cleanyour.tv/not-android)
 
-![La schermata Google TV originale a confronto con il launcher CleanYourTV](docs/stock-vs-new-side.jpg)
+![La schermata Google TV originale a confronto con il launcher CleanYourTV](../stock-vs-new-side.jpg)
 
 ## Da dove iniziare
 
@@ -47,14 +47,14 @@ cleanyourtv.com, non sono gestiti da questo progetto ([#1004](https://github.com
 Attiva il debug USB nelle opzioni sviluppatore della TV, consenti una volta al computer di collegarsi in ADB via rete,
 poi procedi in tre passi:
 
-1. **Salva** l'elenco delle app installate e le impostazioni interessate. Con il [prompt per l'assistente](PROMPT.md)
+1. **Salva** l'elenco delle app installate e le impostazioni interessate. Con il [prompt per l'assistente](../../PROMPT.md)
    l'assistente fa prima un backup completo; se lanci tu `tools/disable.sh`, lo strumento registra solo ciò che serve
    a ripristinare quell'elenco.
 2. **Disattiva** con `pm disable-user` i servizi che raccolgono dati, la pubblicità, le righe di contenuti suggeriti e
    le app preinstallate che non usi.
 3. **Installa il launcher pulito** e impostalo come schermata Home (HOME) predefinita.
 
-Ogni produttore ha componenti di sistema diversi da tenere. Il [prompt per l'assistente](PROMPT.md) guida l'assistente
+Ogni produttore ha componenti di sistema diversi da tenere. Il [prompt per l'assistente](../../PROMPT.md) guida l'assistente
 di programmazione a controllare prima la TV reale, poi a chiederti quali app e funzioni usi.
 
 ## Avvio rapido
@@ -70,7 +70,7 @@ o [Gemini CLI](https://github.com/google-gemini/gemini-cli).
 | Passo | Cosa fare |
 |---|---|
 | 1. Sulla TV | Vai in **Impostazioni → Sistema (o Preferenze dispositivo) → Informazioni**, premi OK sette volte su **Build**, torna indietro, apri **Opzioni sviluppatore** e attiva il **debug USB**. Se c'è anche un interruttore per il debug di rete / ADB, attivalo. I nomi dei menu cambiano da TV a TV. |
-| 2. Sul computer | Clona il repository e apri quella cartella nell'assistente (`git clone https://github.com/Gathin23/cleanyourtv`), poi incolla il contenuto di [`PROMPT.md`](PROMPT.md) e indica il modello della tua TV. |
+| 2. Sul computer | Clona il repository e apri quella cartella nell'assistente (`git clone https://github.com/Gathin23/cleanyourtv`), poi incolla il contenuto di [`PROMPT.md`](../../PROMPT.md) e indica il modello della tua TV. |
 | 3. Rispondi all'assistente | Premi **Consenti** quando la TV chiede di autorizzare il debug, poi di' all'assistente quali app usi, quali vuoi nel dock e se tenere assistente vocale, Chromecast e aggiornamenti di sistema. |
 | 4. Verifica | Segui la procedura di backup, pulizia e installazione, poi prova ad aprire le app, i tasti del telecomando, il cambio di ingresso HDMI e il ripristino. |
 
@@ -92,10 +92,10 @@ Perché clonare: l'assistente usa `tools/disable.sh` e `launcher/build-and-insta
 - **Orologio e salvaschermo**: saluto, ora, data e un salvaschermo con l'orologio incluso.
 - **Temi**: cambiano colori, sfondo, dock e numero di colonne con un file di configurazione, senza ricompilare.
 - **Schede modulo**: altre app possono aggiungere schede alla Home, che compaiono solo se sei d'accordo.
-- **Add-on**: app facoltative che si agganciano come schede modulo; stanno in [`addons/`](addons/) e non fanno mai
+- **Add-on**: app facoltative che si agganciano come schede modulo; stanno in [`addons/`](../../addons/) e non fanno mai
   parte del launcher. Temi, opzioni e add-on, con le schermate: [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
-![App selezionata e alone di colore sullo sfondo](docs/focus-2-up-netflix.png)
+![App selezionata e alone di colore sullo sfondo](../focus-2-up-netflix.png)
 
 ### Regolare le impostazioni direttamente sulla TV
 
@@ -135,29 +135,29 @@ possono richiedere comunque un mouse o uno schermo touch.
 - Toglierla dalla Home non disinstalla l'app. La scelta resta dopo il riavvio, dopo gli aggiornamenti delle app e
   quando applichi o reimposti un tema.
 
-Vedi anche la [guida alla libreria app](docs/it/app-library.md) ([versione inglese](docs/app-library.md)). La pagina delle impostazioni del launcher, riga per riga,
+Vedi anche la [guida alla libreria app](../it/app-library.md) ([versione inglese](../app-library.md)). La pagina delle impostazioni del launcher, riga per riga,
 la home predefinita, le lingue, i tasti del telecomando, il salvaschermo e la compilazione da soli sono in
-[docs/it/launcher.md](docs/it/launcher.md) ([versione inglese](docs/launcher.md)).
+[docs/it/launcher.md](../it/launcher.md) ([versione inglese](../launcher.md)).
 
 ## Quali TV sono supportate
 
 Gli elenchi di pulizia sono per **Android TV / Google TV**; il launcher richiede **Android 8.0 (API 26) o successivo**.
 La community ha contribuito con configurazioni per molte TV e box; alcuni apparecchi hanno una versione di Android
 inferiore al minimo del launcher, quindi un elenco di pulizia può esistere anche dove il launcher non si installa.
-Confronta modello, area e firmware nell'[elenco delle TV](examples/README.md) e leggi le note della cartella
+Confronta modello, area e firmware nell'[elenco delle TV](../../examples/README.md) e leggi le note della cartella
 corrispondente prima di usare un elenco.
 
 - Samsung Tizen e LG webOS non eseguono il launcher Android del progetto;
-  [docs/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) descrive cosa espone sulla rete locale una TV Tizen
+  [docs/devices/samsung-tizen.md](../devices/samsung-tizen.md) descrive cosa espone sulla rete locale una TV Tizen
   del 2021 (niente ADB, quindi niente app da disattivare). I port della community su altre piattaforme sono nei
-  [Progetti della community](SHOWCASE.md). Per disattivare il tracciamento su Samsung, LG, Roku e altre TV non Android:
+  [Progetti della community](../../SHOWCASE.md). Per disattivare il tracciamento su Samsung, LG, Roku e altre TV non Android:
   [cleanyour.tv/not-android](https://cleanyour.tv/not-android).
-- Per Fire TV ci sono note di pulizia da seguire a mano; il [prompt per l'assistente](PROMPT.md) non si usa su Fire TV
+- Per Fire TV ci sono note di pulizia da seguire a mano; il [prompt per l'assistente](../../PROMPT.md) non si usa su Fire TV
   e Fire OS non permette di cambiare la Home predefinita.
 - Alcune TV vendute nella Cina continentale rifiutano APK esterni o launcher di terzi. Non dedurre la compatibilità
   dalla sola marca.
 - Se non c'è ancora un elenco per la tua TV, fai controllare la TV reale all'assistente e poi condividi l'elenco
-  verificato seguendo la [guida ai contributi](CONTRIBUTING.md).
+  verificato seguendo la [guida ai contributi](../../CONTRIBUTING.md).
 - Su molte Google TV il Wi-Fi salvato durante la prima configurazione appartiene al programma di installazione
   `setupwraith`. **Dimentica la rete Wi-Fi e ricollegati** dalle Impostazioni prima di disattivarlo, altrimenti la TV
   perde la rete (vedi [Risoluzione dei problemi](#risoluzione-dei-problemi)).
@@ -168,7 +168,7 @@ I comandi qui sotto si lanciano dalla cartella principale del repository. `192.1
 sostituiscilo con l'IP della tua TV (lo trovi in **Impostazioni → Rete e Internet**, toccando la rete connessa).
 `tools/tv.py` si collega in ADB via TCP sulla porta 5555; se la TV ha solo il **debug wireless** con abbinamento tramite
 codice, abbina prima il dispositivo e apri la porta 5555 seguendo i
-[passaggi di connessione nel prompt per l'assistente](PROMPT.md).
+[passaggi di connessione nel prompt per l'assistente](../../PROMPT.md).
 
 ### 1. Preparare lo strumento di connessione
 
@@ -203,9 +203,9 @@ app e impostazioni, fallo tu prima di disattivare: `tools/disable.sh` non lo cre
 
 Il launcher è scritto in Java con AndroidX RecyclerView, nome del pacchetto `com.gathin.tvhome`. Servono un JDK
 da 17 a 22 (completo, con `jlink`; dal JDK 23 in poi Gradle 8.9 si ferma), Android SDK Platform 34 e Build Tools 34.0.0 o una
-34.x più recente. Se preferisci non installare nulla a parte Docker, [`tools/docker-build.sh`](tools/docker-build.sh)
+34.x più recente. Se preferisci non installare nulla a parte Docker, [`tools/docker-build.sh`](../../tools/docker-build.sh)
 compila il launcher in un contenitore: poi lo installi con `SKIP_BUILD=1` (guida in inglese:
-[tools/docker-build.md](tools/docker-build.md)). Su macOS:
+[tools/docker-build.md](../../tools/docker-build.md)). Su macOS:
 
 ```bash
 brew install openjdk@17 android-commandlinetools
@@ -248,36 +248,36 @@ powershell -ExecutionPolicy Bypass -File launcher\build-and-install.ps1 -TvHost 
 Lo script PowerShell usa `-StockLauncher <nome pacchetto>` per indicare il launcher originale, oppure
 `-StockLauncher none` per lasciarlo attivo. Lo script PowerShell imposta la nuova Home prima di verificare che il nuovo
 launcher parta, in ordine inverso rispetto allo script shell qui sopra: assicurati di poter ancora collegarti in ADB
-per il ripristino prima di lanciarlo. Per pulizia e ripristino usa [`tools/disable.ps1`](tools/disable.ps1) e
-[`tools/restore.ps1`](tools/restore.ps1).
+per il ripristino prima di lanciarlo. Per pulizia e ripristino usa [`tools/disable.ps1`](../../tools/disable.ps1) e
+[`tools/restore.ps1`](../../tools/restore.ps1).
 
 ### Strumenti
 
 | Strumento | A cosa serve |
 |---|---|
-| [`tools/tv.py`](tools/tv.py) | Client ADB in Python: esegue comandi, anche in serie, e copia file in invio e in ricezione. |
-| [`tools/b64push.py`](tools/b64push.py) | Invia file grandi, come gli APK, a blocchi e li ricontrolla. |
-| [`tools/disable.sh`](tools/disable.sh) / [`tools/restore.sh`](tools/restore.sh) | Applica l'elenco delle app da disattivare, o ripristina dal record fatto prima. |
-| [`tools/recovery.py`](tools/recovery.py) | Salva il record di ripristino e genera i comandi per ripristinare. |
-| [`tools/check.py`](tools/check.py) | Confronta la TV con l'elenco applicato, per vedere cosa ha annullato un aggiornamento del firmware; con `--fix` rimette a posto. |
-| [`tools/adb-closed.py`](tools/adb-closed.py) | Verifica che la porta ADB di rete della TV sia chiusa dopo aver spento il debug. |
-| [`tools/privacy.py`](tools/privacy.py) | Controlla la TV alla ricerca di voce, ACR e telemetria e mostra le prove; con `--write` ne ricava un elenco. |
-| [`tools/relay.py`](tools/relay.py) | Inoltra una porta locale alla porta ADB della TV, per gli assistenti il cui ambiente isolato non raggiunge la rete. |
-| [`tools/theme.sh`](tools/theme.sh) | Invia o reimposta un tema e riavvia la Home. |
-| [`tools/manage.py`](tools/manage.py) | Elenca add-on, temi e opzioni con la schermata, mostra cosa c'è sulla TV e permette di installare, aggiornare o rimuovere. |
-| [`tools/docker-build.sh`](tools/docker-build.sh) | Compila il launcher o un add-on in Docker (JDK 17, Android SDK 34), così sul computer serve solo Docker. |
-| [`tools/bench.py`](tools/bench.py) | Misura il launcher che risponde a HOME: latenza dei tasti, fotogrammi a scatti, avvio a freddo, ritorno alla Home, CPU e memoria a riposo. Non cambia nulla sulla TV. |
-| [`tools/trace.py`](tools/trace.py), [`tools/trace_report.py`](tools/trace_report.py) | Registrano tracce Perfetto del launcher e mostrano dove va il tempo. Facoltativi: richiedono [`requirements-perf.txt`](tools/requirements-perf.txt). |
-| [`tools/flamechart.py`](tools/flamechart.py) | Disegna un flame chart prima e dopo da quelle tracce, per una pull request. Facoltativo. |
-| [`tools/screendiff.py`](tools/screendiff.py) | Confronta pixel per pixel una schermata prima e una dopo e salva la coppia con il nome del Wi-Fi sfocato. Facoltativo. |
-| [`tools/race_calendar.py`](tools/race_calendar.py) | Scrive il calendario F1 della stagione in un tema, per la modalità fine settimana di gara, dall'API gratuita Jolpica. |
-| [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Compila e installa il launcher e cambia la Home. |
+| [`tools/tv.py`](../../tools/tv.py) | Client ADB in Python: esegue comandi, anche in serie, e copia file in invio e in ricezione. |
+| [`tools/b64push.py`](../../tools/b64push.py) | Invia file grandi, come gli APK, a blocchi e li ricontrolla. |
+| [`tools/disable.sh`](../../tools/disable.sh) / [`tools/restore.sh`](../../tools/restore.sh) | Applica l'elenco delle app da disattivare, o ripristina dal record fatto prima. |
+| [`tools/recovery.py`](../../tools/recovery.py) | Salva il record di ripristino e genera i comandi per ripristinare. |
+| [`tools/check.py`](../../tools/check.py) | Confronta la TV con l'elenco applicato, per vedere cosa ha annullato un aggiornamento del firmware; con `--fix` rimette a posto. |
+| [`tools/adb-closed.py`](../../tools/adb-closed.py) | Verifica che la porta ADB di rete della TV sia chiusa dopo aver spento il debug. |
+| [`tools/privacy.py`](../../tools/privacy.py) | Controlla la TV alla ricerca di voce, ACR e telemetria e mostra le prove; con `--write` ne ricava un elenco. |
+| [`tools/relay.py`](../../tools/relay.py) | Inoltra una porta locale alla porta ADB della TV, per gli assistenti il cui ambiente isolato non raggiunge la rete. |
+| [`tools/theme.sh`](../../tools/theme.sh) | Invia o reimposta un tema e riavvia la Home. |
+| [`tools/manage.py`](../../tools/manage.py) | Elenca add-on, temi e opzioni con la schermata, mostra cosa c'è sulla TV e permette di installare, aggiornare o rimuovere. |
+| [`tools/docker-build.sh`](../../tools/docker-build.sh) | Compila il launcher o un add-on in Docker (JDK 17, Android SDK 34), così sul computer serve solo Docker. |
+| [`tools/bench.py`](../../tools/bench.py) | Misura il launcher che risponde a HOME: latenza dei tasti, fotogrammi a scatti, avvio a freddo, ritorno alla Home, CPU e memoria a riposo. Non cambia nulla sulla TV. |
+| [`tools/trace.py`](../../tools/trace.py), [`tools/trace_report.py`](../../tools/trace_report.py) | Registrano tracce Perfetto del launcher e mostrano dove va il tempo. Facoltativi: richiedono [`requirements-perf.txt`](../../tools/requirements-perf.txt). |
+| [`tools/flamechart.py`](../../tools/flamechart.py) | Disegna un flame chart prima e dopo da quelle tracce, per una pull request. Facoltativo. |
+| [`tools/screendiff.py`](../../tools/screendiff.py) | Confronta pixel per pixel una schermata prima e una dopo e salva la coppia con il nome del Wi-Fi sfocato. Facoltativo. |
+| [`tools/race_calendar.py`](../../tools/race_calendar.py) | Scrive il calendario F1 della stagione in un tema, per la modalità fine settimana di gara, dall'API gratuita Jolpica. |
+| [`launcher/build-and-install.sh`](../../launcher/build-and-install.sh) | Compila e installa il launcher e cambia la Home. |
 
 ## Configurazione aggiuntiva
 
 ### Layout e temi
 
-La configurazione di base è in [`config.xml`](launcher/app/src/main/res/values/config.xml): ordine del dock, app
+La configurazione di base è in [`config.xml`](../../launcher/app/src/main/res/values/config.xml): ordine del dock, app
 nascoste, pacchetto della TV in diretta, numero di colonne, righe visibili sotto il dock, app VPN collegata al pulsante
 di rete, `reduced_motion` e altro.
 
@@ -298,7 +298,7 @@ Tornare alla configurazione di base:
 TV_HOST=192.168.1.50 tools/theme.sh --reset
 ```
 
-Il formato dei temi e le chiavi di configurazione sono in [`themes/README.md`](themes/README.md).
+Il formato dei temi e le chiavi di configurazione sono in [`themes/README.md`](../../themes/README.md).
 
 ### Lingua, salvaschermo e telecomando
 
@@ -324,17 +324,17 @@ Un'app può dichiarare il nome della scheda, la descrizione e il colore di sfond
 mostrarla, di serie è nascosta, e memorizza la scelta in base alla firma dell'app e al nome della scheda. Tieni premuto
 OK sul pulsante Impostazioni e scegli il menu delle schede modulo per gestirle.
 
-Per gli sviluppatori vedi [`docs/modules.md`](docs/modules.md); per il contratto di comunicazione vedi
-[`docs/specs/card.md`](docs/specs/card.md).
+Per gli sviluppatori vedi [`docs/modules.md`](../modules.md); per il contratto di comunicazione vedi
+[`docs/specs/card.md`](../specs/card.md).
 
 ## Il microfono, e cosa si può dire
 
 "Quale di questi pacchetti ascolta?" non ha una risposta onesta in una riga: una scansione dei permessi trova decine di
 pacchetti di sistema con `RECORD_AUDIO` che non registrano nulla, e i client ACR vedono lo schermo senza alcun
-permesso audio. [`tools/privacy.py`](tools/privacy.py) riporta ciò che la TV dichiara davvero, con le prove per ogni
+permesso audio. [`tools/privacy.py`](../../tools/privacy.py) riporta ciò che la TV dichiara davvero, con le prove per ogni
 candidato di voce, ACR e telemetria: `TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py`; con `--write`
 li trasforma in un normale elenco di app da disattivare. Non può però provare le intenzioni:
-[docs/it/privacy.md](docs/it/privacy.md) ([versione inglese](docs/privacy.md)) spiega perché.
+[docs/it/privacy.md](../it/privacy.md) ([versione inglese](../privacy.md)) spiega perché.
 
 ## Ripristinare il launcher e le app originali
 
@@ -369,7 +369,7 @@ TV_HOST=192.168.1.50 tools/restore.sh "examples/il-tuo-modello/debloat.txt" com.
 - Se l'ADB non si collega, puoi comunque riattivare le app dalle impostazioni della TV.
 
 Per i dettagli (cosa contiene il record, quando conta l'argomento del launcher originale, cosa succede senza record)
-vedi [docs/it/restore.md](docs/it/restore.md) ([versione inglese](docs/restore.md)).
+vedi [docs/it/restore.md](../it/restore.md) ([versione inglese](../restore.md)).
 
 ## Dopo un aggiornamento del firmware
 
@@ -382,11 +382,11 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/il-tuo-mod
 ```
 
 I codici di uscita, un controllo settimanale e i casi particolari sono in
-[docs/it/firmware-updates.md](docs/it/firmware-updates.md) ([versione inglese](docs/firmware-updates.md)).
+[docs/it/firmware-updates.md](../it/firmware-updates.md) ([versione inglese](../firmware-updates.md)).
 
 ## Risoluzione dei problemi
 
-La guida completa (in inglese) è in [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md).
+La guida completa (in inglese) è in [`docs/TROUBLESHOOTING.md`](../TROUBLESHOOTING.md).
 
 - **macOS dice `No route to host`**: controlla il permesso Rete locale (Local Network) di macOS; puoi usare il client
   ADB in Python del repository con `tools/venv/bin/python -I tools/tv.py`.
@@ -430,7 +430,7 @@ app di streaming si aggiornano comunque dallo store se le tieni; dipende dalla T
 
 **Si può fare da remoto per un'altra persona?**
 
-Sì, tramite una rete Tailscale privata: vedi la [guida al lavoro da remoto](docs/REMOTE.md). Non esporre mai la porta
+Sì, tramite una rete Tailscale privata: vedi la [guida al lavoro da remoto](../REMOTE.md). Non esporre mai la porta
 ADB a Internet dal router.
 
 **Dopo bisogna spegnere il debug?**
@@ -439,13 +439,13 @@ Sì. La connessione ADB via TCP (di serie porta 5555) usata dagli strumenti non 
 chiedono nemmeno l'autorizzazione. Finito il lavoro, spegni il debug USB, il debug di rete / ADB e il debug wireless
 (quelli che ha la tua TV), revoca le autorizzazioni date, riavvia la TV e verifica dal computer che la porta sia
 chiusa: `python3 tools/adb-closed.py <ip della TV>` deve dire che la porta è chiusa. Il launcher funziona anche senza
-debug. Altri dettagli nelle [domande frequenti](docs/it/faq.md#laccesso-adb-non-è-un-buco-di-sicurezza) ([versione inglese](docs/faq.md#isnt-adb-access-a-security-hole)).
+debug. Altri dettagli nelle [domande frequenti](../it/faq.md#laccesso-adb-non-è-un-buco-di-sicurezza) ([versione inglese](../faq.md#isnt-adb-access-a-security-hole)).
 
 **Supporta DNS privato o AirPlay?**
 
 Il DNS privato (Private DNS) è una funzione di sistema di Android in alcune versioni, non un blocco pubblicità del
 launcher, e non ferma tutta la pubblicità nei video. AirPlay non è incluso nel launcher e va installato e configurato a
-parte. Altre opzioni sono nelle [domande frequenti in inglese](README.md#questions-people-ask).
+parte. Altre opzioni sono nelle [domande frequenti in inglese](../../README.md#questions-people-ask).
 
 **C'è un APK già pronto?**
 
@@ -455,9 +455,9 @@ configurazione a ogni TV.
 ## Contribuire
 
 Sono benvenuti elenchi di TV verificati su un apparecchio reale, miglioramenti al launcher, correzioni alla
-documentazione e nuovi temi. Leggi [`CONTRIBUTING.md`](CONTRIBUTING.md) prima di inviare: una PR per argomento e
+documentazione e nuovi temi. Leggi [`CONTRIBUTING.md`](../../CONTRIBUTING.md) prima di inviare: una PR per argomento e
 indica su quale TV hai provato. I progetti derivati e i launcher di altro stile possono registrarsi in
-[`SHOWCASE.md`](SHOWCASE.md).
+[`SHOWCASE.md`](../../SHOWCASE.md).
 
 Quando il README in inglese cambia, aggiorna volentieri anche questa pagina. Per il numero di modelli, l'elenco delle TV
 supportate e quello dei temi guarda direttamente le cartelle corrispondenti, così non devi correggere più punti.
@@ -466,9 +466,9 @@ supportate e quello dei temi guarda direttamente le cartelle corrispondenti, cos
 
 Le domande sull'uso delle TV si possono fare su
 [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions). Per stampa e collaborazioni vedi la
-[sezione contatti in inglese](README.md#contact). Le vulnerabilità vanno segnalate in privato dalla
-[pagina Security](https://github.com/Gathin23/cleanyourtv/security) del repository, vedi [`SECURITY.md`](SECURITY.md).
+[sezione contatti in inglese](../../README.md#contact). Le vulnerabilità vanno segnalate in privato dalla
+[pagina Security](https://github.com/Gathin23/cleanyourtv/security) del repository, vedi [`SECURITY.md`](../../SECURITY.md).
 
 ## Licenza
 
-Il progetto usa la [licenza MIT](LICENSE). Il font Outfit usa la [SIL Open Font License](launcher/FONT-LICENSE-OFL.txt).
+Il progetto usa la [licenza MIT](../../LICENSE). Il font Outfit usa la [SIL Open Font License](../../launcher/FONT-LICENSE-OFL.txt).

@@ -140,7 +140,7 @@ concluding a set cannot do it.
 
 - **No debloat list.** The vendor packages that were removed here were removed
   with `pm uninstall --user 0`, not disabled and lived with as the
-  [TV list workflow](../../docs/workflows/tv-list.md) asks, so they are not
+  [TV list workflow](../workflows/tv-list.md) asks, so they are not
   offered as a list. A `pm disable-user` pass on this firmware behaved differently
   from other Android 9 sets in at least one case, and that was not enough evidence
   to publish a list that others would apply blind.
